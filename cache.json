@@ -12,6 +12,16 @@
       "siteUrl": "https://towardsdatascience.com/",
       "articles": [
         {
+          "id": "https://towardsdatascience.com/how-to-test-llm-state-tracking-with-a-statebench-style-deployment-log/",
+          "author": "Maxell Agustin Aguiran",
+          "description": "Nine promotion histories, a Python replay, and a four-variant prompt with an UNKNOWN option show whether a release assistant tracks state or just reads the last line.\nThe post How to Test LLM State Tracking With a StateBench-Style Deployment Log appeared first on Towards Data Science.",
+          "link": "https://towardsdatascience.com/how-to-test-llm-state-tracking-with-a-statebench-style-deployment-log/",
+          "publishedOn": "2026-11-28T13:00:00.000Z",
+          "wordCount": null,
+          "title": "How to Test LLM State Tracking With a StateBench-Style Deployment Log",
+          "imageUrl": null
+        },
+        {
           "id": "https://towardsdatascience.com/speculative-decoding-makes-tool-calls-faster-agents-need-a-cache/",
           "author": "Ankur Tomar",
           "description": "Benchmarks with Qwen3 and Llama on llama.cpp show a draft model sped up code, JSON, and tool calls up to 1.7x, while uncached agent loops ran 6% slower.\nThe post Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache. appeared first on Towards Data Science.",
@@ -960,46 +970,6 @@
           "wordCount": null,
           "title": "Claude Code Mods: Custom Hooks to Fix My Biggest AI Coding Frustrations",
           "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/when-labels-say-no-but-embeddings-say-yes/",
-          "author": "Theophano Mitsa",
-          "description": "Why traditional retrieval metrics miss meaningful similarities\nThe post When Labels Say No, But Embeddings Say Yes appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/when-labels-say-no-but-embeddings-say-yes/",
-          "publishedOn": "2026-10-29T15:30:00.000Z",
-          "wordCount": null,
-          "title": "When Labels Say No, But Embeddings Say Yes",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/difference-in-differences-vs-lagged-outcome-regression/",
-          "author": "Ryan OSullivan",
-          "description": "A simulation study and a pre-period check for choosing the right design for self-selected treatments in product analytics.\nThe post Difference-in-Differences vs Lagged-Outcome Regression appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/difference-in-differences-vs-lagged-outcome-regression/",
-          "publishedOn": "2026-10-29T14:00:00.000Z",
-          "wordCount": null,
-          "title": "Difference-in-Differences vs Lagged-Outcome Regression",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/is-the-1-ai-model-really-1/",
-          "author": "Utkarsh Mangal",
-          "description": "On a 2,000-question test, my top two models couldn't be told apart at the usual 5% level. On a 200-question version, a different model would have taken first place about three times in ten.\nThe post Is the #1 AI Model Really #1? appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/is-the-1-ai-model-really-1/",
-          "publishedOn": "2026-10-29T12:30:00.000Z",
-          "wordCount": null,
-          "title": "Is the #1 AI Model Really #1?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/what-is-harness-engineering-a-hands-on-introduction/",
-          "author": "Sam Black",
-          "description": "Learn three essential primitives of harness engineering to future-proof your career\nThe post What Is Harness Engineering? A Hands-On Introduction appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/what-is-harness-engineering-a-hands-on-introduction/",
-          "publishedOn": "2026-10-29T11:00:00.000Z",
-          "wordCount": null,
-          "title": "What Is Harness Engineering? A Hands-On Introduction",
-          "imageUrl": null
         }
       ]
     },
@@ -1590,46 +1560,6 @@
           "wordCount": 2859,
           "title": "nemotron-halloween",
           "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/6ab2a746c7d0655b3d8dfbb9/fownH6rn05tSp1jDBTz8m.png"
-        },
-        {
-          "id": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
-          "author": null,
-          "description": "A Blog post by IBM Granite on Hugging Face",
-          "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
-          "publishedOn": "2026-10-29T13:37:07.000Z",
-          "wordCount": 880,
-          "title": "Granite Switch 4.1.1 — Update models like you update software",
-          "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/az6afuuoAkyiMImufSePe.png"
-        },
-        {
-          "id": "https://huggingface.co/blog/announcing-project-protostar",
-          "author": null,
-          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-          "link": "https://huggingface.co/blog/announcing-project-protostar",
-          "publishedOn": "2026-10-29T00:00:00.000Z",
-          "wordCount": 1941,
-          "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
-          "imageUrl": "https://huggingface.co/blog/assets/announcing-project-protostar/thumbnail.jpg"
-        },
-        {
-          "id": "https://huggingface.co/blog/mistral-large4",
-          "author": null,
-          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-          "link": "https://huggingface.co/blog/mistral-large4",
-          "publishedOn": "2026-10-29T00:00:00.000Z",
-          "wordCount": 3034,
-          "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
-          "imageUrl": "https://huggingface.co/blog/assets/ml4/thumbnail.png"
-        },
-        {
-          "id": "https://huggingface.co/blog/anydecisionmodel",
-          "author": null,
-          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-          "link": "https://huggingface.co/blog/anydecisionmodel",
-          "publishedOn": "2026-10-29T00:00:00.000Z",
-          "wordCount": 3149,
-          "title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
-          "imageUrl": "https://huggingface.co/blog/assets/anydecisionmodel/banner.png"
         }
       ]
     },
@@ -2076,16 +2006,6 @@
           "wordCount": 3330,
           "title": "Data Curation for Computer Vision: How to Build Reliable Training Data for Vision Models",
           "imageUrl": "https://imerit.ai/wp-content/uploads/2026/09/Feature-IMG-Feature-IMG-Why-the-Rarest-AV-Scenarios-Are-Also-the-Most-Expensive-to-Miss.png"
-        },
-        {
-          "id": "https://imerit.ai/?p=42810",
-          "author": "Sujana Urs",
-          "description": "Learn how scenario mining helps AV teams detect edge cases, prioritize long-tail events, and improve model coverage.\nThe post Automating Data Curation Without Losing Control: Where Domain Experts Belong in the Multimodal Pipeline appeared first on iMerit.",
-          "link": "https://imerit.ai/resources/blog/automating-data-curation-without-losing-control-where-domain-experts-belong-in-the-multimodal-pipeline/",
-          "publishedOn": "2026-10-28T19:34:58.000Z",
-          "wordCount": 2772,
-          "title": "Automating Data Curation Without Losing Control: Where Domain Experts Belong in the Multimodal Pipeline",
-          "imageUrl": "https://imerit.ai/wp-content/uploads/2026/09/Feature-IMG-Feature-IMG-Why-the-Rarest-AV-Scenarios-Are-Also-the-Most-Expensive-to-Miss.png"
         }
       ]
     },
@@ -2289,28 +2209,6 @@
           "publishedOn": "2026-10-30T11:55:24.000Z",
           "wordCount": null,
           "title": "Harness²: Improving AI Agent Performance Without Model Upgrades",
-          "itunes": {},
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.analyticsvidhya.com/?p=258585",
-          "author": "Vasu Deo Sankrityayan",
-          "description": "Python, APIs, cloud deployment. You’ll find these skills in both forward deployed engineer and AI engineer job descriptions. Yet the two jobs can lead to very different working days. An FDE might spend the morning tracing a customer’s approval process before writing an integration. A product AI engineer might spend it investigating why the same […]\nThe post FDE vs AI Engineer: Roles, Skills, and Career Paths Explained appeared first on Analytics Vidhya.",
-          "link": "https://www.analyticsvidhya.com/blog/2026/10/fde-vs-ai-engineer-roles-skills/",
-          "publishedOn": "2026-10-29T12:09:54.000Z",
-          "wordCount": null,
-          "title": "FDE vs AI Engineer: Roles, Skills, and Career Paths Explained",
-          "itunes": {},
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.analyticsvidhya.com/?p=258555",
-          "author": "Shaik Hamzah",
-          "description": "I started writing this blog when Kimi K3 was still Moonshot’s flagship. Then, on 24th October 2026, Kimi K3.1 Pro dropped, right in the middle of my writing, hehe. The good news: K3.1 Pro is built on the same K3 base model with much more post-training on top, so everything we study here still applies. […]\nThe post Kimi K3 Architecture Explained: How a 2.8T Model Runs Efficiently appeared first on Analytics Vidhya.",
-          "link": "https://www.analyticsvidhya.com/blog/2026/10/kimi-k3-architecture/",
-          "publishedOn": "2026-10-29T04:42:29.000Z",
-          "wordCount": null,
-          "title": "Kimi K3 Architecture Explained: How a 2.8T Model Runs Efficiently",
           "itunes": {},
           "imageUrl": null
         }
@@ -3266,56 +3164,6 @@
           "publishedOn": "2026-10-30T00:00:00.000Z",
           "wordCount": null,
           "title": "Fair use benefits everyone",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/updated-model-spec",
-          "author": null,
-          "description": "OpenAI’s updated Model Spec outlines five core values to guide more capable AI toward sound judgment, human agency, and faithfulness to human intent.",
-          "link": "https://openai.com/index/updated-model-spec",
-          "publishedOn": "2026-10-29T17:00:00.000Z",
-          "wordCount": null,
-          "title": "An updated Model Spec for more capable and beneficial AI",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-          "author": null,
-          "description": "OpenAI uses layered monitoring to detect frontier model misalignment and unauthorized agent behavior so responders can intervene before incidents escalate.",
-          "link": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-          "publishedOn": "2026-10-29T09:00:00.000Z",
-          "wordCount": null,
-          "title": "How we detect frontier model misalignment",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/ropes-gray-ai-diligence",
-          "author": null,
-          "description": "Ropes & Gray is developing AI for transactional diligence with OpenAI. Lawyers review grouped documents, summaries, and reports before advising clients.",
-          "link": "https://openai.com/index/ropes-gray-ai-diligence",
-          "publishedOn": "2026-10-29T07:00:00.000Z",
-          "wordCount": null,
-          "title": "How Ropes & Gray is developing AI for transactional diligence",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/credit-saison",
-          "author": null,
-          "description": "Credit Saison’s ChatGPT Enterprise pilot delivered 954% ROI. See how leaders and employees helped turn the results into companywide adoption.",
-          "link": "https://openai.com/index/credit-saison",
-          "publishedOn": "2026-10-29T00:00:00.000Z",
-          "wordCount": null,
-          "title": "Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/ads/customers/evernote",
-          "author": null,
-          "description": "Evernote used ChatGPT Ads to introduce its note-taking app to people working with AI. The team tracked how often free trials led to paid subscriptions.",
-          "link": "https://openai.com/ads/customers/evernote",
-          "publishedOn": "2026-10-28T19:40:49.000Z",
-          "wordCount": null,
-          "title": "Evernote turns AI-driven discovery into paid subscriptions",
           "imageUrl": null
         }
       ]
