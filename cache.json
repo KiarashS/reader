@@ -12,6 +12,26 @@
       "siteUrl": "https://towardsdatascience.com/",
       "articles": [
         {
+          "id": "https://towardsdatascience.com/the-quantum-computing-stack-explained/",
+          "author": "Pirmin Lemberger",
+          "description": "A layer-by-layer map from competing qubit hardware to algorithmic primitives and transpilation, with the skills and players each layer needs.\nThe post The Quantum Computing Stack, Explained appeared first on Towards Data Science.",
+          "link": "https://towardsdatascience.com/the-quantum-computing-stack-explained/",
+          "publishedOn": "2026-12-03T14:00:00.000Z",
+          "wordCount": null,
+          "title": "The Quantum Computing Stack, Explained",
+          "imageUrl": null
+        },
+        {
+          "id": "https://towardsdatascience.com/ai-agent-memory-explained-trimming-vs-summarization-with-the-openai-api/",
+          "author": "Maria Mouschoutzi",
+          "description": "Part 1: How AI agents keep track of a conversation and what to do when it gets too long, with hands-on Python code\nThe post AI Agent Memory Explained: Trimming vs. Summarization With the OpenAI API appeared first on Towards Data Science.",
+          "link": "https://towardsdatascience.com/ai-agent-memory-explained-trimming-vs-summarization-with-the-openai-api/",
+          "publishedOn": "2026-12-03T12:00:00.000Z",
+          "wordCount": null,
+          "title": "AI Agent Memory Explained: Trimming vs. Summarization With the OpenAI API",
+          "imageUrl": null
+        },
+        {
           "id": "https://towardsdatascience.com/bayesian-vecm-for-long-term-brand-effects-explained-and-stress-tested/",
           "author": "Ryan OSullivan",
           "description": "The model ties awareness and consideration to base sales, and simulations also test data length, effect size, and which MMM baseline to feed it.\nThe post Bayesian VECM for Long-Term Brand Effects, Explained and Stress-Tested appeared first on Towards Data Science.",
@@ -890,56 +910,6 @@
           "wordCount": null,
           "title": "Your Agent Works in the Demo. Now Make It Survive Monday.",
           "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/three-techniques-to-understand-your-codebase-when-coding-agents-write-the-code/",
-          "author": "Eivind Kjosbakken",
-          "description": "Learn how to use Claude Code to write feature memos, review pull requests, and build visual HTML explainers, so you understand what your agents ship\nThe post Three Techniques to Understand Your Codebase When Coding Agents Write the Code appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/three-techniques-to-understand-your-codebase-when-coding-agents-write-the-code/",
-          "publishedOn": "2026-11-03T11:00:00.000Z",
-          "wordCount": null,
-          "title": "Three Techniques to Understand Your Codebase When Coding Agents Write the Code",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/credit-risk-what-are-we-actually-measuring/",
-          "author": "JUNIOR JUMBONG",
-          "description": "Let’s start with a loan and work out what PD, LGD, and EAD tell us about losses and bank capital.\nThe post Credit Risk: What Are We Actually Measuring? appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/credit-risk-what-are-we-actually-measuring/",
-          "publishedOn": "2026-11-02T15:30:00.000Z",
-          "wordCount": null,
-          "title": "Credit Risk: What Are We Actually Measuring?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/reflections-beam-is-the-new-open-weight-model-everyone-is-talking-about/",
-          "author": "Benjamin Nweke",
-          "description": "A 501B model that only activates 23B parameters per token sounds like a bargain, until you look at what it takes to host.\nThe post Reflection's Beam Is the New Open-Weight Model Everyone Is Talking About appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/reflections-beam-is-the-new-open-weight-model-everyone-is-talking-about/",
-          "publishedOn": "2026-11-02T14:00:00.000Z",
-          "wordCount": null,
-          "title": "Reflection's Beam Is the New Open-Weight Model Everyone Is Talking About",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/our-ai-has-an-invisible-footprint-lets-see-how-to-measure-it/",
-          "author": "Sabrine Bendimerad",
-          "description": "The hardest part is no longer getting the numbers. It's deciding what to do with them.\nThe post Our AI Has an Invisible Footprint — Let's see How to Measure It appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/our-ai-has-an-invisible-footprint-lets-see-how-to-measure-it/",
-          "publishedOn": "2026-11-02T12:30:00.000Z",
-          "wordCount": null,
-          "title": "Our AI Has an Invisible Footprint — Let's see How to Measure It",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/let-decision-models-watch-your-agents/",
-          "author": "Shuai Guo",
-          "description": "A hands-on guide to detecting behavioral anomalies from an agent’s evolving execution history\nThe post Let Decision Models Watch Your Agents appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/let-decision-models-watch-your-agents/",
-          "publishedOn": "2026-11-02T11:00:00.000Z",
-          "wordCount": null,
-          "title": "Let Decision Models Watch Your Agents",
-          "imageUrl": null
         }
       ]
     },
@@ -1057,26 +1027,6 @@
           "wordCount": 10283,
           "title": "How to Train Your own Decision Model like Jev using Unsloth",
           "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/11/mlm-how-to-train-your-own-decision-model-like-jev-using-unsloth-feature.png"
-        },
-        {
-          "id": "https://machinelearningmastery.com/?p=25412",
-          "author": "Bala Priya C",
-          "description": "In this article, you will learn how to match an LLM inference optimization technique to the actual bottleneck in your workload by working through a...",
-          "link": "https://machinelearningmastery.com/choosing-an-llm-inference-optimization-technique-a-decision-tree-approach/",
-          "publishedOn": "2026-11-03T11:00:00.000Z",
-          "wordCount": 8546,
-          "title": "Choosing an LLM Inference Optimization Technique: A Decision-Tree Approach",
-          "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/09/mlm-inference-optimization-decision-tree-cover.png"
-        },
-        {
-          "id": "https://machinelearningmastery.com/?p=25424",
-          "author": "Bala Priya C",
-          "description": "In this article, you will learn how agent memory works, what types of memory exist, and how different frameworks approach storage, retrieval, and memory management...",
-          "link": "https://machinelearningmastery.com/the-ai-agent-memory-stack-building-blocks-patterns-and-frameworks/",
-          "publishedOn": "2026-11-02T11:00:00.000Z",
-          "wordCount": 8507,
-          "title": "The AI Agent Memory Stack: Building Blocks, Patterns, and Frameworks",
-          "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/09/mlm-bala-agent-memory-stack.png"
         }
       ]
     },
@@ -1162,6 +1112,26 @@
       "siteUrl": "https://huggingface.co/blog",
       "articles": [
         {
+          "id": "https://huggingface.co/blog/allenai/molmo3",
+          "author": null,
+          "description": "A Blog post by Ai2 on Hugging Face",
+          "link": "https://huggingface.co/blog/allenai/molmo3",
+          "publishedOn": "2026-12-03T15:55:32.000Z",
+          "wordCount": 2899,
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png"
+        },
+        {
+          "id": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "author": null,
+          "description": "A Blog post by QVAC on Hugging Face",
+          "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "publishedOn": "2026-12-03T05:01:31.000Z",
+          "wordCount": 5031,
+          "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif"
+        },
+        {
           "id": "https://huggingface.co/blog/allenai/molmoweb2",
           "author": null,
           "description": "A Blog post by Ai2 on Hugging Face",
@@ -1180,6 +1150,16 @@
           "wordCount": 3101,
           "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
           "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png"
+        },
+        {
+          "id": "https://huggingface.co/blog/voice-code-bench",
+          "author": null,
+          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+          "link": "https://huggingface.co/blog/voice-code-bench",
+          "publishedOn": "2026-12-02T00:00:00.000Z",
+          "wordCount": 947,
+          "title": "Voice Code Bench joins the Open ASR Leaderboard",
+          "imageUrl": "https://huggingface.co/blog/assets/voice-code-bench/thumbnail.png"
         },
         {
           "id": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
@@ -1240,6 +1220,16 @@
           "wordCount": 2660,
           "title": "Edge AI in wonderland",
           "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/65a519cac0e637bd9cfb98e2/Vc6p03K7pfy_Lymy4tDGc.jpeg"
+        },
+        {
+          "id": "https://huggingface.co/blog/agent-evals-on-the-hub",
+          "author": null,
+          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+          "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
+          "publishedOn": "2026-11-28T00:00:00.000Z",
+          "wordCount": 4586,
+          "title": "Evaluating agents entirely on the Hub",
+          "imageUrl": "https://huggingface.co/blog/assets/agent-evals-on-the-hub/thumbnail.png"
         },
         {
           "id": "https://huggingface.co/blog/video-trainium3",
@@ -1600,26 +1590,6 @@
           "wordCount": 2422,
           "title": "Palette: teaching a small model to build decks in your design language",
           "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/63890e3843d8b0797a0ad606/5pHD09UHuAK-6OyKGKimD.png"
-        },
-        {
-          "id": "https://huggingface.co/blog/cwe-bench",
-          "author": null,
-          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-          "link": "https://huggingface.co/blog/cwe-bench",
-          "publishedOn": "2026-11-03T00:00:00.000Z",
-          "wordCount": 1142,
-          "title": "CWE-bench v2: More coverage, quality, and transparency",
-          "imageUrl": "https://huggingface.co/blog/assets/cwe-bench/thumbnail.jpg"
-        },
-        {
-          "id": "https://huggingface.co/blog/transformers-mic",
-          "author": null,
-          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-          "link": "https://huggingface.co/blog/transformers-mic",
-          "publishedOn": "2026-11-03T00:00:00.000Z",
-          "wordCount": 2082,
-          "title": "Transformers Model Integration Contracts",
-          "imageUrl": "https://huggingface.co/blog/assets/transformers-mic/mic-logo.png"
         }
       ]
     },
@@ -1907,17 +1877,6 @@
           "title": "Week Ending 11.8.2026",
           "itunes": {},
           "imageUrl": null
-        },
-        {
-          "id": "5b75ac0285ede1b470f58ae2:5b7f22cd1ae6cf162dc609cf:6ae9b07a84ed247cd0726952",
-          "author": "Craig Smith",
-          "description": "Newly published papers and discussions around them.",
-          "link": "https://www.eye-on.ai/ai-articles/7262g5afgac7a93-tpz8d",
-          "publishedOn": "2026-11-03T09:59:58.000Z",
-          "wordCount": null,
-          "title": "Week Ending 11.1.2026",
-          "itunes": {},
-          "imageUrl": null
         }
       ]
     },
@@ -1931,7 +1890,18 @@
       "title": "Machine Learns",
       "feedUrl": "https://erogol.com/atom.xml",
       "siteUrl": "/atom.xml",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://erogol.com/2026/12/02/matching-audio-codec-representations-without-training",
+          "author": null,
+          "description": "Hazy Research recently published Plato’s Key. One orthogonal rotation and one global scalar let one frozen LLM use another LLM’s hidden states for factual recall, with no gradient training.\nMy immediate question was simple. Does this work for neural audio codecs?\nIf you can rotate continuous latents from Codec A into Codec B’s decoder space in closed form, you can swap decoders on a frozen TTS model, mix a fast streaming encoder with a stronger decoder, or test whether two codecs actually preserve the same usable speech information. You don’t even have to hunt for paired prompts. Pass the same audio clips through both encoders, and you have exact frame-by-frame pairs.\nSo I ran the experiment on three public audio codecs (EnCodec 24 kHz, DAC 24 kHz, and Mimi) plus a frozen semantic encoder …",
+          "link": "https://erogol.com/2026/12/02/matching-audio-codec-representations-without-training",
+          "publishedOn": "2026-12-01T23:00:00.000Z",
+          "wordCount": 2136,
+          "title": "Matching audio codec representations without training",
+          "imageUrl": null
+        }
+      ]
     },
     {
       "title": "LearnOpenCV",
@@ -1985,6 +1955,36 @@
       "feedUrl": "https://imerit.net/feed/",
       "siteUrl": "https://imerit.ai/",
       "articles": [
+        {
+          "id": "https://imerit.ai/?p=43435",
+          "author": "Srishty Sharon",
+          "description": "Driving rationale annotation helps AV teams validate VLM and VLA explanations, detect unfaithful reasoning, and improve model reliability.\nThe post Teaching a Car to Explain Itself: Annotating Driving Rationale So VLMs Can Be Validated, Not Just Trusted appeared first on iMerit.",
+          "link": "https://imerit.ai/resources/blog/teaching-a-car-to-explain-itself-annotating-driving-rationale-so-vlms-can-be-validated-not-just-trusted/",
+          "publishedOn": "2026-12-03T15:19:08.000Z",
+          "wordCount": 3877,
+          "title": "Teaching a Car to Explain Itself: Annotating Driving Rationale So VLMs Can Be Validated, Not Just Trusted",
+          "imageUrl": "https://imerit.ai/wp-content/uploads/2026/12/Feature-IMG-Teaching-a-Car-to-Explain-Itself-Annotating-Driving-Rationale-So-VLMs-Can-Be-Validated-Not-Just-Trusted-scaled.jpg"
+        },
+        {
+          "id": "https://imerit.ai/?p=43423",
+          "author": "Srishty Sharon",
+          "description": "Semantic segmentation and expert annotation improve crop row detection across irregular rows, dense weeds, and changing field conditions.\nThe post Reliable Crop Row Detection in Unstructured Fields Starts With the Right Training Data appeared first on iMerit.",
+          "link": "https://imerit.ai/resources/blog/reliable-crop-row-detection-in-unstructured-fields-starts-with-the-right-training-data/",
+          "publishedOn": "2026-12-03T14:26:35.000Z",
+          "wordCount": 4128,
+          "title": "Reliable Crop Row Detection in Unstructured Fields Starts With the Right Training Data",
+          "imageUrl": "https://imerit.ai/wp-content/uploads/2026/12/Feature-IMG-Reliable-Crop-Row-Detection-in-Unstructured-Fields-Starts-With-the-Right-Training-Data-scaled.jpg"
+        },
+        {
+          "id": "https://imerit.ai/?p=43411",
+          "author": "Srishty Sharon",
+          "description": "General medical AI benchmarks fail to predict clinical performance, making specialty-specific evaluation sets essential for health AI.\nThe post Why a Medical AI Benchmark Doesn’t Predict How a Frontier Model Performs in Your Clinical Environment appeared first on iMerit.",
+          "link": "https://imerit.ai/resources/blog/why-a-medical-ai-benchmark-doesnt-predict-how-a-frontier-model-performs-in-your-clinical-environment/",
+          "publishedOn": "2026-12-03T13:58:16.000Z",
+          "wordCount": 4257,
+          "title": "Why a Medical AI Benchmark Doesn’t Predict How a Frontier Model Performs in Your Clinical Environment",
+          "imageUrl": "https://imerit.ai/wp-content/uploads/2026/12/Feature-IMG-Why-a-Medical-AI-Benchmark-Doesnt-Predict-How-a-Frontier-Model-Performs-in-Your-Clinical-Environment-scaled.jpg"
+        },
         {
           "id": "https://imerit.ai/?p=43395",
           "author": "Srishty Sharon",
@@ -2360,6 +2360,96 @@
       "feedUrl": "https://openai.com/news/rss.xml",
       "siteUrl": "https://openai.com/news",
       "articles": [
+        {
+          "id": "https://openai.com/business/customer-stories/intuit",
+          "author": null,
+          "description": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+          "link": "https://openai.com/business/customer-stories/intuit",
+          "publishedOn": "2026-12-03T14:00:00.000Z",
+          "wordCount": null,
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "imageUrl": null
+        },
+        {
+          "id": "https://openai.com/index/how-we-measure-alignment",
+          "author": null,
+          "description": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+          "link": "https://openai.com/index/how-we-measure-alignment",
+          "publishedOn": "2026-12-03T12:00:00.000Z",
+          "wordCount": null,
+          "title": "How we measure alignment",
+          "imageUrl": null
+        },
+        {
+          "id": "https://openai.com/business/customer-stories/pillsbury",
+          "author": null,
+          "description": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+          "link": "https://openai.com/business/customer-stories/pillsbury",
+          "publishedOn": "2026-12-03T08:00:00.000Z",
+          "wordCount": null,
+          "title": "Pillsbury is rethinking access to its collective legal knowledge",
+          "imageUrl": null
+        },
+        {
+          "id": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "author": null,
+          "description": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+          "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "publishedOn": "2026-12-02T20:00:00.000Z",
+          "wordCount": null,
+          "title": "The demand for frontier intelligence",
+          "imageUrl": null
+        },
+        {
+          "id": "https://openai.com/business/customer-stories/leave-a-nest",
+          "author": null,
+          "description": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+          "link": "https://openai.com/business/customer-stories/leave-a-nest",
+          "publishedOn": "2026-12-02T20:00:00.000Z",
+          "wordCount": null,
+          "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "imageUrl": null
+        },
+        {
+          "id": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "author": null,
+          "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+          "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "publishedOn": "2026-12-02T08:00:00.000Z",
+          "wordCount": null,
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "imageUrl": null
+        },
+        {
+          "id": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "author": null,
+          "description": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+          "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "publishedOn": "2026-12-02T01:05:00.000Z",
+          "wordCount": null,
+          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "imageUrl": null
+        },
+        {
+          "id": "https://openai.com/business/customer-stories/godaddy",
+          "author": null,
+          "description": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+          "link": "https://openai.com/business/customer-stories/godaddy",
+          "publishedOn": "2026-12-02T00:00:00.000Z",
+          "wordCount": null,
+          "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+          "imageUrl": null
+        },
+        {
+          "id": "https://openai.com/business/customer-stories/momentic",
+          "author": null,
+          "description": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+          "link": "https://openai.com/business/customer-stories/momentic",
+          "publishedOn": "2026-12-02T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Momentic builds software tests that adapt as products change",
+          "imageUrl": null
+        },
         {
           "id": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
           "author": null,
@@ -3179,86 +3269,6 @@
           "wordCount": null,
           "title": "Accelerating engineering for the physical world",
           "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/cisco-cyber",
-          "author": null,
-          "description": "Cisco combines network intelligence with OpenAI models to strengthen enterprise security. Learn how it is building more adaptive defenses.",
-          "link": "https://openai.com/index/cisco-cyber",
-          "publishedOn": "2026-11-03T08:00:00.000Z",
-          "wordCount": null,
-          "title": "How Cisco defends at machine speed with OpenAI",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/heimstaden",
-          "author": null,
-          "description": "Discover how Heimstaden uses OpenAI’s ChatGPT Enterprise and Codex to transform property management, cut costs, and empower employees across Europe.",
-          "link": "https://openai.com/index/heimstaden",
-          "publishedOn": "2026-11-03T08:00:00.000Z",
-          "wordCount": null,
-          "title": "Heimstaden is changing residential real estate management with AI",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
-          "author": null,
-          "description": "Jill Hazelbaker will join OpenAI as Chief Corporate Affairs Officer, leading the company’s global communications and corporate positioning.",
-          "link": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
-          "publishedOn": "2026-11-03T00:00:00.000Z",
-          "wordCount": null,
-          "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-          "author": null,
-          "description": "OpenAI is raising Security Bug Bounty rewards and introducing report quality, loyalty, and priority campaign bonuses for independent security researchers.",
-          "link": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-          "publishedOn": "2026-11-02T18:00:00.000Z",
-          "wordCount": null,
-          "title": "Rewarding defenders with bigger bug bounties",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-          "author": null,
-          "description": "OpenAI is preparing its next internal security sprint with Cathedral Systems to test and strengthen its defenses using AI.",
-          "link": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-          "publishedOn": "2026-11-02T18:00:00.000Z",
-          "wordCount": null,
-          "title": "Preparing our next security sprint to harden OpenAI",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/scaling-git-at-openai",
-          "author": null,
-          "description": "How OpenAI built Pando, a Git-compatible backend designed for the scale of development that Codex makes possible.",
-          "link": "https://openai.com/index/scaling-git-at-openai",
-          "publishedOn": "2026-11-02T15:30:00.000Z",
-          "wordCount": null,
-          "title": "Scaling Git at OpenAI",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/grid-protectors-program",
-          "author": null,
-          "description": "OpenAI’s Grid Protectors Program will work with utilities to help future compute campuses support grid reliability and protect consumer electricity costs.",
-          "link": "https://openai.com/index/grid-protectors-program",
-          "publishedOn": "2026-11-02T15:00:00.000Z",
-          "wordCount": null,
-          "title": "Introducing the Grid Protectors Program",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/lifeval",
-          "author": null,
-          "description": "Introducing LifeVal, a benchmark measuring how well AI helps people complete everyday tasks, from finding childcare to managing finances and government paperwork.",
-          "link": "https://openai.com/index/lifeval",
-          "publishedOn": "2026-11-02T09:00:00.000Z",
-          "wordCount": null,
-          "title": "LifeVal",
-          "imageUrl": null
         }
       ]
     },
@@ -3267,6 +3277,22 @@
       "feedUrl": "https://www.interconnects.ai/feed",
       "siteUrl": "https://www.interconnects.ai",
       "articles": [
+        {
+          "id": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+          "author": "Nathan Lambert",
+          "description": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.",
+          "link": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+          "publishedOn": "2026-12-02T19:56:47.000Z",
+          "wordCount": null,
+          "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://api.substack.com/feed/podcast/227568972/e06605f1abe56118de9c6481827c7714.mp3",
+            "length": "0",
+            "type": "audio/mpeg"
+          },
+          "imageUrl": null
+        },
         {
           "id": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
           "author": "Nathan Lambert",
@@ -3322,6 +3348,26 @@
       "feedUrl": "https://www.alignmentforum.org/feed.xml",
       "siteUrl": "https://www.alignmentforum.org",
       "articles": [
+        {
+          "id": "E9autEXtf8kfaGhg8",
+          "author": "Teun van der Weij",
+          "description": "arXiv | Apollo Blog | Data | Code\nThis is the second of two posts. The first describes Apollo Research’s vision for RL dynamics.\nThe research agenda and broader judgments about the role of RL dynamics in reducing AI risk are those of the Apollo Research authors and do not necessarily reflect the views of the other authors or their institutions.\n\nTL;DR. Why do some model traits become more common during RL training, and which training pressures drive these changes? Identifying the training pressures that make misaligned traits more common is crucial to develop principled interventions that address the root cause.\nWe introduce Trait Selection Decomposition (TSD), a formal framework that describes these training pressures quantitatively. Quantitative measurements offer common ground for compa…",
+          "link": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection",
+          "publishedOn": "2026-12-03T16:57:23.000Z",
+          "wordCount": 343089,
+          "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+          "imageUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/o3xp05ucsyxtugckhxlu"
+        },
+        {
+          "id": "TEZthBYD3Qimmb6SK",
+          "author": "Teun van der Weij",
+          "description": "TL;DR. In this blog post, we argue for a science of RL dynamics as a crucial pillar in AI safety[1] to enable principled mitigations that remain robust for future RL training.[2]\nThis is the first post in a series of two. In our second post (arXiv), we describe a specific direction we pursued.\n\nWhich training pressures cause misaligned traits to change during RL? Are proposed mitigation techniques sufficient to eliminate all of these pressures, and will they remain successful post-RSI? Answering these questions requires understanding RL dynamics, that is, how traits (which include behaviors and cognitive patterns) of AI systems change during RL runs.\nSo far, RL dynamics has been predominantly studied empirically (Apollo Research, 2026; Anthropic, 2025; Schoen & Nitishinskaya, 2026; Pan et …",
+          "link": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics",
+          "publishedOn": "2026-12-03T16:46:24.000Z",
+          "wordCount": 18906,
+          "title": "Toward a science of RL dynamics",
+          "imageUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/TEZthBYD3Qimmb6SK/bloepk17bfsrorkf5abr"
+        },
         {
           "id": "o9dPGxEbpQrnasgDB",
           "author": "Linda Linsefors",
@@ -3471,26 +3517,6 @@
           "wordCount": 21196,
           "title": "Automating subtle emergent misalignment research",
           "imageUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/MuQDLAJyKJPFkw6q9/kyx1ehuto3a7cybcmbhp"
-        },
-        {
-          "id": "6qDn6H5XG5Hc6BJFe",
-          "author": "Chris_Leong",
-          "description": "Context: I created this to share before the start of courses I facilitate to provide a bunch of additional context and frames. I emphasise to students that these posts are to be considered as bonus content—not core curriculum content—and that as such they are really just there for students who want to go deeper, before or after the course. I also provide a lot of links; this is to make it easy for students to follow up anything that catches their interest. \nSome general thoughts on advice\nI suspect that most advice (including most of the advice I’ve given in the past) is bad. People have very different goals, personalities, skills and opportunities and unless you know someone them really well, it’s hard to cater advice to their circumstances. What one person needs to hear, may be the absol…",
-          "link": "https://www.alignmentforum.org/posts/6qDn6H5XG5Hc6BJFe/additional-course-context-for-ai-safety-fundamentals",
-          "publishedOn": "2026-11-02T15:02:41.000Z",
-          "wordCount": 32420,
-          "title": "Additional Course Context (for AI Safety Fundamentals; unofficial)",
-          "imageUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/6qDn6H5XG5Hc6BJFe/kr5vxjhh45mouqldt6e7"
-        },
-        {
-          "id": "5a4tuSNDNodPsiS26",
-          "author": "Steven Byrnes",
-          "description": "The “two kids in a trenchcoat” trope, in case you haven’t heard of it. Image sources: 1, 2\n\ntl;dr\nI go through three “coherence arguments”, related to (1) market competition, (2) AI self-reflection and self-modification, and (3) AI training algorithms. I argue that each of these implies a pressure for (something like) “being self-consistent”, and also a pressure for (something like) “only caring about long-term eventual outcomes, with ruthless indifference to anything else”. But the latter pressure tends to be weaker and/or more contingent than the former. So it's bad to lump them together and call them by the same name.\n1. An example “coherence argument” that I’ll focus on for most of the post\nI’ll talk about two other “coherence arguments” at the end (§6), but let’s start with the one ba…",
-          "link": "https://www.alignmentforum.org/posts/5a4tuSNDNodPsiS26/some-coherence-arguments-are-two-different-things-in-a",
-          "publishedOn": "2026-11-02T14:13:16.000Z",
-          "wordCount": 32894,
-          "title": "Some “coherence arguments” are two different things in a trenchcoat",
-          "imageUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto/SocialPreview/ub72li3m7kzbqjrgowu2"
         }
       ]
     }
