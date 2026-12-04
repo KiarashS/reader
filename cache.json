@@ -12,6 +12,16 @@
       "siteUrl": "https://towardsdatascience.com/",
       "articles": [
         {
+          "id": "https://towardsdatascience.com/qlora-fine-tuning-on-one-rtx-4090-doubled-qwens-working-blender-scripts/",
+          "author": "Shimin Zhang",
+          "description": "How QLoRA, gradient checkpointing, and loss chunking fit a 27B fine-tune into 24 GiB, trained overnight on 2,000 Sonnet-written diorama scripts.\nThe post QLoRA Fine-Tuning on One RTX 4090 Doubled Qwen's Working Blender Scripts appeared first on Towards Data Science.",
+          "link": "https://towardsdatascience.com/qlora-fine-tuning-on-one-rtx-4090-doubled-qwens-working-blender-scripts/",
+          "publishedOn": "2026-12-04T12:00:00.000Z",
+          "wordCount": null,
+          "title": "QLoRA Fine-Tuning on One RTX 4090 Doubled Qwen's Working Blender Scripts",
+          "imageUrl": null
+        },
+        {
           "id": "https://towardsdatascience.com/the-quantum-computing-stack-explained/",
           "author": "Pirmin Lemberger",
           "description": "A layer-by-layer map from competing qubit hardware to algorithmic primitives and transpilation, with the skills and players each layer needs.\nThe post The Quantum Computing Stack, Explained appeared first on Towards Data Science.",
@@ -880,36 +890,6 @@
           "wordCount": null,
           "title": "Beyond Classical: A Quantum Approach to Time-Series Prediction",
           "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/ai-will-do-your-job-that-should-be-good-news/",
-          "author": "James O'Brien",
-          "description": "The case for paying people to play when machines do the work\nThe post AI Will Do Your Job. That Should Be Good News. appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/ai-will-do-your-job-that-should-be-good-news/",
-          "publishedOn": "2026-11-03T15:30:00.000Z",
-          "wordCount": null,
-          "title": "AI Will Do Your Job. That Should Be Good News.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/a-good-shooter-or-just-a-good-shot-selector-using-python-to-find-out/",
-          "author": "Pol Marin",
-          "description": "In basketball, field-goal percentage tells us how often a player makes a shot. But what about the shots’ difficulty? Let's use Python and machine learning to separate shot selection from shot making.\nThe post A Good Shooter or Just a Good Shot Selector? Using Python to Find Out appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/a-good-shooter-or-just-a-good-shot-selector-using-python-to-find-out/",
-          "publishedOn": "2026-11-03T14:00:00.000Z",
-          "wordCount": null,
-          "title": "A Good Shooter or Just a Good Shot Selector? Using Python to Find Out",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/your-agent-works-in-the-demo-now-make-it-survive-monday/",
-          "author": "Gursimar Singh",
-          "description": "The demo is the easy part\nThe post Your Agent Works in the Demo. Now Make It Survive Monday. appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/your-agent-works-in-the-demo-now-make-it-survive-monday/",
-          "publishedOn": "2026-11-03T12:30:00.000Z",
-          "wordCount": null,
-          "title": "Your Agent Works in the Demo. Now Make It Survive Monday.",
-          "imageUrl": null
         }
       ]
     },
@@ -1111,6 +1091,16 @@
       "feedUrl": "https://huggingface.co/blog/feed.xml",
       "siteUrl": "https://huggingface.co/blog",
       "articles": [
+        {
+          "id": "https://huggingface.co/blog/qwen4",
+          "author": null,
+          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+          "link": "https://huggingface.co/blog/qwen4",
+          "publishedOn": "2026-12-04T00:00:00.000Z",
+          "wordCount": 2782,
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "imageUrl": "https://huggingface.co/blog/assets/qwen4/thumbnail.png"
+        },
         {
           "id": "https://huggingface.co/blog/allenai/molmo3",
           "author": null,
@@ -1570,26 +1560,6 @@
           "wordCount": 2460,
           "title": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
           "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/c1ik58RednXjcqrx5s2Fo.png"
-        },
-        {
-          "id": "https://huggingface.co/blog/allenai/statebench",
-          "author": null,
-          "description": "A Blog post by Ai2 on Hugging Face",
-          "link": "https://huggingface.co/blog/allenai/statebench",
-          "publishedOn": "2026-11-03T17:15:21.000Z",
-          "wordCount": 1949,
-          "title": "StateBench: Testing how language models track state changes over long documents",
-          "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/5g9HfQLFFaQE0fslWrxh0.png"
-        },
-        {
-          "id": "https://huggingface.co/blog/ibm-research/palette-deck-building",
-          "author": null,
-          "description": "A Blog post by IBM Research on Hugging Face",
-          "link": "https://huggingface.co/blog/ibm-research/palette-deck-building",
-          "publishedOn": "2026-11-03T16:35:36.000Z",
-          "wordCount": 2422,
-          "title": "Palette: teaching a small model to build decks in your design language",
-          "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/63890e3843d8b0797a0ad606/5pHD09UHuAK-6OyKGKimD.png"
         }
       ]
     },
@@ -1668,16 +1638,6 @@
           "wordCount": 10228,
           "title": "Formally verifying agent-written full-stack web apps with PDD Kit",
           "imageUrl": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/PDDKitRecap-TWLIFB-1200x627-1.jpg"
-        },
-        {
-          "id": "https://www.microsoft.com/en-us/research/?p=1192298",
-          "author": "Weishung Liu, Mike Walker",
-          "description": "Research Manager Mike Walker reflects on a career spanning hacker culture, cybersecurity, and AI, sharing lessons about trust, teamwork, leadership, and why solving difficult problems requires curiosity, judgment, agility—and an understanding of the rules.\nThe post Learn the rules: The hacker mindset appeared first on Microsoft Research.",
-          "link": "https://www.microsoft.com/en-us/research/podcast/learn-the-rules-the-hacker-mindset/",
-          "publishedOn": "2026-11-03T17:14:38.000Z",
-          "wordCount": 11136,
-          "title": "Learn the rules: The hacker mindset",
-          "imageUrl": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/WeishungMike-MSRPod_TW_LI_FB_1920x1080-1.jpg"
         }
       ]
     },
@@ -1956,6 +1916,26 @@
       "siteUrl": "https://imerit.ai/",
       "articles": [
         {
+          "id": "https://imerit.ai/?p=43464",
+          "author": "Srishty Sharon",
+          "description": "Train and evaluate in-cabin VLMs to explain robotaxi stops, slowdowns, and reroutes with accurate, calm, and passenger-friendly responses.\nThe post Gen AI in the Robotaxi: Training VLMs That Tell Passengers Why the Car Just Stopped appeared first on iMerit.",
+          "link": "https://imerit.ai/resources/blog/gen-ai-in-the-robotaxi-training-vlms-that-tell-passengers-why-the-car-just-stopped/",
+          "publishedOn": "2026-12-04T11:00:59.000Z",
+          "wordCount": 4192,
+          "title": "Gen AI in the Robotaxi: Training VLMs That Tell Passengers Why the Car Just Stopped",
+          "imageUrl": "https://imerit.ai/wp-content/uploads/2026/12/Feature-IMG-Gen-AI-in-the-Robotaxi-Training-VLMs-That-Tell-Passengers-Why-the-Car-Just-Stopped-scaled.jpg"
+        },
+        {
+          "id": "https://imerit.ai/?p=43455",
+          "author": "Srishty Sharon",
+          "description": "LLM judges produce inconsistent scores. Rubric design, calibration, and agreement tracking help build reliable human evaluation pipelines.\nThe post LLM Judges With Human Expert Review: What a Reliable Evaluation Pipeline Actually Looks Like appeared first on iMerit.",
+          "link": "https://imerit.ai/resources/blog/llm-judges-with-human-expert-review-what-a-reliable-evaluation-pipeline-actually-looks-like/",
+          "publishedOn": "2026-12-04T09:52:39.000Z",
+          "wordCount": 3972,
+          "title": "LLM Judges With Human Expert Review: What a Reliable Evaluation Pipeline Actually Looks Like",
+          "imageUrl": "https://imerit.ai/wp-content/uploads/2026/12/Feature-IMG-LLM-Judges-With-Human-Expert-Review-What-a-Reliable-Evaluation-Pipeline-Actually-Looks-Like-scaled.jpg"
+        },
+        {
           "id": "https://imerit.ai/?p=43435",
           "author": "Srishty Sharon",
           "description": "Driving rationale annotation helps AV teams validate VLM and VLA explanations, detect unfaithful reasoning, and improve model reliability.\nThe post Teaching a Car to Explain Itself: Annotating Driving Rationale So VLMs Can Be Validated, Not Just Trusted appeared first on iMerit.",
@@ -2097,6 +2077,17 @@
       "feedUrl": "https://www.analyticsvidhya.com/feed/",
       "siteUrl": "https://www.analyticsvidhya.com/",
       "articles": [
+        {
+          "id": "https://www.analyticsvidhya.com/?p=259179",
+          "author": "Vasu Deo Sankrityayan",
+          "description": "AI is getting better at tackling complex mathematical problems, including those that underpin modern encryption. Recent AI-assisted research from Anthropic has uncovered a theoretical approach to studying problems behind certain post-quantum cryptographic algorithms. However, it has not demonstrated a practical break. Meanwhile, technology companies have backed a faster transition to post-quantum cryptography, bringing renewed attention […]\nThe post Can AI Break Encryption? Anthropic’s Post-Quantum Research Explained appeared first on Analytics Vidhya.",
+          "link": "https://www.analyticsvidhya.com/blog/2026/12/can-ai-break-encryption/",
+          "publishedOn": "2026-12-04T12:17:00.000Z",
+          "wordCount": null,
+          "title": "Can AI Break Encryption? Anthropic’s Post-Quantum Research Explained",
+          "itunes": {},
+          "imageUrl": null
+        },
         {
           "id": "https://www.analyticsvidhya.com/?p=259166",
           "author": "Janvi Kumari",
@@ -2292,17 +2283,6 @@
           "publishedOn": "2026-11-04T12:24:18.000Z",
           "wordCount": null,
           "title": "7 Best AI Agent Collaboration Platforms in 2026",
-          "itunes": {},
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.analyticsvidhya.com/?p=258642",
-          "author": "Vasu Deo Sankrityayan",
-          "description": "Proprietary models are amazing! But sometimes what is of importance is configurability rather than raw power. This has led to the emergence of locally hosted models. Running AI locally gives users more control over their setup. With suitable hardware and tools like Ollama and LM Studio, capable models can run entirely on-device.  But which models are worth running, […]\nThe post Top 5 Local AI Models and How to Get Them appeared first on Analytics Vidhya.",
-          "link": "https://www.analyticsvidhya.com/blog/2026/11/local-ai-models/",
-          "publishedOn": "2026-11-03T12:06:15.000Z",
-          "wordCount": null,
-          "title": "Top 5 Local AI Models and How to Get Them",
           "itunes": {},
           "imageUrl": null
         }
@@ -3239,36 +3219,6 @@
           "wordCount": null,
           "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
           "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/introducing-images-2-6",
-          "author": null,
-          "description": "Images 2.6 brings faster image generation, GIF creation, more precise editing, and new API controls across ChatGPT, Codex, and the API.",
-          "link": "https://openai.com/index/introducing-images-2-6",
-          "publishedOn": "2026-11-04T00:00:00.000Z",
-          "wordCount": null,
-          "title": "Introducing Images 2.6",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/devrev-enterprise-self-service",
-          "author": null,
-          "description": "DevRev uses GPT-6.1 Sol to power Computer and Operator, balancing reasoning, speed, and cost for enterprise service.",
-          "link": "https://openai.com/index/devrev-enterprise-self-service",
-          "publishedOn": "2026-11-04T00:00:00.000Z",
-          "wordCount": null,
-          "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
-          "author": null,
-          "description": "Discover how ChatGPT and Codex are helping engineers accelerate CAD, PCB design, simulation, and other workflows across the physical world.",
-          "link": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
-          "publishedOn": "2026-11-03T12:00:00.000Z",
-          "wordCount": null,
-          "title": "Accelerating engineering for the physical world",
-          "imageUrl": null
         }
       ]
     },
@@ -3507,16 +3457,6 @@
           "wordCount": 39235,
           "title": "Desiderata for the Theory of Agents",
           "imageUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg"
-        },
-        {
-          "id": "MuQDLAJyKJPFkw6q9",
-          "author": "evhub",
-          "description": "Authors: Oscar Balcells Obeso, Richard Qi, Monte MacDiarmid, Evan Hubinger\nAbstract\n\nRed-teaming by humans is a vital part of model safety testing, but it may struggle to keep up as models improve. To test whether automated safety techniques could scale (which would allow us to turn more compute into progressively more safety confidence), we set up a deliberately one-sided game as a first test. We instructed a Claude model to write training data that would make a small research model misaligned while passing a monitor similar to those we use in production — one of several defenses we use — and we gave it that monitor to practice against. Given enough attempts, it succeeded, mostly by hiding the behavior in fiction and roleplay. While the data was optimized for this game and the resulting m…",
-          "link": "https://www.alignmentforum.org/posts/MuQDLAJyKJPFkw6q9/automating-subtle-emergent-misalignment-research",
-          "publishedOn": "2026-11-03T18:27:53.000Z",
-          "wordCount": 21196,
-          "title": "Automating subtle emergent misalignment research",
-          "imageUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/MuQDLAJyKJPFkw6q9/kyx1ehuto3a7cybcmbhp"
         }
       ]
     }
