@@ -12,6 +12,16 @@
       "siteUrl": "https://towardsdatascience.com/",
       "articles": [
         {
+          "id": "https://towardsdatascience.com/build-a-pdf-chatbot-for-your-website-with-gradio-and-hugging-face-zerogpu/",
+          "author": "Thomas Reid",
+          "description": "Retrieval-augmented generation with MiniLM embeddings and no vector database answers visitor questions about hours and services from a business PDF.\nThe post Build a PDF Chatbot for Your Website with Gradio and Hugging Face ZeroGPU appeared first on Towards Data Science.",
+          "link": "https://towardsdatascience.com/build-a-pdf-chatbot-for-your-website-with-gradio-and-hugging-face-zerogpu/",
+          "publishedOn": "2026-12-04T14:00:00.000Z",
+          "wordCount": null,
+          "title": "Build a PDF Chatbot for Your Website with Gradio and Hugging Face ZeroGPU",
+          "imageUrl": null
+        },
+        {
           "id": "https://towardsdatascience.com/qlora-fine-tuning-on-one-rtx-4090-doubled-qwens-working-blender-scripts/",
           "author": "Shimin Zhang",
           "description": "How QLoRA, gradient checkpointing, and loss chunking fit a 27B fine-tune into 24 GiB, trained overnight on 2,000 Sonnet-written diorama scripts.\nThe post QLoRA Fine-Tuning on One RTX 4090 Doubled Qwen's Working Blender Scripts appeared first on Towards Data Science.",
@@ -850,46 +860,6 @@
           "wordCount": null,
           "title": "Why a Tiny GPT Can Know Two Facts and Still Not Connect Them",
           "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/a-computational-analysis-of-womens-suffrage-in-historical-newspapers/",
-          "author": "Renish Joshi",
-          "description": "Using 600,546 digitized newspaper pages to measure how suffrage coverage changed from 1890 to 1920\nThe post A Computational Analysis of Women’s Suffrage in Historical Newspapers appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/a-computational-analysis-of-womens-suffrage-in-historical-newspapers/",
-          "publishedOn": "2026-11-04T15:30:00.000Z",
-          "wordCount": null,
-          "title": "A Computational Analysis of Women’s Suffrage in Historical Newspapers",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/how-to-combine-contradictory-filters-in-dax/",
-          "author": "Salvatore Cagliari",
-          "description": "Sometimes we need to calculate results based on contradictory filters. Without any action, these filters will lead to an empty result. Let's see how we can improve the data model to make it work.\nThe post How to Combine Contradictory Filters in DAX appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/how-to-combine-contradictory-filters-in-dax/",
-          "publishedOn": "2026-11-04T14:00:00.000Z",
-          "wordCount": null,
-          "title": "How to Combine Contradictory Filters in DAX",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/let-decision-models-guide-your-voice-assistant/",
-          "author": "Shuai Guo",
-          "description": "GPT-Live does the talking. A decision model tracks what’s confirmed and picks what to ask next.\nThe post Let Decision Models Guide Your Voice Assistant appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/let-decision-models-guide-your-voice-assistant/",
-          "publishedOn": "2026-11-04T12:30:00.000Z",
-          "wordCount": null,
-          "title": "Let Decision Models Guide Your Voice Assistant",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/beyond-classical-a-quantum-approach-to-time-series-prediction/",
-          "author": "Davinder Singh",
-          "description": "Introducing CoQS-LSTM, a Coherent Quantum Long Short-Term Memory Architecture\nThe post Beyond Classical: A Quantum Approach to Time-Series Prediction appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/beyond-classical-a-quantum-approach-to-time-series-prediction/",
-          "publishedOn": "2026-11-04T11:00:00.000Z",
-          "wordCount": null,
-          "title": "Beyond Classical: A Quantum Approach to Time-Series Prediction",
-          "imageUrl": null
         }
       ]
     },
@@ -997,16 +967,6 @@
           "wordCount": 9493,
           "title": "Fast Attention Kernels and Operator Fusion",
           "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/11/chris-boland-1_TNeW5SOhk-unsplash-scaled.jpg"
-        },
-        {
-          "id": "https://machinelearningmastery.com/?p=25706",
-          "author": "Kanwal Mehreen",
-          "description": "In this article, you will learn how to turn an open-weight language model into a decision model that classifies user intent, by fine-tuning Qwen3.5-4B on...",
-          "link": "https://machinelearningmastery.com/how-to-train-your-own-decision-model-like-jev-using-unsloth/",
-          "publishedOn": "2026-11-04T11:00:00.000Z",
-          "wordCount": 10283,
-          "title": "How to Train Your own Decision Model like Jev using Unsloth",
-          "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/11/mlm-how-to-train-your-own-decision-model-like-jev-using-unsloth-feature.png"
         }
       ]
     },
@@ -1015,6 +975,21 @@
       "feedUrl": "https://blog.ml.cmu.edu/feed/",
       "siteUrl": "https://blog.ml.cmu.edu",
       "articles": [
+        {
+          "id": "https://blog.ml.cmu.edu/?p=22770",
+          "author": "Varshini Elangovan",
+          "description": "Figure 1: Safety Nudges user interface. Image 1 shows an example conversation with a nudge, highlighting an inline “evidence span” that grounds the identified issue (A); the Issues detected chip appended to the most recent assistant message (B); and the nudge panel that opens when the chip is clicked, containing a description of the identified issue (C1), classification and risk level (C2), and feedback mechanism (C3). Image 2 shows the settings panel where the user can customize Safety Nudges, opened via the browser bar icon (D) and containing controls for analysis route (E1), sensitivity (E2), and to pause or resume Safety Nudges (E3). What if your browser could automatically flag a potentially misleading or overly agreeable chatbot response as you read it? We built Safety Nudges, a browser extension that draws attention to potential safety risks during everyday chatbot conversations. In a two-week field study with 45 frequent chatbot users, nearly all participants reported greater awareness of potential harms. The Case for User-Facing Safety Interventions AI chatbots like ChatGPT, Claude, and Gemini are becoming a ubiquitous part of everyday life. In 2026, about half of U.S. adults reported using one, up from about a third in 2024. Model developers are […]",
+          "link": "https://blog.ml.cmu.edu/2026/12/05/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/",
+          "publishedOn": "2026-12-05T05:11:19.000Z",
+          "wordCount": 2880,
+          "title": "Safety Nudges: Supporting User Judgment in the Age of AI Chatbots",
+          "enclosure": {
+            "url": "https://blog.ml.cmu.edu/wp-content/uploads/2026/12/featured_image.png",
+            "length": "319616",
+            "type": "image/png"
+          },
+          "imageUrl": "https://blog.ml.cmu.edu/wp-content/uploads/2026/12/featured_image.png"
+        },
         {
           "id": "https://blog.ml.cmu.edu/?p=22770",
           "author": "Varshini Elangovan",
@@ -1091,6 +1066,16 @@
       "feedUrl": "https://huggingface.co/blog/feed.xml",
       "siteUrl": "https://huggingface.co/blog",
       "articles": [
+        {
+          "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "author": null,
+          "description": "A Blog post by Multiverse Computing on Hugging Face",
+          "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "publishedOn": "2026-12-04T15:30:06.000Z",
+          "wordCount": 3374,
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png"
+        },
         {
           "id": "https://huggingface.co/blog/qwen4",
           "author": null,
@@ -1550,16 +1535,6 @@
           "wordCount": 2000,
           "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
           "imageUrl": "https://huggingface.co/blog/assets/phonon-closer-look/thumbnail.png"
-        },
-        {
-          "id": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
-          "author": null,
-          "description": "A Blog post by Dharma-AI on Hugging Face",
-          "link": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
-          "publishedOn": "2026-11-04T17:50:10.000Z",
-          "wordCount": 2460,
-          "title": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
-          "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/c1ik58RednXjcqrx5s2Fo.png"
         }
       ]
     },
@@ -1733,6 +1708,24 @@
       "feedUrl": "https://www.nasa.gov/feeds/podcasts/houston-we-have-a-podcast",
       "siteUrl": "https://www.nasa.gov/podcasts/houston-we-have-a-podcast/",
       "articles": [
+        {
+          "id": "461be926-efec-11f1-9ae6-635311d7712f",
+          "author": null,
+          "description": "Fernando Morales and D’Angelo Maestas explore how oxygen compatibility testing at White Sands Test Facility helps protect astronauts and critical spaceflight systems. Episode 447.",
+          "link": "https://www.nasa.gov/podcasts/houston-we-have-a-podcast/beyond-the-spark-the-oxygen-team-protecting-spaceflight/",
+          "publishedOn": "2026-12-04T14:09:00.000Z",
+          "wordCount": null,
+          "title": "Beyond the Spark: The Oxygen Team Protecting Spaceflight",
+          "itunes": {
+            "duration": "1682"
+          },
+          "enclosure": {
+            "url": "https://traffic.megaphone.fm/NATIONALAERONAUTICSANDSPACEADMINISTRATION9691361001.mp3",
+            "length": "0",
+            "type": "audio/mpeg"
+          },
+          "imageUrl": null
+        },
         {
           "id": "a2b4c2f6-e4ee-11f1-82d3-2bc24145e498",
           "author": null,
@@ -1916,6 +1909,16 @@
       "siteUrl": "https://imerit.ai/",
       "articles": [
         {
+          "id": "https://imerit.ai/?p=43480",
+          "author": "Srishty Sharon",
+          "description": "Audio deepfake detection requires adversarial datasets to tackle voice cloning, spoofing, and codec failures in biometric authentication.\nThe post Voice Deepfakes and the Data Challenge Behind Detection appeared first on iMerit.",
+          "link": "https://imerit.ai/resources/blog/voice-deepfakes-and-the-data-challenge-behind-detection/",
+          "publishedOn": "2026-12-04T17:32:29.000Z",
+          "wordCount": 3410,
+          "title": "Voice Deepfakes and the Data Challenge Behind Detection",
+          "imageUrl": "https://imerit.ai/wp-content/uploads/2026/12/Feature-IMG-Voice-Deepfakes-and-the-Data-Problem-on-the-Other-Side-scaled.jpg"
+        },
+        {
           "id": "https://imerit.ai/?p=43464",
           "author": "Srishty Sharon",
           "description": "Train and evaluate in-cabin VLMs to explain robotaxi stops, slowdowns, and reroutes with accurate, calm, and passenger-friendly responses.\nThe post Gen AI in the Robotaxi: Training VLMs That Tell Passengers Why the Car Just Stopped appeared first on iMerit.",
@@ -2049,26 +2052,6 @@
           "wordCount": 2815,
           "title": "How to Know When a Computer Vision Dataset Is Ready to Train",
           "imageUrl": "https://imerit.ai/wp-content/uploads/2026/09/Feature-IMG-Feature-IMG-Why-the-Rarest-AV-Scenarios-Are-Also-the-Most-Expensive-to-Miss.png"
-        },
-        {
-          "id": "https://imerit.ai/?p=42938",
-          "author": "Srishty Sharon",
-          "description": "iMerit launches Ango Scholars, automating onboarding, assessments, contracts, and payments for its 30,000+ global domain experts worldwide.\nThe post Introducing iMerit Scholars: A Domain Expert Network Powered by Ango Hub appeared first on iMerit.",
-          "link": "https://imerit.ai/resources/blog/introducing-imerit-scholars-a-domain-expert-network-powered-by-ango-hub/",
-          "publishedOn": "2026-11-04T15:07:40.000Z",
-          "wordCount": 2591,
-          "title": "Introducing iMerit Scholars: A Domain Expert Network Powered by Ango Hub",
-          "imageUrl": "https://imerit.ai/wp-content/uploads/2026/11/Feature-IMG-Introducing-Ango-Scholars-The-Platform-Powering-iMerits-Domain-Expert-Network-scaled.jpg"
-        },
-        {
-          "id": "https://imerit.ai/?p=42938",
-          "author": "Srishty Sharon",
-          "description": "iMerit launches Ango Scholars, automating onboarding, assessments, contracts, and payments for its 30,000+ global domain experts worldwide.\nThe post Introducing Ango Scholars: The Platform Powering iMerit’s Domain Expert Network appeared first on iMerit.",
-          "link": "https://imerit.ai/resources/blog/introducing-ango-scholars-the-platform-powering-imerits-domain-expert-network/",
-          "publishedOn": "2026-11-04T15:07:40.000Z",
-          "wordCount": 2584,
-          "title": "Introducing Ango Scholars: The Platform Powering iMerit’s Domain Expert Network",
-          "imageUrl": "https://imerit.ai/wp-content/uploads/2026/11/Feature-IMG-Introducing-Ango-Scholars-The-Platform-Powering-iMerits-Domain-Expert-Network-scaled.jpg"
         }
       ]
     },
@@ -2274,17 +2257,6 @@
           "title": "GPT Image 2.6: The Best Image Generation Model Just Got an Upgrade!",
           "itunes": {},
           "imageUrl": null
-        },
-        {
-          "id": "https://www.analyticsvidhya.com/?p=258705",
-          "author": "Vasu Deo Sankrityayan",
-          "description": "Building an AI agent is one thing. Making it available to an entire team is another. Shared access, permissions, integrations, and reusable workflows determine whether an agent becomes a reliable team resource or another setup everyone must recreate. Platforms approach this differently. Some share a single assistant, others coordinate multiple agents, while some distribute independent […]\nThe post 7 Best AI Agent Collaboration Platforms in 2026 appeared first on Analytics Vidhya.",
-          "link": "https://www.analyticsvidhya.com/blog/2026/11/best-ai-agent-collaboration-platforms/",
-          "publishedOn": "2026-11-04T12:24:18.000Z",
-          "wordCount": null,
-          "title": "7 Best AI Agent Collaboration Platforms in 2026",
-          "itunes": {},
-          "imageUrl": null
         }
       ]
     },
@@ -2340,6 +2312,26 @@
       "feedUrl": "https://openai.com/news/rss.xml",
       "siteUrl": "https://openai.com/news",
       "articles": [
+        {
+          "id": "https://openai.com/index/expanding-ai-access-california-government",
+          "author": null,
+          "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+          "link": "https://openai.com/index/expanding-ai-access-california-government",
+          "publishedOn": "2026-12-04T16:00:00.000Z",
+          "wordCount": null,
+          "title": "Expanding AI access for California’s public servants",
+          "imageUrl": null
+        },
+        {
+          "id": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "author": null,
+          "description": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+          "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "publishedOn": "2026-12-04T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Sierra completes 3 months of work in 2 days with Codex",
+          "imageUrl": null
+        },
         {
           "id": "https://openai.com/business/customer-stories/intuit",
           "author": null,
@@ -3189,36 +3181,6 @@
           "wordCount": null,
           "title": "Franklin Templeton uses OpenAI to support investment research",
           "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/openai-to-acquire-pierre",
-          "author": null,
-          "description": "OpenAI will acquire Pierre Computer Company, expanding Codex’s tools for building, understanding, and reviewing code.",
-          "link": "https://openai.com/index/openai-to-acquire-pierre",
-          "publishedOn": "2026-11-04T14:30:00.000Z",
-          "wordCount": null,
-          "title": "OpenAI to acquire Pierre Computer Company, Inc.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/a-thousand-fewer-paths-to-root",
-          "author": null,
-          "description": "OpenAI built an autonomous pipeline that found, validated, and generated patches for 948 local privilege-escalation vulnerabilities in the Linux kernel.",
-          "link": "https://openai.com/index/a-thousand-fewer-paths-to-root",
-          "publishedOn": "2026-11-04T08:00:00.000Z",
-          "wordCount": null,
-          "title": "A thousand fewer paths to root",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/daybreak-red-aws-govcloud",
-          "author": null,
-          "description": "Daybreak Red brings GPT-5.6 Cyber to approved customers in AWS GovCloud (US-East) through Amazon Bedrock for authorized cybersecurity work.",
-          "link": "https://openai.com/index/daybreak-red-aws-govcloud",
-          "publishedOn": "2026-11-04T07:00:00.000Z",
-          "wordCount": null,
-          "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
-          "imageUrl": null
         }
       ]
     },
@@ -3274,22 +3236,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/ecd978b1-9b6a-4a7d-9324-356397d10839_3182x1790.png"
-        },
-        {
-          "id": "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
-          "author": "Nathan Lambert",
-          "description": "Our first open model economy research note for paid subscribers.",
-          "link": "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
-          "publishedOn": "2026-11-04T16:35:44.000Z",
-          "wordCount": null,
-          "title": "How big is the open model economy today?",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!hFZ7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c5f2798-10bc-487a-8932-5f851ad61b24_1600x840.svg",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!hFZ7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c5f2798-10bc-487a-8932-5f851ad61b24_1600x840.svg"
         }
       ]
     },
@@ -3298,6 +3244,16 @@
       "feedUrl": "https://www.alignmentforum.org/feed.xml",
       "siteUrl": "https://www.alignmentforum.org",
       "articles": [
+        {
+          "id": "HSHzrZgTK7DC3YHeG",
+          "author": "Steven Byrnes",
+          "description": "Previous: 2025, 2024, 2022\n\n\n“Our greatest fear should not be of failure, but of succeeding at something that doesn't really matter.” –attributed to DL Moody\n\n\nJASON: “We can get mythical animals? Maybe I’ll get a [robustly positive AI x-risk intervention].”\nELEANOR: “[Robustly positive AI x-risk interventions] are real.”\nJASON: “That’s the spirit, Eleanor. They’re real to me too.”\n–After a The Good Place meme by @Linch\n1. Background & threat model\n(copied from last year, with minor updates)\nThe main threat model I’m working to address is the same as it’s been since I was hobby-blogging about AGI safety in 2019. Basically (see “Foom & Doom 1” (2025)), I think that:\n\nThe “secret sauce” of human intelligence is a big uniform-ish learning algorithm centered around the cortex;\nThis learning al…",
+          "link": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans",
+          "publishedOn": "2026-12-04T15:11:24.000Z",
+          "wordCount": 22316,
+          "title": "My AGI safety research: 2026 review, ’27 plans",
+          "imageUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/z4e1tcus1kackgmgrucz"
+        },
         {
           "id": "E9autEXtf8kfaGhg8",
           "author": "Teun van der Weij",
@@ -3437,26 +3393,6 @@
           "wordCount": 24020,
           "title": "OpenAI: Astra covertly underperforms on safety research",
           "imageUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/eKe7fky8kSt9DCJxZ/f4n7jqeksoz2zqjyrq4g"
-        },
-        {
-          "id": "MrWZfxHCEgm7uvHJj",
-          "author": "Chris_Leong",
-          "description": "I'm continuing to share some notes I created for myself to use when I facilitate AI safety courses. I really like using Ilya: the AI scientist shaping the world as a way of engaging students at the start of a course. The video primarily focuses on the way that AI could go wrong, however, it also starts with “Now, AI is a great thing…”, so it naturally leads to a discussion of positive and negative futures.\n\nPositive Futures:\n\nOne obvious resource on positive futures Foresight Institute’s Existential Hope website. I’ve browsed their content in the past, some of it is kind of interesting, but honestly, I found view it as mostly pretty mid. They also run a fellowship which has an existential hope stream:\nThey recently released The AI future nobody is showing you, which resulted in a wide rang…",
-          "link": "https://www.alignmentforum.org/posts/MrWZfxHCEgm7uvHJj/positive-and-negative-ai-futures",
-          "publishedOn": "2026-11-04T17:32:27.000Z",
-          "wordCount": 25762,
-          "title": "Positive and Negative AI Futures",
-          "imageUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/MrWZfxHCEgm7uvHJj/fm1lyzogwvtf5fb3vr0r"
-        },
-        {
-          "id": "sqjti8dxcKSvZJikd",
-          "author": "Vanessa Kosoy",
-          "description": "TLDR: I give informal conceptual desiderata for the theory of agents we need to solve ASI alignment, and show a few examples of how existing theories fall short of these desiderata.\nA Theory of What?\nThe word \"agent\" is often used in the AI safety discourse and in other research communities, but the intended meaning and scope of this concept varies substantially. For the purpose of this sequence, I informally define an agent to be a system with inputs (\"observations\") and outputs (\"actions\") that is effective at steering its environment in the direction of particular preferences, for a large variety of different environments. To do so, it arguably has to create a sophisticated model of the environment\n      [1]\n    , and use this model to build a long-term plan. Moreover, it has to continu…",
-          "link": "https://www.alignmentforum.org/posts/sqjti8dxcKSvZJikd/desiderata-for-the-theory-of-agents",
-          "publishedOn": "2026-11-04T11:25:12.000Z",
-          "wordCount": 39235,
-          "title": "Desiderata for the Theory of Agents",
-          "imageUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg"
         }
       ]
     }
