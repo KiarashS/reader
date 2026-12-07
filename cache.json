@@ -12,6 +12,26 @@
       "siteUrl": "https://towardsdatascience.com/",
       "articles": [
         {
+          "id": "https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/",
+          "author": "Chaim Rand",
+          "description": "Memory caps and client priorities let Qwen3.8-27B run beside a ViT training job on four L40S GPUs: 1.8× slower first tokens, 12.9% less training throughput.\nThe post Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS appeared first on Towards Data Science.",
+          "link": "https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/",
+          "publishedOn": "2026-12-06T15:00:00.000Z",
+          "wordCount": null,
+          "title": "Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS",
+          "imageUrl": null
+        },
+        {
+          "id": "https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/",
+          "author": "Partha Sarkar",
+          "description": "Built for platform teams moving past POCs: how LiteLLM failover, MCP tool catalogs, and OPA Rego rules keep agents portable and auditable.\nThe post A Practitioner's Guide to 6 Enterprise AI Architecture Patterns appeared first on Towards Data Science.",
+          "link": "https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/",
+          "publishedOn": "2026-12-06T13:00:00.000Z",
+          "wordCount": null,
+          "title": "A Practitioner's Guide to 6 Enterprise AI Architecture Patterns",
+          "imageUrl": null
+        },
+        {
           "id": "https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/",
           "author": "Javier Marín Valenzuela",
           "description": "An ablation on 7,537 cases shows a plain softmax with a threshold falls to 61% right decisions, while models trained on no-answer cases reach about 69%.\nThe post Why Softmax Classifiers Never Say \"None\" Until You Train on No-Answer Cases appeared first on Towards Data Science.",
@@ -800,46 +820,6 @@
           "wordCount": null,
           "title": "How to Prioritize Product Feedback by Revenue at Risk",
           "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/how-to-measure-ai-adoption-performance-and-roi-with-12-kpis/",
-          "author": "Weiwei Hu",
-          "description": "Includes a worked example with 50 users and $110,000 in first-year cost, plus baselines, targets, and ownership rules for every AI initiative.\nThe post How to Measure AI Adoption, Performance, and ROI With 12 KPIs appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/how-to-measure-ai-adoption-performance-and-roi-with-12-kpis/",
-          "publishedOn": "2026-11-06T16:30:00.000Z",
-          "wordCount": null,
-          "title": "How to Measure AI Adoption, Performance, and ROI With 12 KPIs",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/how-to-manage-python-environments-with-uv-instead-of-venv-and-pip/",
-          "author": "Sara A. Metwalli",
-          "description": "A side-by-side walkthrough of venv plus pip and uv init, uv add, uv run, and uv sync, with a lockfile that recreates the project on another machine.\nThe post How to Manage Python Environments with uv Instead of venv and pip appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/how-to-manage-python-environments-with-uv-instead-of-venv-and-pip/",
-          "publishedOn": "2026-11-06T15:00:00.000Z",
-          "wordCount": null,
-          "title": "How to Manage Python Environments with uv Instead of venv and pip",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/build-your-first-multi-tool-ai-agent-with-ollama-and-python/",
-          "author": "Thomas Reid",
-          "description": "AI Agents for Beginners, Part 2: The agent picks between three database tools, uses each result to choose its next call, and stops at an eight-turn circuit-breaker if it gets stuck.\nThe post Build Your First Multi-Tool AI Agent with Ollama and Python appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/build-your-first-multi-tool-ai-agent-with-ollama-and-python/",
-          "publishedOn": "2026-11-06T13:30:00.000Z",
-          "wordCount": null,
-          "title": "Build Your First Multi-Tool AI Agent with Ollama and Python",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/give-your-python-ai-agent-persistent-memory-with-one-json-file/",
-          "author": "Mahnoor Javed",
-          "description": "Three Python classes, an OpenRouter key, and gpt-4.1-mini give the agent a calculator, a stub web search, and conversation recall that survives restarts.\nThe post Give Your Python AI Agent Persistent Memory with One JSON File appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/give-your-python-ai-agent-persistent-memory-with-one-json-file/",
-          "publishedOn": "2026-11-06T12:00:00.000Z",
-          "wordCount": null,
-          "title": "Give Your Python AI Agent Persistent Memory with One JSON File",
-          "imageUrl": null
         }
       ]
     },
@@ -848,6 +828,106 @@
       "feedUrl": "https://machinelearningmastery.com/blog/feed/",
       "siteUrl": "https://machinelearningmastery.com/blog/",
       "articles": [
+        {
+          "id": "https://machinelearningmastery.com/?p=25762",
+          "author": "Adrian Tam",
+          "description": "Overview This post is divided into three parts; they are: • From Static to Continuous Batching • An Iteration-Level Scheduler • Token Budgets and Prefill Policy From Static to Continuous Batching Static batching groups requests before execution and keeps the group together until all finish.",
+          "link": "https://machinelearningmastery.com/continuous-batching-and-scheduling/",
+          "publishedOn": "2026-12-04T16:06:58.000Z",
+          "wordCount": 8748,
+          "title": "Continuous Batching and Scheduling: An Introduction",
+          "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/12/ambitious-studio-rick-barrett-x5hFSPUT8uU-unsplash-scaled.jpg"
+        },
+        {
+          "id": "https://machinelearningmastery.com/?p=25644",
+          "author": "Shittu Olumide",
+          "description": "In this article, you will learn how to send each step of an AI agent to the right model, escalate to a stronger model when...",
+          "link": "https://machinelearningmastery.com/model-routing-for-ai-agents-send-each-step-to-the-right-llm-in-python/",
+          "publishedOn": "2026-12-04T11:00:00.000Z",
+          "wordCount": 11822,
+          "title": "Model Routing for AI Agents: Send Each Step to the Right LLM in Python",
+          "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/12/mlm-model-routing-for-ai-agents-send-each-step-to-the-right-llm-in-python-feature-2.webp"
+        },
+        {
+          "id": "https://machinelearningmastery.com/?p=25990",
+          "author": "Iván Palomares Carrascosa",
+          "description": "Looking at the diagram, it is not difficult to notice the classic LLM overconfidence issue.",
+          "link": "https://machinelearningmastery.com/calibrating-scikit-llm-classifiers-knowing-when-to-trust-an-llm-prediction/",
+          "publishedOn": "2026-12-03T11:00:53.000Z",
+          "wordCount": 9077,
+          "title": "Calibrating Scikit-LLM Classifiers: Knowing When to Trust an LLM Prediction",
+          "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/11/mlm-calibrating-scikit-llm-classifiers-knowing-when-to-trust-an-llm-prediction-feature.webp"
+        },
+        {
+          "id": "https://machinelearningmastery.com/?p=26123",
+          "author": "Iván Palomares Carrascosa",
+          "description": "In this article, you will learn how to build a lightweight, reusable LLM evaluation harness in Python that combines exact-match scoring, an LLM-as-a-judge, and versioned...",
+          "link": "https://machinelearningmastery.com/build-a-lightweight-llm-evaluation-harness-in-python/",
+          "publishedOn": "2026-12-02T11:00:00.000Z",
+          "wordCount": 10430,
+          "title": "Build a Lightweight LLM Evaluation Harness in Python",
+          "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/12/mlm-build-a-lightweight-llm-evaluation-harness-in-python-feature.webp"
+        },
+        {
+          "id": "https://machinelearningmastery.com/?p=25761",
+          "author": "Adrian Tam",
+          "description": "Overview This post is divided into four parts; they are: • The Request Path • A Minimal Asynchronous Engine • Cancellation, Backpressure, and Failure • Metrics and Production Interfaces The Request Path A text-generation workflow from request to response has several components: <img class=\"aligncenter\" src=\"https://machinelearningmastery.",
+          "link": "https://machinelearningmastery.com/anatomy-of-an-llm-serving-engine/",
+          "publishedOn": "2026-12-01T13:06:56.000Z",
+          "wordCount": 9247,
+          "title": "Anatomy of an LLM Serving Engine",
+          "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/12/taylor-floyd-mews-5CY9gTo0rJk-unsplash-scaled.jpg"
+        },
+        {
+          "id": "https://machinelearningmastery.com/?p=26090",
+          "author": "Bala Priya C",
+          "description": "Decode sits on the left.",
+          "link": "https://machinelearningmastery.com/llm-inference-engineering-roadmap/",
+          "publishedOn": "2026-12-01T11:00:00.000Z",
+          "wordCount": 9704,
+          "title": "LLM Inference Engineering Roadmap",
+          "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/12/mlm-llm-inference-engineering-roadmap-feature.webp"
+        },
+        {
+          "id": "https://machinelearningmastery.com/?p=25548",
+          "author": "Shittu Olumide",
+          "description": "In this article, you will learn how to build a working MCP client in Python with the official MCP Python SDK 2.0, connect it to...",
+          "link": "https://machinelearningmastery.com/building-an-mcp-client-in-python-from-scratch/",
+          "publishedOn": "2026-11-30T11:00:00.000Z",
+          "wordCount": 10403,
+          "title": "Building an MCP Client in Python from Scratch",
+          "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/11/mlm-building-an-mcp-client-in-python-from-scratch-feature-1024x512.webp"
+        },
+        {
+          "id": "https://machinelearningmastery.com/?p=25759",
+          "author": "Adrian Tam",
+          "description": "Overview This post is divided into four parts; they are: • The Cost of a Long Context • Chunked Prefill • Managing Long-Lived KV State • Selecting Useful Context The Cost of a Long Context For full causal attention over a prompt of $N$ tokens, prefill attention computes a triangular portion of an $N \\times N$ score matrix.",
+          "link": "https://machinelearningmastery.com/long-context-inference/",
+          "publishedOn": "2026-11-28T22:06:56.000Z",
+          "wordCount": 8495,
+          "title": "Long-Context Inference",
+          "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/11/mike-erskine-FBzCVmJcVoY-unsplash-scaled.jpg"
+        },
+        {
+          "id": "https://machinelearningmastery.com/?p=25900",
+          "author": "Iván Palomares Carrascosa",
+          "description": "In this article, you will learn how to build a Proposer-Critic-Judge verification loop in Python with a single small open model, and how to measure...",
+          "link": "https://machinelearningmastery.com/building-a-multi-agent-verification-loop-in-python-with-small-open-models/",
+          "publishedOn": "2026-11-27T11:00:00.000Z",
+          "wordCount": 8881,
+          "title": "Building a Multi-Agent Verification Loop in Python with Small Open Models",
+          "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/11/mlm-building-a-multi-agent-verification-loop-in-python-with-small-open-models-feature.webp"
+        },
+        {
+          "id": "https://machinelearningmastery.com/?p=25758",
+          "author": "Adrian Tam",
+          "description": "Overview This post is divided into five parts; they are: • Reusing Prefill Work • Finding the Longest Cached Prefix • Block Hashes, Radix Trees, and Compatibility • Designing Prompts for Reuse • Capacity and Measurement Reusing Prefill Work During prefill, every layer computes keys and values for every prompt token.",
+          "link": "https://machinelearningmastery.com/prefix-caching-and-prompt-reuse/",
+          "publishedOn": "2026-11-26T17:06:54.000Z",
+          "wordCount": 8726,
+          "title": "Prefix Caching and Prompt Reuse",
+          "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/11/k-mitch-hodge-plDqAUdS-68-unsplash-scaled.jpg"
+        },
         {
           "id": "https://machinelearningmastery.com/?p=25933",
           "author": "Nahla Davies",
@@ -955,6 +1035,21 @@
       "feedUrl": "https://blog.ml.cmu.edu/feed/",
       "siteUrl": "https://blog.ml.cmu.edu",
       "articles": [
+        {
+          "id": "https://blog.ml.cmu.edu/?p=22808",
+          "author": "Naveen Raman",
+          "description": "CMU researchers are presenting 246 papers at the Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026), held from December 6-12 at the International Convention Centre in Sydney, Australia. Here is a quick overview of the areas our researchers are working on: Here are our most frequent collaborator institutions: CMU at NeurIPS 2026 Table of Contents Oral Papers Spotlight Papers Poster Papers Applications Computer Vision Data-centric AI Deep Learning General Machine Learning Optimization Probabilistic Methods Reinforcement Learning Social Aspects Theory Uncategorized Oral Papers CausalBind: Causal Modeling and Learning for Protein-Molecule Virtual Screening Authors: Loka Li (MBZUAI), Jin Tian (Mohamed bin Zayed University of Artificial Intelligence), Kun Zhang (CMU & MBZUAI) Finding a new medicine is like searching for a needle in a haystack: which of millions of candidate molecules will attach to a disease-related protein? Computers can speed up this search, but today’s AI tools usually compare a protein and a molecule as whole objects, so they can pick up misleading patterns that fail on new proteins or new kinds of molecules. Yet binding works more like a handshake: what matters is the few points where the two meet, not everything else. The authors built this insight into an […]",
+          "link": "https://blog.ml.cmu.edu/2026/12/06/carnegie-mellon-at-neurips-2026/",
+          "publishedOn": "2026-12-07T02:54:52.000Z",
+          "wordCount": 18848,
+          "title": "Carnegie Mellon at NeurIPS 2026",
+          "enclosure": {
+            "url": "https://blog.ml.cmu.edu/wp-content/uploads/2026/11/sydney_conference_center.jpeg",
+            "length": "160098",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://blog.ml.cmu.edu/wp-content/uploads/2026/11/sydney_conference_center.jpeg"
+        },
         {
           "id": "https://blog.ml.cmu.edu/?p=22770",
           "author": "Varshini Elangovan",
@@ -1475,36 +1570,6 @@
           "wordCount": 2457,
           "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
           "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/6ab2f79bd8000a811c648a32/xZT8tg4be3bgZIx2EQS_m.png"
-        },
-        {
-          "id": "https://huggingface.co/blog/allenai/toyblocks",
-          "author": null,
-          "description": "A Blog post by Ai2 on Hugging Face",
-          "link": "https://huggingface.co/blog/allenai/toyblocks",
-          "publishedOn": "2026-11-06T14:00:48.000Z",
-          "wordCount": 4378,
-          "title": "ToyBlocks: A controlled world for robot learning and evaluation",
-          "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/OAJMu2jr7i5jVAbmsKdZW.jpeg"
-        },
-        {
-          "id": "https://huggingface.co/blog/open-asr-leaderboard-liva",
-          "author": null,
-          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-          "link": "https://huggingface.co/blog/open-asr-leaderboard-liva",
-          "publishedOn": "2026-11-06T00:00:00.000Z",
-          "wordCount": 807,
-          "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
-          "imageUrl": "https://huggingface.co/blog/assets/open-asr-leaderboard-liva/thumbnail.png"
-        },
-        {
-          "id": "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation",
-          "author": null,
-          "description": "A Blog post by NVIDIA on Hugging Face",
-          "link": "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation",
-          "publishedOn": "2026-11-05T19:35:16.000Z",
-          "wordCount": 2099,
-          "title": "New NVIDIA Cosmos 3 Open Models for Interactive World Simulation",
-          "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/677c471f8b4c4e271e57eaa5/rtmGVvFdD6JqkjBc26vsp.png"
         }
       ]
     },
@@ -1767,24 +1832,6 @@
           },
           "enclosure": {
             "url": "https://traffic.megaphone.fm/NATIONALAERONAUTICSANDSPACEADMINISTRATION1369565567.mp3",
-            "length": "0",
-            "type": "audio/mpeg"
-          },
-          "imageUrl": null
-        },
-        {
-          "id": "0c3cbec0-d9ed-11f1-aa44-6f7280e097f8",
-          "author": null,
-          "description": "NASA’s Houston We Have a Podcast kicks off a new series in collaboration with White Sands Test Facility, introducing series producer and host Kathryn Martinez and exploring the facility’s unique capabilities. Episode 444",
-          "link": "https://www.nasa.gov/podcasts/houston-we-have-a-podcast/the-gunslingers-of-white-sands/",
-          "publishedOn": "2026-11-06T14:19:00.000Z",
-          "wordCount": null,
-          "title": "The Gunslingers of White Sands",
-          "itunes": {
-            "duration": "2568"
-          },
-          "enclosure": {
-            "url": "https://traffic.megaphone.fm/NATIONALAERONAUTICSANDSPACEADMINISTRATION4098454952.mp3",
             "length": "0",
             "type": "audio/mpeg"
           },
@@ -3110,36 +3157,6 @@
           "wordCount": null,
           "title": "How VistaPrint helps small businesses get the word out",
           "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/partnering-with-hacktron",
-          "author": null,
-          "description": "OpenAI is partnering with Hacktron to find vulnerabilities, test connections with third-party services, and strengthen defenses with frontier AI.",
-          "link": "https://openai.com/index/partnering-with-hacktron",
-          "publishedOn": "2026-11-06T08:00:00.000Z",
-          "wordCount": null,
-          "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-          "author": null,
-          "description": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science.",
-          "link": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-          "publishedOn": "2026-11-06T00:00:00.000Z",
-          "wordCount": null,
-          "title": "Measuring how AI agents handle everyday wet-lab science",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/cultfit-builds-with-codex",
-          "author": null,
-          "description": "Cult.fit is using Codex to help teams across functions build tools, move faster, and change how work gets done.",
-          "link": "https://openai.com/index/cultfit-builds-with-codex",
-          "publishedOn": "2026-11-05T20:00:00.000Z",
-          "wordCount": null,
-          "title": "Cult.fit builds operational muscle with Codex",
-          "imageUrl": null
         }
       ]
     },
@@ -3332,16 +3349,6 @@
           "wordCount": 33993,
           "title": "Notes on Take-Off Speeds and RSI",
           "imageUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/ft9hzw82v7FRDKmpn/oey3bl8hxtfrv7dg8qwu"
-        },
-        {
-          "id": "N5AmYkRks5CqAxvBg",
-          "author": "Zach Stein-Perlman",
-          "description": "Executive summary\nFrom August 12 to October 29, 2026, METR staff performed a high-access evaluation at Anthropic to assess the degree to which AI is accelerating AI R&D. If AI systems started to significantly accelerate further AI development, this could lead to a sudden emergence of extreme and risky capabilities.\nAnthropic offered unprecedented access to internal data on their AI R&D process, including a variety of metrics on pretraining, reinforcement learning (RL), training compute in each domain, benchmark scores for internal models, AI speedup analyses, forecasts of a future model’s metrics, and interviews with relevant staff.\nIn our first section, we share our subjective conclusions about risk. We now believe that:\n\nAs of October 2026, Anthropic is likely improving the capabilities …",
-          "link": "https://www.alignmentforum.org/posts/N5AmYkRks5CqAxvBg/metr-independent-assessment-of-ai-r-and-d-acceleration-at",
-          "publishedOn": "2026-11-05T19:06:38.000Z",
-          "wordCount": 20818,
-          "title": "METR: Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
-          "imageUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/N5AmYkRks5CqAxvBg/ibnzhjkl7lgql1usarjl"
         }
       ]
     }
