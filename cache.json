@@ -12,6 +12,26 @@
       "siteUrl": "https://towardsdatascience.com/",
       "articles": [
         {
+          "id": "https://towardsdatascience.com/pip-vs-poetry-vs-uv-tested-uv-wins-cached-installs-at-689-seconds/",
+          "author": "Sara A. Metwalli",
+          "description": "Five runs on Windows 11 with Python 3.12 timed cold installs, cached installs, and lockfile syncs for a NumPy, Pandas, and JupyterLab project.\nThe post pip vs. Poetry vs. uv, Tested: uv Wins Cached Installs at 6.89 Seconds appeared first on Towards Data Science.",
+          "link": "https://towardsdatascience.com/pip-vs-poetry-vs-uv-tested-uv-wins-cached-installs-at-689-seconds/",
+          "publishedOn": "2026-12-07T14:00:00.000Z",
+          "wordCount": null,
+          "title": "pip vs. Poetry vs. uv, Tested: uv Wins Cached Installs at 6.89 Seconds",
+          "imageUrl": null
+        },
+        {
+          "id": "https://towardsdatascience.com/graph-memory-for-coding-agents-explained-with-a-claude-code-plugin/",
+          "author": "Tomaz Bratanic",
+          "description": "Hooks push file- and command-specific knowledge into context, a Haiku judge retires stale items.\nThe post Graph Memory for Coding Agents, Explained With a Claude Code Plugin appeared first on Towards Data Science.",
+          "link": "https://towardsdatascience.com/graph-memory-for-coding-agents-explained-with-a-claude-code-plugin/",
+          "publishedOn": "2026-12-07T12:00:00.000Z",
+          "wordCount": null,
+          "title": "Graph Memory for Coding Agents, Explained With a Claude Code Plugin",
+          "imageUrl": null
+        },
+        {
           "id": "https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/",
           "author": "Chaim Rand",
           "description": "Memory caps and client priorities let Qwen3.8-27B run beside a ViT training job on four L40S GPUs: 1.8× slower first tokens, 12.9% less training throughput.\nThe post Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS appeared first on Towards Data Science.",
@@ -800,26 +820,6 @@
           "wordCount": null,
           "title": "Change One Monty Hall Rule and Five LLMs Still Say Switch",
           "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/timestral-t0-tabby-and-morpheus-20-compared-on-gift-eval/",
-          "author": "Sean Moran",
-          "description": "All four time-series foundation models scale, patch, and predict quantiles; the real split is how series share information.\nThe post Timestral, t0, Tabby, and Morpheus-2.0 Compared on GIFT-Eval appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/timestral-t0-tabby-and-morpheus-20-compared-on-gift-eval/",
-          "publishedOn": "2026-11-07T15:00:00.000Z",
-          "wordCount": null,
-          "title": "Timestral, t0, Tabby, and Morpheus-2.0 Compared on GIFT-Eval",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/how-to-prioritize-product-feedback-by-revenue-at-risk/",
-          "author": "Yassin Zehar",
-          "description": "Bellwether joins support tickets, store reviews, sales calls, and NPS to CRM accounts, then stress-tests the ranking on 6,693 synthetic signals.\nThe post How to Prioritize Product Feedback by Revenue at Risk appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/how-to-prioritize-product-feedback-by-revenue-at-risk/",
-          "publishedOn": "2026-11-07T13:00:00.000Z",
-          "wordCount": null,
-          "title": "How to Prioritize Product Feedback by Revenue at Risk",
-          "imageUrl": null
         }
       ]
     },
@@ -1141,6 +1141,26 @@
       "feedUrl": "https://huggingface.co/blog/feed.xml",
       "siteUrl": "https://huggingface.co/blog",
       "articles": [
+        {
+          "id": "https://huggingface.co/blog/ssh-post-quantum",
+          "author": null,
+          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+          "link": "https://huggingface.co/blog/ssh-post-quantum",
+          "publishedOn": "2026-12-08T00:00:00.000Z",
+          "wordCount": 1697,
+          "title": "Post-quantum SSH on the Hub",
+          "imageUrl": "https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png"
+        },
+        {
+          "id": "https://huggingface.co/blog/harness-adapters-for-all",
+          "author": null,
+          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+          "link": "https://huggingface.co/blog/harness-adapters-for-all",
+          "publishedOn": "2026-12-07T00:00:00.000Z",
+          "wordCount": 6371,
+          "title": "Harness Adapters for All, Now!",
+          "imageUrl": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png"
+        },
         {
           "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
           "author": null,
@@ -1919,6 +1939,16 @@
       "siteUrl": "https://learnopencv.com",
       "articles": [
         {
+          "id": "https://learnopencv.com/?p=80885",
+          "author": "Minakshi Das",
+          "description": "Compare Ultralytics VLM1 2B and 4B with YOLOE on 29 construction, traffic and street images, with reviewed counts, code and timing limits.\nUltralytics VLM vs YOLOE: Zero-Shot Detection Tested on Indian Roads first appeared on LearnOpenCV.",
+          "link": "https://learnopencv.com/ultralytics-vlm-vs-yoloe-indian-roads/",
+          "publishedOn": "2026-12-08T08:54:55.000Z",
+          "wordCount": null,
+          "title": "Ultralytics VLM vs YOLOE: Zero-Shot Detection Tested on Indian Roads",
+          "imageUrl": null
+        },
+        {
           "id": "https://learnopencv.com/?p=80594",
           "author": "Satya Mallick",
           "description": "Click to refocus an image using Depth Pro 2 depth maps and OpenCV 5. Try football, lipstick, and lollipop examples, then explore the Python, C++ and browser implementations.\nClick to Refocus Images with Depth Pro 2 and OpenCV first appeared on LearnOpenCV.",
@@ -2127,6 +2157,17 @@
       "feedUrl": "https://www.analyticsvidhya.com/feed/",
       "siteUrl": "https://www.analyticsvidhya.com/",
       "articles": [
+        {
+          "id": "https://www.analyticsvidhya.com/?p=259183",
+          "author": "Shaik Hamzah",
+          "description": "Connecting an AI agent to MCP tools is straightforward, but tool definitions can consume a surprising amount of context. Cloudflare estimates that exposing its API as individual MCP tools would require around 1.17 million tokens. With Code Mode, the initial tool definitions take roughly 1,000 tokens. Code Mode lets agents discover tools as needed and […]\nThe post MCP Is Eating Your Context Window: A Hands-On Look at Code Mode appeared first on Analytics Vidhya.",
+          "link": "https://www.analyticsvidhya.com/blog/2026/12/mcp-code-mode-context-window/",
+          "publishedOn": "2026-12-07T12:18:00.000Z",
+          "wordCount": null,
+          "title": "MCP Is Eating Your Context Window: A Hands-On Look at Code Mode",
+          "itunes": {},
+          "imageUrl": null
+        },
         {
           "id": "https://www.analyticsvidhya.com/?p=259179",
           "author": "Vasu Deo Sankrityayan",
@@ -3165,6 +3206,22 @@
       "feedUrl": "https://www.interconnects.ai/feed",
       "siteUrl": "https://www.interconnects.ai",
       "articles": [
+        {
+          "id": "https://www.interconnects.ai/p/rsis-human-factors",
+          "author": "Nathan Lambert",
+          "description": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
+          "link": "https://www.interconnects.ai/p/rsis-human-factors",
+          "publishedOn": "2026-12-07T22:01:39.000Z",
+          "wordCount": null,
+          "title": "RSI's human factors",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substack-post-media.s3.amazonaws.com/public/images/886d0791-66b0-4cd0-90e9-c9ebefa24843_3182x1790.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/886d0791-66b0-4cd0-90e9-c9ebefa24843_3182x1790.png"
+        },
         {
           "id": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
           "author": "Nathan Lambert",
