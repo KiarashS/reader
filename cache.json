@@ -12,6 +12,26 @@
       "siteUrl": "https://towardsdatascience.com/",
       "articles": [
         {
+          "id": "https://towardsdatascience.com/federated-learning-for-generative-ai-explained/",
+          "author": "Fiona Victoria",
+          "description": "How LoRA adapters, secure aggregation, and differential privacy let hospitals and banks fine-tune GenAI on data that never leaves their servers.\nThe post Federated Learning for Generative AI, Explained appeared first on Towards Data Science.",
+          "link": "https://towardsdatascience.com/federated-learning-for-generative-ai-explained/",
+          "publishedOn": "2026-12-08T14:00:00.000Z",
+          "wordCount": null,
+          "title": "Federated Learning for Generative AI, Explained",
+          "imageUrl": null
+        },
+        {
+          "id": "https://towardsdatascience.com/build-a-7-grade-shadow-rating-model-with-ordinal-logistic-regression/",
+          "author": "JUNIOR JUMBONG",
+          "description": "When large corporates rarely default, model the S&P grade: Python code for out-of-time splits, LASSO, and Somers' D, with R equivalents.\nThe post Build a 7-Grade Shadow Rating Model With Ordinal Logistic Regression appeared first on Towards Data Science.",
+          "link": "https://towardsdatascience.com/build-a-7-grade-shadow-rating-model-with-ordinal-logistic-regression/",
+          "publishedOn": "2026-12-08T12:00:00.000Z",
+          "wordCount": null,
+          "title": "Build a 7-Grade Shadow Rating Model With Ordinal Logistic Regression",
+          "imageUrl": null
+        },
+        {
           "id": "https://towardsdatascience.com/pip-vs-poetry-vs-uv-tested-uv-wins-cached-installs-at-689-seconds/",
           "author": "Sara A. Metwalli",
           "description": "Five runs on Windows 11 with Python 3.12 timed cold installs, cached installs, and lockfile syncs for a NumPy, Pandas, and JupyterLab project.\nThe post pip vs. Poetry vs. uv, Tested: uv Wins Cached Installs at 6.89 Seconds appeared first on Towards Data Science.",
@@ -800,26 +820,6 @@
           "wordCount": null,
           "title": "Quantile Regression Caught the House Price OLS Missed by $55K",
           "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/?p=678368",
-          "author": "Shuai Guo",
-          "description": "Build an EV purchase adviser and a support agent in Python, then see how fan-out, pipelines, hierarchies, and swarms reuse the same building blocks.\nThe post How to Build Multi-Agent Systems with the OpenAI Agents SDK appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/how-to-build-multi-agent-systems-with-the-openai-agents-sdk/",
-          "publishedOn": "2026-11-08T15:00:00.000Z",
-          "wordCount": null,
-          "title": "How to Build Multi-Agent Systems with the OpenAI Agents SDK",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/change-one-monty-hall-rule-and-five-llms-still-say-switch/",
-          "author": "Utkarsh Mangal",
-          "description": "Even with step-by-step reasoning, the models landed near 33% accuracy, and one quoted the host's rule correctly before ignoring it.\nThe post Change One Monty Hall Rule and Five LLMs Still Say Switch appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/change-one-monty-hall-rule-and-five-llms-still-say-switch/",
-          "publishedOn": "2026-11-08T13:00:00.000Z",
-          "wordCount": null,
-          "title": "Change One Monty Hall Rule and Five LLMs Still Say Switch",
-          "imageUrl": null
         }
       ]
     },
@@ -1141,6 +1141,16 @@
       "feedUrl": "https://huggingface.co/blog/feed.xml",
       "siteUrl": "https://huggingface.co/blog",
       "articles": [
+        {
+          "id": "https://huggingface.co/blog/allenai/specter3",
+          "author": null,
+          "description": "A Blog post by Ai2 on Hugging Face",
+          "link": "https://huggingface.co/blog/allenai/specter3",
+          "publishedOn": "2026-12-08T20:06:21.000Z",
+          "wordCount": 2722,
+          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+          "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png"
+        },
         {
           "id": "https://huggingface.co/blog/ssh-post-quantum",
           "author": null,
@@ -1865,6 +1875,17 @@
       "siteUrl": "https://www.eye-on.ai/ai-articles/",
       "articles": [
         {
+          "id": "5b75ac0285ede1b470f58ae2:5b7f22cd1ae6cf162dc609cf:6b18295ed936b9124f84e4c7",
+          "author": "Craig Smith",
+          "description": "Newly published papers and discussions around them.",
+          "link": "https://www.eye-on.ai/ai-articles/7262g5afgac7a93-tpz8d-fakkb-lnhb6-2rt4w-hhga4-7869w",
+          "publishedOn": "2026-12-08T15:59:58.000Z",
+          "wordCount": null,
+          "title": "Week Ending 12.6.2026",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
           "id": "5b75ac0285ede1b470f58ae2:5b7f22cd1ae6cf162dc609cf:6b0ef40f842ab15edaa4353a",
           "author": "Craig Smith",
           "description": "Newly published papers and discussions around them.",
@@ -2158,6 +2179,17 @@
       "siteUrl": "https://www.analyticsvidhya.com/",
       "articles": [
         {
+          "id": "https://www.analyticsvidhya.com/?p=259235",
+          "author": "Vasu Deo Sankrityayan",
+          "description": "You ask a language model a question. Instead of answering, it tells you it cannot help. Sometimes that refusal is appropriate. Other times, the request may be harmless, but the model treats it as unsafe. What if we could change the mechanism behind those refusals? That is the idea behind model abliteration. It uses insights […]\nThe post Model Abliteration Explained: How LLMs Can Be Made to Refuse Less appeared first on Analytics Vidhya.",
+          "link": "https://www.analyticsvidhya.com/blog/2026/12/model-abliteration-explained/",
+          "publishedOn": "2026-12-08T12:17:00.000Z",
+          "wordCount": null,
+          "title": "Model Abliteration Explained: How LLMs Can Be Made to Refuse Less",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
           "id": "https://www.analyticsvidhya.com/?p=259183",
           "author": "Shaik Hamzah",
           "description": "Connecting an AI agent to MCP tools is straightforward, but tool definitions can consume a surprising amount of context. Cloudflare estimates that exposing its API as individual MCP tools would require around 1.17 million tokens. With Code Mode, the initial tool definitions take roughly 1,000 tokens. Code Mode lets agents discover tools as needed and […]\nThe post MCP Is Eating Your Context Window: A Hands-On Look at Code Mode appeared first on Analytics Vidhya.",
@@ -2409,6 +2441,36 @@
       "feedUrl": "https://openai.com/news/rss.xml",
       "siteUrl": "https://openai.com/news",
       "articles": [
+        {
+          "id": "https://openai.com/index/vulnerability-response-with-ai",
+          "author": null,
+          "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+          "link": "https://openai.com/index/vulnerability-response-with-ai",
+          "publishedOn": "2026-12-08T18:00:00.000Z",
+          "wordCount": null,
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "imageUrl": null
+        },
+        {
+          "id": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+          "author": null,
+          "description": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+          "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+          "publishedOn": "2026-12-08T08:00:00.000Z",
+          "wordCount": null,
+          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+          "imageUrl": null
+        },
+        {
+          "id": "https://openai.com/index/millennium-expands-openai-access",
+          "author": null,
+          "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+          "link": "https://openai.com/index/millennium-expands-openai-access",
+          "publishedOn": "2026-12-08T05:00:00.000Z",
+          "wordCount": null,
+          "title": "Millennium expands access to OpenAI models and expertise",
+          "imageUrl": null
+        },
         {
           "id": "https://openai.com/index/joint-statement-recent-advances-cryptography",
           "author": null,
@@ -3386,26 +3448,6 @@
           "wordCount": 24117,
           "title": "Where is all the AI safety research uplift?",
           "imageUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg"
-        },
-        {
-          "id": "8tL9f5HZxsTvn2LHp",
-          "author": "Zach Stein-Perlman",
-          "description": "Earlier this week, Anthropic stated in their S1 that they “may imminently meet” the threshold of “dramatically accelerated progress due to AI” as defined in their Responsible Scaling Policy. In their latest RSP (effective July 2026), say this threshold will be met when:\n\nThey observe or expect overall capabilities progress to be going twice as fast as the fastest sustained rate before AI was contributing much to AI R&D.\nThis is plausibly attributable to AI automating AI R&D, rather than acceleration in compute or other inputs.\n\nFor the last few months, some of my colleagues at METR have been working on a deep-access investigation to understand how much Anthropic is being accelerated by its AI systems. From my reading of their report and Anthropic’s RSP, it looks like the “dramatic accelera…",
-          "link": "https://www.alignmentforum.org/posts/8tL9f5HZxsTvn2LHp/ajeya-ai-is-dramatically-accelerating-ai-research-right-now",
-          "publishedOn": "2026-11-08T17:15:13.000Z",
-          "wordCount": 18105,
-          "title": "Ajeya: AI is dramatically accelerating AI research right now",
-          "imageUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/8tL9f5HZxsTvn2LHp/f0faq7p0hbplrflisgow"
-        },
-        {
-          "id": "ft9hzw82v7FRDKmpn",
-          "author": "Chris_Leong",
-          "description": "I created these notes for use when I facilitate AI safety courses. I'm sharing these notes early because this issue is topical and I suspect it is better to make an imperfect version available early rather than a much more polished version available later.\nPlease note: some of this content was taken from Additional Course Context. I decided recently that the content on take-off speeds really belonged in the same document as the content on RSI, so I'll be releasing an new version of Additional Course Context at some point (to avoid spamming LW, it'll probably be Substack only; none of my work is paywalled). Some of the other content was taken from Notes on “We’re in Triage Mode for AI Safety”. This Miles' article has been removed from the governance course, so I was looking for a new home f…",
-          "link": "https://www.alignmentforum.org/posts/ft9hzw82v7FRDKmpn/notes-on-take-off-speeds-and-rsi",
-          "publishedOn": "2026-11-08T13:39:02.000Z",
-          "wordCount": 33993,
-          "title": "Notes on Take-Off Speeds and RSI",
-          "imageUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/ft9hzw82v7FRDKmpn/oey3bl8hxtfrv7dg8qwu"
         }
       ]
     }
