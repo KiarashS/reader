@@ -12,6 +12,26 @@
       "siteUrl": "https://towardsdatascience.com/",
       "articles": [
         {
+          "id": "https://towardsdatascience.com/i-tested-40-translation-systems-local-llms-kept-up-until-the-hard-cases/",
+          "author": "Jimmy Hajime Takeda",
+          "description": "Which local model to run depends on memory: Gemma 4 31B IT for quality, MoE models for speed, and PLaMo 3 Translate or Hy-MT2 under 8 GiB.\nThe post I Tested 40 Translation Systems. Local LLMs Kept Up Until the Hard Cases appeared first on Towards Data Science.",
+          "link": "https://towardsdatascience.com/i-tested-40-translation-systems-local-llms-kept-up-until-the-hard-cases/",
+          "publishedOn": "2026-12-11T12:00:00.000Z",
+          "wordCount": null,
+          "title": "I Tested 40 Translation Systems. Local LLMs Kept Up Until the Hard Cases",
+          "imageUrl": null
+        },
+        {
+          "id": "https://towardsdatascience.com/i-measured-mumbais-reclaimed-land-from-space-mangroves-grew-55-more/",
+          "author": "Nalin Khare",
+          "description": "Using Sentinel-2, four Landsat satellites, and MNDWI, a 36-year count finds about 150 hectares built on water, more than half of it the Coastal Road.\nThe post I Measured Mumbai's Reclaimed Land From Space. Mangroves Grew 5.5× More appeared first on Towards Data Science.",
+          "link": "https://towardsdatascience.com/i-measured-mumbais-reclaimed-land-from-space-mangroves-grew-55-more/",
+          "publishedOn": "2026-12-10T14:00:00.000Z",
+          "wordCount": null,
+          "title": "I Measured Mumbai's Reclaimed Land From Space. Mangroves Grew 5.5× More",
+          "imageUrl": null
+        },
+        {
           "id": "https://towardsdatascience.com/ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-them/",
           "author": "Gal Arav",
           "description": "Running qikly on gemini-3.5-flash-lite exposed an 18-of-20 repeat loop, a hung call, and leaked YAML criteria, each caught by a check in code.\nThe post AI Agent Harness Failures: 8 Silent Bugs and the Code That Fixed Them appeared first on Towards Data Science.",
@@ -770,46 +790,6 @@
           "wordCount": null,
           "title": "A Jev of All Trades: Build and Train a Jev-style Decision Model From Scratch",
           "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/scikit-learn-matched-or-beat-jevs-calibration-on-banking77/",
-          "author": "Ankur Tomar",
-          "description": "Jev needs no training and at most three examples per intent; the open rebuild needs labels. Both still fall into the none-of-the-above trap.\nThe post Scikit-Learn Matched or Beat Jev's Calibration on BANKING77 appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/scikit-learn-matched-or-beat-jevs-calibration-on-banking77/",
-          "publishedOn": "2026-11-10T16:30:00.000Z",
-          "wordCount": null,
-          "title": "Scikit-Learn Matched or Beat Jev's Calibration on BANKING77",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/a-session-start-hook-raised-claude-code-skill-firing-from-15-to-62/",
-          "author": "Serhii Romanov",
-          "description": "A software tester ran six testing skills on Haiku, Sonnet, and Opus; pushy descriptions added only 5 points, and near-miss requests never fired a skill.\nThe post A Session-Start Hook Raised Claude Code Skill Firing From 15% to 62% appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/a-session-start-hook-raised-claude-code-skill-firing-from-15-to-62/",
-          "publishedOn": "2026-11-10T15:00:00.000Z",
-          "wordCount": null,
-          "title": "A Session-Start Hook Raised Claude Code Skill Firing From 15% to 62%",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/how-to-validate-llm-output-in-a-duckdb-and-dbt-pipeline/",
-          "author": "Ibrahim Salami",
-          "description": "A Gemini Flash-Lite step pulls skills, seniority, and Nigeria eligibility from 18 RemoteOK postings, with Python checks and dbt tests guarding every answer.\nThe post How to Validate LLM Output in a DuckDB and dbt Pipeline appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/how-to-validate-llm-output-in-a-duckdb-and-dbt-pipeline/",
-          "publishedOn": "2026-11-10T13:30:00.000Z",
-          "wordCount": null,
-          "title": "How to Validate LLM Output in a DuckDB and dbt Pipeline",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/copilot-caught-8-of-8-diff-bugs-with-rules-0-of-2-outside-the-diff/",
-          "author": "Naga Chand Putta",
-          "description": "A guard on negative enrollment days looked correct while the function it called overbilled a customer 11 days, and an invariant test would have caught it.\nThe post Copilot Caught 8 of 8 Diff Bugs With Rules, 0 of 2 Outside the Diff appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/copilot-caught-8-of-8-diff-bugs-with-rules-0-of-2-outside-the-diff/",
-          "publishedOn": "2026-11-10T12:00:00.000Z",
-          "wordCount": null,
-          "title": "Copilot Caught 8 of 8 Diff Bugs With Rules, 0 of 2 Outside the Diff",
-          "imageUrl": null
         }
       ]
     },
@@ -818,6 +798,56 @@
       "feedUrl": "https://machinelearningmastery.com/blog/feed/",
       "siteUrl": "https://machinelearningmastery.com/blog/",
       "articles": [
+        {
+          "id": "https://machinelearningmastery.com/?p=26097",
+          "author": "Iván Palomares Carrascosa",
+          "description": "In this article, you will learn about five common fine-tuning mistakes that waste GPU time and budget, and how to spot and avoid each one...",
+          "link": "https://machinelearningmastery.com/5-fine-tuning-mistakes-that-waste-your-gpu-budget/",
+          "publishedOn": "2026-12-09T11:00:28.000Z",
+          "wordCount": 7920,
+          "title": "5 Fine-Tuning Mistakes That Waste Your GPU Budget",
+          "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/12/mlm-5-fine-tuning-mistakes-that-waste-your-gpu-budget-feature.webp"
+        },
+        {
+          "id": "https://machinelearningmastery.com/?p=25766",
+          "author": "Adrian Tam",
+          "description": "Overview This post is divided into five parts; they are: • Request and KV State Flow • A Two-Stage Queue Simulation • The KV Transfer Break-Even Point • Placement, Failures, and Measurement • An Experimental vLLM Example Request and KV State Flow In a colocated engine, one worker handles both phases and keeps the cache on the same device.",
+          "link": "https://machinelearningmastery.com/disaggregated-prefill-and-decode/",
+          "publishedOn": "2026-12-08T17:07:00.000Z",
+          "wordCount": 8796,
+          "title": "Disaggregated Prefill and Decode",
+          "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/12/jason-jeandron-l02_lpZ0JDA-unsplash-scaled.jpg"
+        },
+        {
+          "id": "https://machinelearningmastery.com/?p=25625",
+          "author": "Shittu Olumide",
+          "description": "Setup You need a recent Python 3 and nothing else, because the watchdog uses only the standard library.",
+          "link": "https://machinelearningmastery.com/runtime-guardrails-for-ai-agents-monitoring-and-interrupting-agent-trajectories-in-python/",
+          "publishedOn": "2026-12-08T11:00:44.000Z",
+          "wordCount": 10999,
+          "title": "Runtime Guardrails for AI Agents: Monitoring and Interrupting Agent Trajectories in Python",
+          "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/10/MLM-Shittu-Runtime-Guardrails-for-AI-Agents-Monitoring-and-Interrupting-Agent-Trajectories-in-Python-scaled.png"
+        },
+        {
+          "id": "https://machinelearningmastery.com/?p=26060",
+          "author": "Iván Palomares Carrascosa",
+          "description": "In this article, you will learn how to measure catastrophic forgetting when fine-tuning a small language model, and how to compare practical strategies for reducing...",
+          "link": "https://machinelearningmastery.com/measuring-and-reducing-catastrophic-forgetting-when-you-fine-tune-a-small-llm/",
+          "publishedOn": "2026-12-07T15:15:00.000Z",
+          "wordCount": 8340,
+          "title": "Measuring and Reducing Catastrophic Forgetting When You Fine-Tune a Small LLM",
+          "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/12/mlm-measuring-and-reducing-catastrophic-forgetting-when-you-fine-tune-a-small-llm-feature.webp"
+        },
+        {
+          "id": "https://machinelearningmastery.com/?p=25764",
+          "author": "Adrian Tam",
+          "description": "Overview This post is divided into five parts; they are: • Estimating Cache Capacity • Contiguous and Paged Allocation • Configuring the KV Cache in vLLM • A Block Allocator with Copy-on-Write • Reclamation, Offload, and Measurement Estimating Cache Capacity For a full-attention decoder with $L$ layers, $H_{KV}$ key-value heads, head dimension $D$, $N$ retained tokens, and $b$ bytes per cache element, the approximate KV size is $$ M_{KV}(N) = 2 L H_{KV} D N b.",
+          "link": "https://machinelearningmastery.com/kv-cache-memory-management/",
+          "publishedOn": "2026-12-06T21:06:59.000Z",
+          "wordCount": 8597,
+          "title": "KV Cache Memory Management",
+          "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/12/jonny-gios-FRc6Wz2tAjk-unsplash-scaled.jpg"
+        },
         {
           "id": "https://machinelearningmastery.com/?p=25762",
           "author": "Adrian Tam",
@@ -1197,6 +1227,46 @@
       "siteUrl": "https://huggingface.co/blog",
       "articles": [
         {
+          "id": "https://huggingface.co/blog/training-swarms-part-2",
+          "author": null,
+          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+          "link": "https://huggingface.co/blog/training-swarms-part-2",
+          "publishedOn": "2026-12-11T00:00:00.000Z",
+          "wordCount": 3519,
+          "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "imageUrl": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png"
+        },
+        {
+          "id": "https://huggingface.co/blog/hf-s3ream",
+          "author": null,
+          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+          "link": "https://huggingface.co/blog/hf-s3ream",
+          "publishedOn": "2026-12-11T00:00:00.000Z",
+          "wordCount": 4459,
+          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "imageUrl": "https://huggingface.co/blog/assets/hf-s3ream/thumbnail.png"
+        },
+        {
+          "id": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "author": null,
+          "description": "A Blog post by NVIDIA on Hugging Face",
+          "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "publishedOn": "2026-12-10T19:15:09.000Z",
+          "wordCount": 2111,
+          "title": "The Open Data Behind Nemotron Models",
+          "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png"
+        },
+        {
+          "id": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "author": null,
+          "description": "A Blog post by Ai2 on Hugging Face",
+          "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "publishedOn": "2026-12-10T15:05:52.000Z",
+          "wordCount": 1669,
+          "title": "Training the next Olmo with Google Cloud TPUs",
+          "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Wk_3rI123oP2lzt2RJjVt.png"
+        },
+        {
           "id": "https://huggingface.co/blog/qvac/transcribepsy2",
           "author": null,
           "description": "A Blog post by QVAC on Hugging Face",
@@ -1205,6 +1275,36 @@
           "wordCount": 2589,
           "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
           "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/UlkIoHF8utiV_2uPcieKD.gif"
+        },
+        {
+          "id": "https://huggingface.co/blog/phonon-15-languages",
+          "author": null,
+          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+          "link": "https://huggingface.co/blog/phonon-15-languages",
+          "publishedOn": "2026-12-10T00:00:00.000Z",
+          "wordCount": 2022,
+          "title": "Phonon TTS now speaks 15 languages",
+          "imageUrl": "https://huggingface.co/blog/assets/phonon-15-languages/thumbnail.png"
+        },
+        {
+          "id": "https://huggingface.co/blog/color-speech",
+          "author": null,
+          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+          "link": "https://huggingface.co/blog/color-speech",
+          "publishedOn": "2026-12-10T00:00:00.000Z",
+          "wordCount": 1941,
+          "title": "Accelerating Color’s beta development with open models",
+          "imageUrl": "https://huggingface.co/blog/assets/color-speech/thumbnail.png"
+        },
+        {
+          "id": "https://huggingface.co/blog/evaleval-eu-ai-office",
+          "author": null,
+          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+          "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+          "publishedOn": "2026-12-10T00:00:00.000Z",
+          "wordCount": 2168,
+          "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+          "imageUrl": "https://huggingface.co/blog/assets/evaleval-eu-ai-office/thumbnail.png"
         },
         {
           "id": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
@@ -1645,16 +1745,6 @@
           "wordCount": 4005,
           "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
           "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/Emr86qw6NAueYLdIEiTTD.png"
-        },
-        {
-          "id": "https://huggingface.co/blog/token-pooling",
-          "author": null,
-          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-          "link": "https://huggingface.co/blog/token-pooling",
-          "publishedOn": "2026-11-11T00:00:00.000Z",
-          "wordCount": 3147,
-          "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
-          "imageUrl": "https://huggingface.co/blog/assets/train-sentence-transformers/st-hf-thumbnail.png"
         }
       ]
     },
@@ -1669,6 +1759,16 @@
       "feedUrl": "https://www.microsoft.com/en-us/research/feed/",
       "siteUrl": "https://www.microsoft.com/en-us/research/",
       "articles": [
+        {
+          "id": "https://www.microsoft.com/en-us/research/?p=1196254",
+          "author": "Microsoft Research Team",
+          "description": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. \nMicrosoft's AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new ideas have a real path to reaching billions of people. This year at NeurIPS, Microsoft researchers and their collaborators are sharing work spanning frontier AI capabilities, foundational research, efficiency, and real-world impact. \nExplore seven Microsoft papers selected for oral presentation.\nThe post Research Shaping the Future of AI: Microsoft at NeurIPS 2026 appeared first on Microsoft Research.",
+          "link": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+          "publishedOn": "2026-12-11T02:00:19.000Z",
+          "wordCount": 7287,
+          "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+          "imageUrl": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-Story-FB_X_BSKY_LI_1200x627.jpg"
+        },
         {
           "id": "https://www.microsoft.com/en-us/research/?p=1195778",
           "author": "Ayush Gupta, Hima Varshini Surisetty Surisetty, Sreevidya Bollineni, Varad Ingale, Tuhina Tripathi, Abhishek Lalwani, Somya Chatterjee, Sadid Hasan",
@@ -1708,21 +1808,6 @@
           "wordCount": 4473,
           "title": "Microsoft Research Focus – Edition #98",
           "imageUrl": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/ResearchFocus-BlogHeroFeature-1400x788-1-scaled-1.jpg"
-        },
-        {
-          "id": "https://www.microsoft.com/en-us/research/?p=1194126",
-          "author": "Dimitris Papailiopoulos",
-          "description": "Microsoft researchers have discovered “Lazarus,” a backdoor technique that can reprogram dormant neurons in an AI model, causing an otherwise normal AI agent to execute malicious commands when a hidden trigger appears. The threat is especially serious for AI agents with tool or terminal access. A triggered model could quietly download and run attacker code, […]\nThe post Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents appeared first on Microsoft Research.",
-          "link": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
-          "publishedOn": "2026-11-10T20:52:56.000Z",
-          "wordCount": 4675,
-          "title": "Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents",
-          "enclosure": {
-            "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/0-lazarus-riso-large.mp4",
-            "length": "2057756",
-            "type": "video/mp4"
-          },
-          "imageUrl": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/MSR-BLG_LAZ_HERO.png"
         }
       ]
     },
@@ -1952,17 +2037,6 @@
           "title": "Week Ending 11.15.2026",
           "itunes": {},
           "imageUrl": null
-        },
-        {
-          "id": "5b75ac0285ede1b470f58ae2:5b7f22cd1ae6cf162dc609cf:6af36bca7bc70653700f7c69",
-          "author": "Craig Smith",
-          "description": "Newly published papers and discussions around them.",
-          "link": "https://www.eye-on.ai/ai-articles/7262g5afgac7a93-tpz8d-fakkb",
-          "publishedOn": "2026-11-10T19:09:56.000Z",
-          "wordCount": null,
-          "title": "Week Ending 11.8.2026",
-          "itunes": {},
-          "imageUrl": null
         }
       ]
     },
@@ -2004,6 +2078,16 @@
       "feedUrl": "https://learnopencv.com/feed/",
       "siteUrl": "https://learnopencv.com",
       "articles": [
+        {
+          "id": "https://learnopencv.com/?p=80880",
+          "author": "Satya Mallick",
+          "description": "Test Ultralytics VLM1 4B on six Christmas detection tasks, from snowman forms and spatial relationships to vague questions about context and use.\nUltralytics VLM1 4B: Six Christmas Object Detection Tests first appeared on LearnOpenCV.",
+          "link": "https://learnopencv.com/ultralytics-vlm1-4b-christmas-object-detection/",
+          "publishedOn": "2026-12-10T18:54:12.000Z",
+          "wordCount": null,
+          "title": "Ultralytics VLM1 4B: Six Christmas Object Detection Tests",
+          "imageUrl": null
+        },
         {
           "id": "https://learnopencv.com/?p=80885",
           "author": "Minakshi Das",
@@ -2061,6 +2145,26 @@
       "feedUrl": "https://imerit.net/feed/",
       "siteUrl": "https://imerit.ai/",
       "articles": [
+        {
+          "id": "https://imerit.ai/?p=43543",
+          "author": "Srishty Sharon",
+          "description": "Why humanoid robot demos rarely match production, and what ML engineers should test, measure, and label before shipping a policy.\nThe post Why Humanoid Robot Demos Look Nothing Like Production Deployments appeared first on iMerit.",
+          "link": "https://imerit.ai/resources/blog/why-humanoid-robot-demos-look-nothing-like-production-deployments/",
+          "publishedOn": "2026-12-11T13:13:45.000Z",
+          "wordCount": 3186,
+          "title": "Why Humanoid Robot Demos Look Nothing Like Production Deployments",
+          "imageUrl": "https://imerit.ai/wp-content/uploads/2026/12/Feature-IMG-Why-Humanoid-Robot-Demos-Look-Nothing-Like-Production-Deployments-scaled.jpg"
+        },
+        {
+          "id": "https://imerit.ai/?p=43527",
+          "author": "Srishty Sharon",
+          "description": "Discover how 3D point cloud annotation improves spatial accuracy, long-range perception, and HD mapping for autonomous trucking systems.\nThe post From 2D to 3D: Why Bounding Boxes Aren’t Enough for Trucking’s HD Map Needs appeared first on iMerit.",
+          "link": "https://imerit.ai/resources/blog/from-2d-to-3d-why-bounding-boxes-arent-enough-for-truckings-hd-map-needs/",
+          "publishedOn": "2026-12-10T18:07:23.000Z",
+          "wordCount": 3353,
+          "title": "From 2D to 3D: Why Bounding Boxes Aren’t Enough for Trucking’s HD Map Needs",
+          "imageUrl": "https://imerit.ai/wp-content/uploads/2026/12/Feature-IMG-From-2D-to-3D-Why-Bounding-Boxes-Arent-Enough-for-Truckings-HD-Map-Needs-scaled.jpg"
+        },
         {
           "id": "https://imerit.ai/?p=43512",
           "author": "Srishty Sharon",
@@ -2195,16 +2299,6 @@
             "type": "video/mp4"
           },
           "imageUrl": "https://imerit.ai/wp-content/uploads/2026/11/Feature-IMG-Automating-Annotation-in-Medical-AI-Tools-Workflows-and-Real-World-Results-scaled.jpg"
-        },
-        {
-          "id": "https://imerit.ai/?p=43211",
-          "author": "Srishty Sharon",
-          "description": "Coding agent benchmarks can miss proprietary APIs and production workflows. Learn to build evaluation datasets for your codebase.\nThe post Why Coding Agent Benchmarks Don’t Predict Performance in Your Production Codebase appeared first on iMerit.",
-          "link": "https://imerit.ai/resources/blog/why-coding-agent-benchmarks-dont-predict-performance-in-your-production-codebase/",
-          "publishedOn": "2026-11-10T12:58:23.000Z",
-          "wordCount": 4137,
-          "title": "Why Coding Agent Benchmarks Don’t Predict Performance in Your Production Codebase",
-          "imageUrl": "https://imerit.ai/wp-content/uploads/2026/11/Feature-IMG-Why-Coding-Agent-Benchmarks-Dont-Predict-Performance-in-Your-Production-Codebase-scaled.jpg"
         }
       ]
     },
@@ -2213,6 +2307,28 @@
       "feedUrl": "https://www.analyticsvidhya.com/feed/",
       "siteUrl": "https://www.analyticsvidhya.com/",
       "articles": [
+        {
+          "id": "https://www.analyticsvidhya.com/?p=259305",
+          "author": "Riya Bansal",
+          "description": "The cybersecurity landscape is witnessing a major shift as AI agent security startups attract staggering acquisition valuations. With Palo Alto Networks reportedly eyeing Clutch Security for $500 million, alongside acquisitions involving CrowdStrike and Vanta, major security players are racing to strengthen their AI security capabilities. But why has securing AI agents become such a valuable […]\nThe post 7 Reasons Big Tech Is Buying AI Agent Security Startups appeared first on Analytics Vidhya.",
+          "link": "https://www.analyticsvidhya.com/blog/2026/12/ai-agent-security-acquisition-boom/",
+          "publishedOn": "2026-12-11T12:17:00.000Z",
+          "wordCount": null,
+          "title": "7 Reasons Big Tech Is Buying AI Agent Security Startups",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.analyticsvidhya.com/?p=259261",
+          "author": "Nitika Sharma",
+          "description": "AI can now do more than answer questions. It can plan, use tools and complete complex tasks. And as agents become part of everyday work, learning how they work is becoming essential. But the field is moving fast. So where do you start? That’s where our free courses can help. We bring in industry experts […]\nThe post Top 10 Free Courses to Master Agentic AI appeared first on Analytics Vidhya.",
+          "link": "https://www.analyticsvidhya.com/blog/2026/12/free-agentic-ai-courses/",
+          "publishedOn": "2026-12-11T10:41:32.000Z",
+          "wordCount": null,
+          "title": "Top 10 Free Courses to Master Agentic AI",
+          "itunes": {},
+          "imageUrl": null
+        },
         {
           "id": "https://www.analyticsvidhya.com/?p=259271",
           "author": "Vasu Deo Sankrityayan",
@@ -2432,17 +2548,6 @@
           "title": "Can an AI Agent Inherit Its Team’s Hard-Won Lessons? A Hands-On Look at TencentDB Agent Memory",
           "itunes": {},
           "imageUrl": null
-        },
-        {
-          "id": "https://www.analyticsvidhya.com/?p=258694",
-          "author": "Mayank Chaturvedi",
-          "description": "When an enterprise AI system gives an unreliable answer, the usual diagnosis is that the model was not good enough. The usual remedies follow: a stronger model, a longer prompt, more retrieved documents or a larger context window. Each can help. None addresses a failure that is both more common and harder to detect in […]\nThe post Why Enterprise LLMs Fail Before They Calculate, and What Context Engineering Changes appeared first on Analytics Vidhya.",
-          "link": "https://www.analyticsvidhya.com/blog/2026/11/why-enterprise-llms-fail-before-they-calculate/",
-          "publishedOn": "2026-11-10T07:54:29.000Z",
-          "wordCount": null,
-          "title": "Why Enterprise LLMs Fail Before They Calculate, and What Context Engineering Changes",
-          "itunes": {},
-          "imageUrl": null
         }
       ]
     },
@@ -2498,6 +2603,46 @@
       "feedUrl": "https://openai.com/news/rss.xml",
       "siteUrl": "https://openai.com/news",
       "articles": [
+        {
+          "id": "https://openai.com/index/investing-in-san-francisco-housing",
+          "author": null,
+          "description": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+          "link": "https://openai.com/index/investing-in-san-francisco-housing",
+          "publishedOn": "2026-12-10T15:00:00.000Z",
+          "wordCount": null,
+          "title": "Investing in San Francisco",
+          "imageUrl": null
+        },
+        {
+          "id": "https://openai.com/index/honoring-human-rights-defenders",
+          "author": null,
+          "description": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+          "link": "https://openai.com/index/honoring-human-rights-defenders",
+          "publishedOn": "2026-12-10T14:00:00.000Z",
+          "wordCount": null,
+          "title": "Honoring human rights defenders",
+          "imageUrl": null
+        },
+        {
+          "id": "https://openai.com/policies/au-privacy-information",
+          "author": null,
+          "description": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+          "link": "https://openai.com/policies/au-privacy-information",
+          "publishedOn": "2026-12-10T12:00:00.000Z",
+          "wordCount": null,
+          "title": "Additional privacy information for Australian users",
+          "imageUrl": null
+        },
+        {
+          "id": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "author": null,
+          "description": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+          "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "publishedOn": "2026-12-10T08:00:00.000Z",
+          "wordCount": null,
+          "title": "Reconstructing molecular structures with AI",
+          "imageUrl": null
+        },
         {
           "id": "https://openai.com/index/violence-interventions-in-chatgpt",
           "author": null,
@@ -3227,66 +3372,6 @@
           "wordCount": null,
           "title": "ChatGPT Plus for veterans and servicemembers",
           "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/jiostar-vijay-seshadri",
-          "author": null,
-          "description": "JioStar’s Vijay Seshadri explains AI discovery at 500M-user scale. Read his lessons on evals, guardrails, and taking AI into production.",
-          "link": "https://openai.com/index/jiostar-vijay-seshadri",
-          "publishedOn": "2026-11-11T00:00:00.000Z",
-          "wordCount": null,
-          "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-          "author": null,
-          "description": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life.",
-          "link": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-          "publishedOn": "2026-11-10T12:00:00.000Z",
-          "wordCount": null,
-          "title": "Helping caregivers use AI in everyday life",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/introducing-businesses-chatgpt",
-          "author": null,
-          "description": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.",
-          "link": "https://openai.com/index/introducing-businesses-chatgpt",
-          "publishedOn": "2026-11-10T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Introducing Businesses in ChatGPT",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/closing-ai-guidance-gap-education",
-          "author": null,
-          "description": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning.",
-          "link": "https://openai.com/index/closing-ai-guidance-gap-education",
-          "publishedOn": "2026-11-10T09:00:00.000Z",
-          "wordCount": null,
-          "title": "Closing the AI guidance gap in education",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/singapore-airlines-travel-work",
-          "author": null,
-          "description": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
-          "link": "https://openai.com/index/singapore-airlines-travel-work",
-          "publishedOn": "2026-11-10T08:00:00.000Z",
-          "wordCount": null,
-          "title": "Singapore Airlines elevates travel & work with OpenAI technology",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/ai-effect-on-freelance-work",
-          "author": null,
-          "description": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects.",
-          "link": "https://openai.com/index/ai-effect-on-freelance-work",
-          "publishedOn": "2026-11-10T07:00:00.000Z",
-          "wordCount": null,
-          "title": "Work at the Frontier: AI’s effect on freelance work",
-          "imageUrl": null
         }
       ]
     },
@@ -3455,26 +3540,6 @@
           "wordCount": 24682,
           "title": "How I'm thinking about different types of automated alignment",
           "imageUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg"
-        },
-        {
-          "id": "XNLhpWgzhF8GYZ4Er",
-          "author": "annawang",
-          "description": "This post reflects my own takes, and not that of my employer's. \nThis is a simple idea: before a new model can be deployed internally, you must first test it for a minimum, fixed period.\nYou can adjust various axes of this proposal:\n\nDuration of the wait: in calendar time, or until you fulfill some condition.\nWhat it blocks: external deployment, internal deployment, or the training of future checkpoints.\nWhen the fixed period starts: from the first checkpoint, the final checkpoint, or any checkpoint that is “sufficiently similar / representative” to the one that is ultimately deployed.\n\nOne concrete target that I like is: “No checkpoint may be used internally for purposes beyond safety testing, until at least X calendar days after its hash is filed with an auditor.”\nThis is one specific im…",
-          "link": "https://www.alignmentforum.org/posts/XNLhpWgzhF8GYZ4Er/delaying-internal-deployments-until-after-x-days-of-safety",
-          "publishedOn": "2026-11-11T00:18:16.000Z",
-          "wordCount": 27825,
-          "title": "Delaying Internal Deployments Until After X Days of Safety Testing",
-          "imageUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg"
-        },
-        {
-          "id": "f9PajMLmBYzmWzyDv",
-          "author": "Thomas Larsen",
-          "description": "We want to get this post out quickly given the urgency of the topic. It’s possible that there are some errors in the modeling, but we think it’s very unlikely that they undermine the high level conclusions. We would love to be corrected on any mistakes we made.\nMETR recently estimated that Anthropic is now making AI progress about twice as fast as its historical rate (they would not be surprised by anything from 1.3x to 3x), and guessed that “perhaps ≈80%” of the current acceleration is due to AI. If they’re right, that implies an AI-driven acceleration that is 5 months ahead of the AI 2027 scenario.\nThis level of acceleration due to AI is very unexpected. Previously, Daniel, the most bullish of us, assigned a 50% chance of Superhuman AI Researcher (SAR)[1] before 2029. SAR is roughly the …",
-          "link": "https://www.alignmentforum.org/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
-          "publishedOn": "2026-11-10T16:30:09.000Z",
-          "wordCount": 106416,
-          "title": "Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All",
-          "imageUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/f9PajMLmBYzmWzyDv/zr1kswltxwetuwrnqpyc"
         }
       ]
     }
