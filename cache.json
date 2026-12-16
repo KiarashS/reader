@@ -700,26 +700,6 @@
           "wordCount": null,
           "title": "Local LLMs Handle Textbook RAG but Fail on New Research Papers",
           "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/a-practitioners-guide-to-6-agentic-graphrag-patterns/",
-          "author": "Partha Sarkar",
-          "description": "How autonomous agents turn static knowledge graphs into living Context Graphs that remember decisions, user intent, and operational history\nThe post A Practitioner's Guide to 6 Agentic GraphRAG Patterns appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/a-practitioners-guide-to-6-agentic-graphrag-patterns/",
-          "publishedOn": "2026-11-15T15:00:00.000Z",
-          "wordCount": null,
-          "title": "A Practitioner's Guide to 6 Agentic GraphRAG Patterns",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/computing-effective-dimension-for-quantum-ml-models-in-pytorch/",
-          "author": "Adrian Panasiewicz",
-          "description": "Local and global variants, Fisher estimation, epsilon-ball sampling, and log-space stability, with PennyLane code and a time-series experiment.\nThe post Computing Effective Dimension for Quantum ML Models in PyTorch appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/computing-effective-dimension-for-quantum-ml-models-in-pytorch/",
-          "publishedOn": "2026-11-15T13:00:00.000Z",
-          "wordCount": null,
-          "title": "Computing Effective Dimension for Quantum ML Models in PyTorch",
-          "imageUrl": null
         }
       ]
     },
@@ -2087,6 +2067,16 @@
       "siteUrl": "https://imerit.ai/",
       "articles": [
         {
+          "id": "https://imerit.ai/?p=43637",
+          "author": "Srishty Sharon",
+          "description": "Learn how red teaming frontier models tests instruction hierarchy when system prompts, user messages, and tool outputs conflict.\nThe post Red Teaming Frontier Models Against Conflicting System, User, and Tool Instructions appeared first on iMerit.",
+          "link": "https://imerit.ai/resources/blog/red-teaming-frontier-models-against-conflicting-system-user-and-tool-instructions/",
+          "publishedOn": "2026-12-16T07:48:58.000Z",
+          "wordCount": 4601,
+          "title": "Red Teaming Frontier Models Against Conflicting System, User, and Tool Instructions",
+          "imageUrl": "https://imerit.ai/wp-content/uploads/2026/12/Feature-IMG-Red-Teaming-Frontier-Models-Against-Conflicting-System-User-and-Tool-Instructions-scaled.webp"
+        },
+        {
           "id": "https://imerit.ai/?p=43619",
           "author": "Srishty Sharon",
           "description": "Use RL environments to test agents before release: build scenarios for risky actions and policy breaks, and turn results into evidence.\nThe post RL Environments as Test Beds: Pre-Release Agent Testing for Risk and Compliance appeared first on iMerit.",
@@ -2304,6 +2294,17 @@
       "siteUrl": "https://www.analyticsvidhya.com/",
       "articles": [
         {
+          "id": "https://www.analyticsvidhya.com/?p=259407",
+          "author": "Debjyoti Paul",
+          "description": "IndiaAI Mission backed Sarvam with 4,096 GPUs to build a sovereign foundation model for India. But in November, Sarvam also entered the inference market, offering access to models it largely did not train. Was this a strategic expansion or a distraction from its original mission? With inference sold at published prices, the answer can be […]\nThe post Sarvam’s Token Factory: Strategic Pivot or Distraction? appeared first on Analytics Vidhya.",
+          "link": "https://www.analyticsvidhya.com/blog/2026/12/sarvam-token-factory-strategic-pivot/",
+          "publishedOn": "2026-12-16T05:37:45.000Z",
+          "wordCount": null,
+          "title": "Sarvam’s Token Factory: Strategic Pivot or Distraction?",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
           "id": "https://www.analyticsvidhya.com/?p=259312",
           "author": "Riya Bansal",
           "description": "Most AI coding assistants rely on detailed instructions, multiple tools, and built-in rules to manage tasks. Microsoft FreeHand takes a different approach: it gives the model a single tool and lets it work out how to use it.  That might sound risky, but FreeHand’s early results are promising. In reported tests, it outperformed several established […]\nThe post Microsoft FreeHand: One Tool Beat Claude Code at Half the Cost  appeared first on Analytics Vidhya.",
@@ -2511,17 +2512,6 @@
           "title": "How to Make Product Launch Videos with Claude Opus 5.5",
           "itunes": {},
           "imageUrl": null
-        },
-        {
-          "id": "https://www.analyticsvidhya.com/?p=258844",
-          "author": "Aayush Tyagi",
-          "description": "If you spent any time on GitHub Trending in October, you will have noticed that models were barely the story at all. People starred the layers wrapped around them. These include agent runtimes, skills, gateways, inference engines, and auditing attempts. In fact, one repository added more than 415,000 stars in four weeks. Furthermore, we tracked […]\nThe post Top 10 GitHub Repositories Trending in October 2026 appeared first on Analytics Vidhya.",
-          "link": "https://www.analyticsvidhya.com/blog/2026/11/top-github-repositories-october-2026/",
-          "publishedOn": "2026-11-15T15:03:20.000Z",
-          "wordCount": null,
-          "title": "Top 10 GitHub Repositories Trending in October 2026",
-          "itunes": {},
-          "imageUrl": null
         }
       ]
     },
@@ -2577,6 +2567,36 @@
       "feedUrl": "https://openai.com/news/rss.xml",
       "siteUrl": "https://openai.com/news",
       "articles": [
+        {
+          "id": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "author": null,
+          "description": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+          "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "publishedOn": "2026-12-16T00:00:00.000Z",
+          "wordCount": null,
+          "title": "How Deutsche Telekom turns conversation into connection",
+          "imageUrl": null
+        },
+        {
+          "id": "https://openai.com/index/dynamic-weird-machine-programming",
+          "author": null,
+          "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+          "link": "https://openai.com/index/dynamic-weird-machine-programming",
+          "publishedOn": "2026-12-15T18:00:00.000Z",
+          "wordCount": 7680,
+          "title": "Dynamic Weird Machine Programming",
+          "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill"
+        },
+        {
+          "id": "https://openai.com/index/the-judgement-bubble",
+          "author": null,
+          "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+          "link": "https://openai.com/index/the-judgement-bubble",
+          "publishedOn": "2026-12-15T18:00:00.000Z",
+          "wordCount": 8957,
+          "title": "The judgement bubble",
+          "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill"
+        },
         {
           "id": "https://openai.com/business/customer-stories/meesho-code-review-codex",
           "author": null,
@@ -3346,26 +3366,6 @@
           "wordCount": null,
           "title": "At Holiday Extras, dots get to work before anyone asks",
           "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/step-toward-defining-the-standard-model",
-          "author": null,
-          "description": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
-          "link": "https://openai.com/index/step-toward-defining-the-standard-model",
-          "publishedOn": "2026-11-15T22:00:01.000Z",
-          "wordCount": null,
-          "title": "A step toward defining the Standard Model on a lattice",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/our-new-blog-for-science",
-          "author": null,
-          "description": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
-          "link": "https://openai.com/index/our-new-blog-for-science",
-          "publishedOn": "2026-11-15T22:00:00.000Z",
-          "wordCount": null,
-          "title": "Our new blog for science",
-          "imageUrl": null
         }
       ]
     },
@@ -3477,6 +3477,16 @@
       "feedUrl": "https://www.alignmentforum.org/feed.xml",
       "siteUrl": "https://www.alignmentforum.org",
       "articles": [
+        {
+          "id": "29tqNXhfSQkZksuHp",
+          "author": "SamEisenstat",
+          "description": "Introduction\nIn revolutionary times, technology demands mathematical and scientific support. The steam revolution had thermodynamics. The electrical revolution had Maxwell’s equations. The computing revolution had information theory and the theory of computation. The AI revolution needs a theory of minds.\nEngineering might lag behind or jump ahead of theoretical insight. In the case of steam, the Carnot engine and the laws of thermodynamics lagged significantly behind the technologies they explained. The AI revolution is similar: theoretical understanding is lagging behind engineering progress. This is dangerous, as the risks involved in this technology are significant.\nThinking about AI often involves concepts like belief, value, observation, and decision, which are based on an analogy be…",
+          "link": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution",
+          "publishedOn": "2026-12-16T01:19:29.000Z",
+          "wordCount": null,
+          "title": "Current Research Threads in Agent Foundations at Resolution",
+          "imageUrl": null
+        },
         {
           "id": "LFJMw7cH446fdpHpW",
           "author": "Marius Hobbhahn",
