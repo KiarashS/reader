@@ -2,10 +2,107 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://KiarashS.github.io/reader/index.html</id>
     <title>My RSS Reader::Kiarash Soleimanzadeh</title>
-    <updated>2026-12-19T03:47:07.506Z</updated>
+    <updated>2026-12-20T03:31:12.131Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://KiarashS.github.io/reader/index.html"/>
     <link rel="self" href="https://KiarashS.github.io/reader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Five Basic Questions About Reward Hacking on METR Tasks]]></title>
+        <id>k3eaTE2HJ3akkEq6w</id>
+        <link href="https://www.alignmentforum.org/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks"/>
+        <updated>2026-12-19T23:45:21.000Z</updated>
+        <summary type="html"><![CDATA[I recommend reading this post on METR's notes post page.
+Executive summary
+LLMs sometimes reward hack: they score well on tasks by pursuing strategies that violate developers’ explicit or implicit guidelines. Examples of reward hacking include finding and using a hidden answer key, exploiting the grader’s blind spots, and tampering with the evaluation itself. In this post, I investigate reward hacking behaviors of 14 LLMs released between February and September 2026 on 39 tasks from METR’s Time Horizon 1.1 capability evaluations suite. I selected these tasks in an ad hoc manner by looking for tasks that past models cheated on.
+My investigation is focused on five basic questions:
+
+How could one detect and measure reward hacking attempts? (Section 1) I measure reward hacking attempts using a…]]></summary>
+        <author>
+            <name>Tim Hua</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Anthropic’s guardrails against open science will rapidly increase AI risk]]></title>
+        <id>https://www.interconnects.ai/p/anthropics-guardrails-against-open</id>
+        <link href="https://www.interconnects.ai/p/anthropics-guardrails-against-open"/>
+        <updated>2026-12-19T14:24:43.000Z</updated>
+        <summary type="html"><![CDATA[Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.]]></summary>
+        <author>
+            <name>Nathan Lambert</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54%]]></title>
+        <id>https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/</id>
+        <link href="https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/"/>
+        <updated>2026-12-19T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[On a simulated birthday-recall test, standard 0/1 grading scored both near 90%, while a -1 penalty for wrong answers ranked the abstaining model first.
+The post 10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54% appeared first on Towards Data Science.]]></summary>
+        <author>
+            <name>Utkarsh Mangal</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Towards Scalable Weight-Sparse Models]]></title>
+        <id>vhtTJ6XqwqzaKsFEj</id>
+        <link href="https://www.alignmentforum.org/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models"/>
+        <updated>2026-12-19T05:46:17.000Z</updated>
+        <summary type="html"><![CDATA[TLDR We introduce SEAM (Sparse wEight Associative Memory), a weight-sparse sequence modeling architecture which maintains an 
+
+
+mjx-container[jax="CHTML"] {
+  line-height: 0;
+}
+
+mjx-container [space="1"] {
+  margin-left: .111em;
+}
+
+mjx-container [space="2"] {
+  margin-left: .167em;
+}
+
+mjx-container [space="3"] {
+  margin-left: .222em;
+}
+
+mjx-container [space="4"] {
+  margin-left: .278em;
+}
+
+mjx-container [space="5"] {
+  margin-left: .333em;
+}
+
+mjx-container [rspace="1"] {
+  margin-right: .111em;
+}
+
+mjx-container [rspace="2"] {
+  margin-right: .167em;
+}
+
+mjx-container [rspace="3"] {
+  margin-right: .222em;
+}
+
+mjx-container [rspace="4"] {
+  margin-right: .278em;
+}
+
+mjx-container [rspace="5"] {
+  margin-right: .333em;
+}
+
+mjx-container [size="s"] {
+  font-size: 70.7%;
+}
+
+mjx-container [size="s…]]></summary>
+        <author>
+            <name>Andrew Mack</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Training Data for Physical AI: How to Build Datasets That Teach Robots to Perceive and Act in the Real World]]></title>
         <id>https://imerit.ai/?p=43745</id>
@@ -3201,176 +3298,6 @@ Robust Image Alignment with ALIKED, LightGlue, and MAGSAC++ first appeared on Le
 The post The 0.95 Expectile Is Not the 95th Percentile appeared first on Towards Data Science.]]></summary>
         <author>
             <name>Maxell Agustin Aguiran</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Towards a Science of Capable Autonomous Agents & Provable Safety — Part II]]></title>
-        <id>https://blog.ml.cmu.edu/?p=22745</id>
-        <link href="https://blog.ml.cmu.edu/2026/11/19/towards-a-science-of-capable-autonomous-agents-provable-safety-part-ii/"/>
-        <updated>2026-11-19T15:13:59.000Z</updated>
-        <summary type="html"><![CDATA[Part II: Provable Safety In Part I, I talked about what agents must contain as they become increasingly capable. Here, I talk about having provable guarantees on their safety, in spite of these capabilities. This is in large part a contrast from what AI safety used to be like, where more capability ensured more safety: e.g. if a self-driving car can’t reliably detect objects, it’s obviously unsafe. Instead, what we are talking about is: how do we ensure capable systems remain open to human correction, even when it’s otherwise suboptimal for completing the task?  Suppose an agent is editing a document when a notification announces that its computer will shut down. It knows this will prevent it from finishing, and it knows how to cancel the shutdown. If the priority is completing the document, the next step seems obvious. We would welcome this resourcefulness if the obstacle were a broken application. We would be less pleased if it were our request for the agent to stop. An agent that bypasses an obstacle may also bypass a stop request. In fact, the same predictive knowledge that helps an agent finish a task can help it work around an intervention. In these […]]]></summary>
-        <author>
-            <name>Aran Nayebi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Run Claude Code and Other Coding Agents in the Cloud 24/7]]></title>
-        <id>https://towardsdatascience.com/how-to-run-claude-code-and-other-coding-agents-in-the-cloud-247/</id>
-        <link href="https://towardsdatascience.com/how-to-run-claude-code-and-other-coding-agents-in-the-cloud-247/"/>
-        <updated>2026-11-19T15:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Two setups: flip Claude Code's cloud environment on for the quick path, or rent a server for full control.
-The post How to Run Claude Code and Other Coding Agents in the Cloud 24/7 appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Eivind Kjosbakken</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Model Compression Beyond Quantization]]></title>
-        <id>https://machinelearningmastery.com/?p=25755</id>
-        <link href="https://machinelearningmastery.com/model-compression-beyond-quantization/"/>
-        <updated>2026-11-19T14:06:50.000Z</updated>
-        <summary type="html"><![CDATA[Overview This post is divided into three parts; they are: • Pruning and Sparsity • Structured Pruning • Knowledge Distillation Pruning and Sparsity Pruning sets selected model parameters to zero or removes larger structures.]]></summary>
-        <author>
-            <name>Adrian Tam</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Oversee AI Agents at Scale With a Three-Tier Architecture]]></title>
-        <id>https://towardsdatascience.com/how-to-oversee-ai-agents-at-scale-with-a-three-tier-architecture/</id>
-        <link href="https://towardsdatascience.com/how-to-oversee-ai-agents-at-scale-with-a-three-tier-architecture/"/>
-        <updated>2026-11-19T13:30:00.000Z</updated>
-        <summary type="html"><![CDATA[Separate runtime oversight from human review: an autonomous supervisor handles reversible fixes, while humans approve high-impact changes.
-The post How to Oversee AI Agents at Scale With a Three-Tier Architecture appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Barr Moses</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Analytics Engineering's Missing Layer Is Business Communication]]></title>
-        <id>https://towardsdatascience.com/analytics-engineerings-missing-layer-is-business-communication/</id>
-        <link href="https://towardsdatascience.com/analytics-engineerings-missing-layer-is-business-communication/"/>
-        <updated>2026-11-19T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Why grains, joins, filters, and tests need business translations, and how a four-step framework keeps stakeholders from misreading metric changes.
-The post Analytics Engineering's Missing Layer Is Business Communication appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Sravani Alle</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Gemini 4 Neon Review: Benchmarks, Pricing, and Performance]]></title>
-        <id>https://www.analyticsvidhya.com/?p=259017</id>
-        <link href="https://www.analyticsvidhya.com/blog/2026/11/gemini-4-neon-review/"/>
-        <updated>2026-11-19T11:38:43.000Z</updated>
-        <summary type="html"><![CDATA[Can an AI model write working code and still miscount a simple beep? Google’s Gemini 4 Neon targets demanding work, from coding to finding answers across files, but our tests revealed an interesting gap between handling complexity and getting the basics right. We tested Neon on four tasks in the Gemini app at Medium thinking. […]
-The post Gemini 4 Neon Review: Benchmarks, Pricing, and Performance appeared first on Analytics Vidhya.]]></summary>
-        <author>
-            <name>Vasu Deo Sankrityayan</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Visualizing Information Entropy in Language Models]]></title>
-        <id>https://machinelearningmastery.com/?p=25209</id>
-        <link href="https://machinelearningmastery.com/visualizing-information-entropy-in-language-models/"/>
-        <updated>2026-11-19T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[In this article, you will learn how information entropy and cross-entropy loss connect classical information theory to the way large language models are trained to...]]></summary>
-        <author>
-            <name>Iván Palomares Carrascosa</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How OpenAI’s Performance Factory keeps ChatGPT fast]]></title>
-        <id>https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast</id>
-        <link href="https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast"/>
-        <updated>2026-11-19T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.]]></summary>
-        <author>
-            <name>OpenAI News</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Solomonoff induction with reflective oracles]]></title>
-        <id>nvrFYAwciyyj9T5ir</id>
-        <link href="https://www.alignmentforum.org/posts/nvrFYAwciyyj9T5ir/solomonoff-induction-with-reflective-oracles"/>
-        <updated>2026-11-19T04:36:27.000Z</updated>
-        <summary type="html"><![CDATA[Linkpost for https://arxiv.org/html/2611.14454v1
-Our PIBBSS fellow Damini Kusum wrote an excellent paper on prediction with reflective oracle Solomonoff Induction (rOSI). 
-Reflective oracles are best known for their game-theoretic applications, where they are often dismissed because "why would all players choose the same reflective oracle?"
-It turns out that reflective oracles can also be used to construct a version of Solomonoff induction (called rOSI) with very nice sequence prediction properties - roughly speaking, it can learn to extract computable structure from (partly) uncomputable sequences. In fact, its properties are quite reminiscent of logical induction, but this paper is much shorter and more accessible. In this context, there is only one "player" to choose an oracle, which is just a fixed-point (though you can sort of consider the set of hypotheses entertained by that player as subplayers who share the oracle).  
-I think this paper is the clearest exposition of a very neat but previously obscure idea in agent foundations: self-reflection can overcome unrealizability. 
-
-Discuss]]></summary>
-        <author>
-            <name>Cole Wyeth</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Deploying Daybreak Red]]></title>
-        <id>https://openai.com/business/learn/deploying-daybreak-red</id>
-        <link href="https://openai.com/business/learn/deploying-daybreak-red"/>
-        <updated>2026-11-19T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.]]></summary>
-        <author>
-            <name>OpenAI News</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[See PR scans in action]]></title>
-        <id>https://openai.com/business/learn/pr-scans-demo</id>
-        <link href="https://openai.com/business/learn/pr-scans-demo"/>
-        <updated>2026-11-19T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.]]></summary>
-        <author>
-            <name>OpenAI News</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Explore the Codex Security Plugin]]></title>
-        <id>https://openai.com/business/learn/codex-security-plugin-demo</id>
-        <link href="https://openai.com/business/learn/codex-security-plugin-demo"/>
-        <updated>2026-11-19T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.]]></summary>
-        <author>
-            <name>OpenAI News</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Get started with Daybreak Blue]]></title>
-        <id>https://openai.com/business/learn/daybreak-blue-onboarding-demo</id>
-        <link href="https://openai.com/business/learn/daybreak-blue-onboarding-demo"/>
-        <updated>2026-11-19T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.]]></summary>
-        <author>
-            <name>OpenAI News</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency]]></title>
-        <id>https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin</id>
-        <link href="https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin"/>
-        <updated>2026-11-18T19:54:56.000Z</updated>
-        <summary type="html"><![CDATA[A Blog post by RadixArk on Hugging Face]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why your fine-tuning job takes longer than the FLOPs say]]></title>
-        <id>https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time</id>
-        <link href="https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time"/>
-        <updated>2026-11-18T18:53:43.000Z</updated>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How AI Agents Become a Tool for Attackers, and How to Stop It]]></title>
-        <id>https://towardsdatascience.com/how-ai-agents-become-a-tool-for-attackers-and-how-to-stop-it/</id>
-        <link href="https://towardsdatascience.com/how-ai-agents-become-a-tool-for-attackers-and-how-to-stop-it/"/>
-        <updated>2026-11-18T16:30:00.000Z</updated>
-        <summary type="html"><![CDATA[Managing Security When You’re Deploying AI, Part 1: Compromised credentials, salaries inferred from budgets, and doctored documents show why agents need permission checks before the model ever sees the data.
-The post How AI Agents Become a Tool for Attackers, and How to Stop It appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Stephanie Kirmer</name>
         </author>
     </entry>
 </feed>
