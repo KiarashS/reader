@@ -12,6 +12,16 @@
       "siteUrl": "https://towardsdatascience.com/",
       "articles": [
         {
+          "id": "https://towardsdatascience.com/inverse-problem-identifiability-explained-through-constraint-sets/",
+          "author": "Conor Rowan",
+          "description": "A Hessian determinant test for local identifiability, plus a two-parameter toy model where the intersection angle sets loss conditioning.\nThe post Inverse Problem Identifiability, Explained Through Constraint Sets appeared first on Towards Data Science.",
+          "link": "https://towardsdatascience.com/inverse-problem-identifiability-explained-through-constraint-sets/",
+          "publishedOn": "2026-12-20T13:00:00.000Z",
+          "wordCount": null,
+          "title": "Inverse Problem Identifiability, Explained Through Constraint Sets",
+          "imageUrl": null
+        },
+        {
           "id": "https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/",
           "author": "Utkarsh Mangal",
           "description": "On a simulated birthday-recall test, standard 0/1 grading scored both near 90%, while a -1 penalty for wrong answers ranked the abstaining model first.\nThe post 10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54% appeared first on Towards Data Science.",
@@ -580,46 +590,6 @@
           "wordCount": null,
           "title": "LightGBM vs. a Four-Week Average for Forecasting Bike-Share Rentals",
           "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/clairic-hit-98-accuracy-on-728-of-questions-via-confidence-scores/",
-          "author": "Mariya Mansurova",
-          "description": "With a 0.9 confidence cutoff, Cloudflare's System One model handles the easy cases and routes the rest to a bigger, slower LLM like Luna.\nThe post Clairic Hit 98% Accuracy on 72.8% of Questions via Confidence Scores appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/clairic-hit-98-accuracy-on-728-of-questions-via-confidence-scores/",
-          "publishedOn": "2026-11-20T15:00:00.000Z",
-          "wordCount": null,
-          "title": "Clairic Hit 98% Accuracy on 72.8% of Questions via Confidence Scores",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/how-to-prepare-for-a-credit-risk-internship-interview-in-nine-steps/",
-          "author": "JUNIOR JUMBONG",
-          "description": "Two years of interviewing master's students distilled into one logistic regression scoring model, from missing values and VIF to AUC and Gini.\nThe post How to Prepare for a Credit Risk Internship Interview in Nine Steps appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/how-to-prepare-for-a-credit-risk-internship-interview-in-nine-steps/",
-          "publishedOn": "2026-11-20T13:30:00.000Z",
-          "wordCount": null,
-          "title": "How to Prepare for a Credit Risk Internship Interview in Nine Steps",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/five-guardrails-that-limit-the-damage-an-ai-agent-can-do/",
-          "author": "Thomas Reid",
-          "description": "AI Agents for Beginners, Part three: strict Pydantic arguments, a tool allowlist, read-only SQLite, a step cap, and confirmed writes, all verified by five pytest tests in 0.68s.\nThe post Five Guardrails That Limit the Damage an AI Agent Can Do appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/five-guardrails-that-limit-the-damage-an-ai-agent-can-do/",
-          "publishedOn": "2026-11-20T12:00:00.000Z",
-          "wordCount": null,
-          "title": "Five Guardrails That Limit the Damage an AI Agent Can Do",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/the-095-expectile-is-not-the-95th-percentile/",
-          "author": "Maxell Agustin Aguiran",
-          "description": "Exact uniform math and 100 synthetic Python runs show when to target 95% coverage and when asymmetric squared-error costs call for the expectile.\nThe post The 0.95 Expectile Is Not the 95th Percentile appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/the-095-expectile-is-not-the-95th-percentile/",
-          "publishedOn": "2026-11-19T16:30:00.000Z",
-          "wordCount": null,
-          "title": "The 0.95 Expectile Is Not the 95th Percentile",
-          "imageUrl": null
         }
       ]
     },
@@ -827,16 +797,6 @@
           "wordCount": 9936,
           "title": "Decoding Policies in a Serving Engine",
           "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/11/robert-bye-ymX6FQ6dAZI-unsplash-scaled.jpg"
-        },
-        {
-          "id": "https://machinelearningmastery.com/?p=25933",
-          "author": "Nahla Davies",
-          "description": "Three events that look alike need separate names.",
-          "link": "https://machinelearningmastery.com/7-ways-ai-agents-fail-in-production-and-how-to-catch-each-one/",
-          "publishedOn": "2026-11-20T11:00:00.000Z",
-          "wordCount": 10401,
-          "title": "7 Ways AI Agents Fail in Production (and How to Catch Each One)",
-          "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/11/mlm-7-ways-ai-agents-fail-in-production-and-how-to-catch-each-one-illustration-1200x600-feature.png"
         }
       ]
     },
@@ -1470,26 +1430,6 @@
           "wordCount": 8967,
           "title": "How to build and maintain an agentic evaluation",
           "imageUrl": "https://huggingface.co/blog/assets/agentic-evals/thumbnail.png"
-        },
-        {
-          "id": "https://huggingface.co/blog/inkling2mini",
-          "author": null,
-          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-          "link": "https://huggingface.co/blog/inkling2mini",
-          "publishedOn": "2026-11-20T00:00:00.000Z",
-          "wordCount": 3646,
-          "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-          "imageUrl": "https://huggingface.co/blog/assets/inkling2mini/thumbnail.png"
-        },
-        {
-          "id": "https://huggingface.co/blog/harness-adapters-at-scale",
-          "author": null,
-          "description": "",
-          "link": "https://huggingface.co/blog/harness-adapters-at-scale",
-          "publishedOn": "2026-11-20T00:00:00.000Z",
-          "wordCount": null,
-          "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-          "imageUrl": null
         }
       ]
     },
@@ -1741,24 +1681,6 @@
             "type": "audio/mpeg"
           },
           "imageUrl": null
-        },
-        {
-          "id": "a2b4c2f6-e4ee-11f1-82d3-2bc24145e498",
-          "author": null,
-          "description": "NASA photographers James Blair and Josh Valcarcel share their experience capturing the historic return, splashdown, and recovery of the Artemis II crew. Episode 446.",
-          "link": "https://www.nasa.gov/podcasts/houston-we-have-a-podcast/capturing-artemis-return/",
-          "publishedOn": "2026-11-20T14:42:00.000Z",
-          "wordCount": null,
-          "title": "Capturing Artemis Return",
-          "itunes": {
-            "duration": "3586"
-          },
-          "enclosure": {
-            "url": "https://traffic.megaphone.fm/NATIONALAERONAUTICSANDSPACEADMINISTRATION5999466310.mp3",
-            "length": "0",
-            "type": "audio/mpeg"
-          },
-          "imageUrl": null
         }
       ]
     },
@@ -1920,16 +1842,6 @@
           "wordCount": 8856,
           "title": "OpenCV 5.1 DNN on the GPU: When Does CUDA Actually Help?",
           "imageUrl": "https://learnopencv.com/wp-content/uploads/2026/11/opencv-5-1-dnn-cuda-social.jpg"
-        },
-        {
-          "id": "https://learnopencv.com/?p=80541",
-          "author": "Satya Mallick",
-          "description": "Learn robust image alignment with ALIKED, LightGlue, and MAGSAC++ in OpenCV. Align documents, locate objects from one reference, and check failures.\nRobust Image Alignment with ALIKED, LightGlue, and MAGSAC++ first appeared on LearnOpenCV.",
-          "link": "https://learnopencv.com/robust-image-alignment/",
-          "publishedOn": "2026-11-20T02:21:23.000Z",
-          "wordCount": 8522,
-          "title": "Robust Image Alignment with ALIKED, LightGlue, and MAGSAC++",
-          "imageUrl": "https://learnopencv.com/wp-content/uploads/2026/11/robust-image-alignment-thumbnail.webp"
         }
       ]
     },
@@ -2394,17 +2306,6 @@
           "publishedOn": "2026-11-22T05:46:07.000Z",
           "wordCount": null,
           "title": "Positional Embeddings Explained: How LLMs Understand Word Order",
-          "itunes": {},
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.analyticsvidhya.com/?p=259034",
-          "author": "Vasu Deo Sankrityayan",
-          "description": "OpenAI’s GPT-6.2 release gives users two options: Sol for everyday coding and writing, and Astra for demanding professional projects. Both promise improvements in how they handle work, but what separates them and which capabilities matter beyond the launch announcement? In this article, we explore both models’ features, access and pricing, then put Astra & Sol […]\nThe post GPT-6.2 Astra and Sol: A Hands-On Performance Review appeared first on Analytics Vidhya.",
-          "link": "https://www.analyticsvidhya.com/blog/2026/11/gpt-6-2-astra-sol-review/",
-          "publishedOn": "2026-11-20T12:44:52.000Z",
-          "wordCount": null,
-          "title": "GPT-6.2 Astra and Sol: A Hands-On Performance Review",
           "itunes": {},
           "imageUrl": null
         }
@@ -3060,36 +2961,6 @@
           "publishedOn": "2026-11-22T00:00:00.000Z",
           "wordCount": null,
           "title": "Perplexity and Intelligence",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/combatting-adversarial-distillation",
-          "author": null,
-          "description": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-          "link": "https://openai.com/index/combatting-adversarial-distillation",
-          "publishedOn": "2026-11-20T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Combatting adversarial distillation",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/business/customer-stories/hebbia",
-          "author": null,
-          "description": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-          "link": "https://openai.com/business/customer-stories/hebbia",
-          "publishedOn": "2026-11-20T00:00:00.000Z",
-          "wordCount": null,
-          "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/introducing-medchembench",
-          "author": null,
-          "description": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-          "link": "https://openai.com/index/introducing-medchembench",
-          "publishedOn": "2026-11-20T00:00:00.000Z",
-          "wordCount": null,
-          "title": "Can AI help scientists identify promising drug candidates?",
           "imageUrl": null
         }
       ]
