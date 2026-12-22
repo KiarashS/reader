@@ -12,6 +12,26 @@
       "siteUrl": "https://towardsdatascience.com/",
       "articles": [
         {
+          "id": "https://towardsdatascience.com/turn-the-sdlc-into-a-loop-for-agents-that-build-and-become-software/",
+          "author": "Barr Moses",
+          "description": "Engineers set policy, operational agents triage and propose fixes, and only deterministic checks, lineage, and real outcomes count as verification.\nThe post Turn the SDLC Into a Loop for Agents That Build and Become Software appeared first on Towards Data Science.",
+          "link": "https://towardsdatascience.com/turn-the-sdlc-into-a-loop-for-agents-that-build-and-become-software/",
+          "publishedOn": "2026-12-21T14:00:00.000Z",
+          "wordCount": null,
+          "title": "Turn the SDLC Into a Loop for Agents That Build and Become Software",
+          "imageUrl": null
+        },
+        {
+          "id": "https://towardsdatascience.com/ols-vs-bottom-up-forecast-reconciliation-weights-decide-who-wins/",
+          "author": "Robert Kübler",
+          "description": "In a 10,000-run simulation, plain OLS wins when all models are equally good, while backtest-based weights beat bottom-up on all eight series.\nThe post OLS vs. Bottom-Up Forecast Reconciliation: Weights Decide Who Wins appeared first on Towards Data Science.",
+          "link": "https://towardsdatascience.com/ols-vs-bottom-up-forecast-reconciliation-weights-decide-who-wins/",
+          "publishedOn": "2026-12-21T12:00:00.000Z",
+          "wordCount": null,
+          "title": "OLS vs. Bottom-Up Forecast Reconciliation: Weights Decide Who Wins",
+          "imageUrl": null
+        },
+        {
           "id": "https://towardsdatascience.com/inverse-problem-identifiability-explained-through-constraint-sets/",
           "author": "Conor Rowan",
           "description": "A Hessian determinant test for local identifiability, plus a two-parameter toy model where the intersection angle sets loss conditioning.\nThe post Inverse Problem Identifiability, Explained Through Constraint Sets appeared first on Towards Data Science.",
@@ -560,36 +580,6 @@
           "wordCount": null,
           "title": "How AI Changes the Four Types of Analytics for Data Scientists",
           "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/how-to-learn-supply-chain-analytics-in-2027-with-claude-code/",
-          "author": "Samir Saci",
-          "description": "Each 5-minute case study pairs operational context, a problem statement, and documented code, so data scientists and non-coding planners learn together.\nThe post How to Learn Supply Chain Analytics in 2027 with Claude Code appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/how-to-learn-supply-chain-analytics-in-2027-with-claude-code/",
-          "publishedOn": "2026-11-21T15:00:00.000Z",
-          "wordCount": null,
-          "title": "How to Learn Supply Chain Analytics in 2027 with Claude Code",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/censored-vs-truncated-regression-in-python-explained/",
-          "author": "Ananya Bhattacharyya",
-          "description": "A simulated salary survey shows OLS shrinking a $5k-per-year effect to $3.2k, then recovers it with Tobit and truncated likelihoods built from scratch.\nThe post Censored vs. Truncated Regression in Python, Explained appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/censored-vs-truncated-regression-in-python-explained/",
-          "publishedOn": "2026-11-21T13:00:00.000Z",
-          "wordCount": null,
-          "title": "Censored vs. Truncated Regression in Python, Explained",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/lightgbm-vs-a-four-week-average-for-forecasting-bike-share-rentals/",
-          "author": "Nahid Ahmadvand",
-          "description": "A 48-hour Capital Bikeshare experiment pits XGBoost, Ridge, SARIMA, and Prophet against simple baselines, with care for missing hours and leakage.\nThe post LightGBM vs. a Four-Week Average for Forecasting Bike-Share Rentals appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/lightgbm-vs-a-four-week-average-for-forecasting-bike-share-rentals/",
-          "publishedOn": "2026-11-20T16:30:00.000Z",
-          "wordCount": null,
-          "title": "LightGBM vs. a Four-Week Average for Forecasting Bike-Share Rentals",
-          "imageUrl": null
         }
       ]
     },
@@ -911,6 +901,26 @@
       "feedUrl": "https://huggingface.co/blog/feed.xml",
       "siteUrl": "https://huggingface.co/blog",
       "articles": [
+        {
+          "id": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "author": null,
+          "description": "A Blog post by Liquid AI on Hugging Face",
+          "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "publishedOn": "2026-12-21T18:12:39.000Z",
+          "wordCount": 1825,
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif"
+        },
+        {
+          "id": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "author": null,
+          "description": "A Blog post by NVIDIA on Hugging Face",
+          "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "publishedOn": "2026-12-21T17:08:49.000Z",
+          "wordCount": 2554,
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png"
+        },
         {
           "id": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
           "author": null,
@@ -1494,6 +1504,26 @@
       "siteUrl": "https://bair.berkeley.edu/blog/",
       "articles": [
         {
+          "id": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+          "author": null,
+          "description": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model’s performance. We introduce Projection Healing, a runtime defense that detects this damage and repairs both the weights and activations at inference time, without keeping extra copies of the network. On commodity hardware, it gives roughly a 2× increase in survivability.\nThis post is based on the paper A Radiation-Hardened, Fault-Aware Quantized Neural Network That Self-H…",
+          "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+          "publishedOn": "2026-12-21T21:30:00.000Z",
+          "wordCount": 1744,
+          "title": "Hardening Neural Networks for Space",
+          "imageUrl": "https://bair.berkeley.edu/static/blog/hardening-intelligence/card.jpg"
+        },
+        {
+          "id": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+          "author": null,
+          "description": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a population of \\(N\\) perturbations and serve users a population of models instead of a single model, (2) each perturbation serves its own users and is scored on the traffic it receives, and (3) the perturbations are periodically merged into a new source model \\(\\theta_{t+1}\\), from which a fresh population is drawn and served in the next serving window.\n\n\n\n\nTL;DR\nA deployed model can continually learn from the inference compute it already uses.\nWe present a new inference paradigm called population serving: instead of servin…",
+          "link": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+          "publishedOn": "2026-12-21T20:54:00.000Z",
+          "wordCount": 6926,
+          "title": "Learning Continually from Inference Compute",
+          "imageUrl": "https://bair.berkeley.edu/static/blog/population-serving/card.png"
+        },
+        {
           "id": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
           "author": null,
           "description": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi-agent systems. Browse the day-by-day schedule below for papers with Berkeley-affiliated authors, along with workshop participation and session-chair roles listed in the official program.\n h2 { border-bottom: 2px solid #003262; padding-bottom: 0.3rem; margin-bottom: 0.2rem; }\n.cdc-day-sub { font-size: 0.8rem; color: #666; margin: 0 0 1em; }\n.cdc-day-sub span + span::before { content: \"·\"; margin: 0 0.5em; color: #aaa; }\n\n.cdc-session { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1rem;…",
@@ -1851,6 +1881,16 @@
       "siteUrl": "https://imerit.ai/",
       "articles": [
         {
+          "id": "https://imerit.ai/?p=43764",
+          "author": "Srishty Sharon",
+          "description": "Physical AI models learn best from training data built around the specific environment they will operate in. A robotaxi, a\nThe post Physical AI Across Industries: Why Each Domain Needs Its Own Training-Data Approach appeared first on iMerit.",
+          "link": "https://imerit.ai/resources/blog/physical-ai-across-industries-why-each-domain-needs-its-own-training-data-approach/",
+          "publishedOn": "2026-12-21T22:10:57.000Z",
+          "wordCount": 2815,
+          "title": "Physical AI Across Industries: Why Each Domain Needs Its Own Training-Data Approach",
+          "imageUrl": "https://imerit.ai/wp-content/uploads/2026/12/3D-illustration-of-an-Urban-scene-with-two-autonomous-vehicles.jpg"
+        },
+        {
           "id": "https://imerit.ai/?p=43745",
           "author": "Srishty Sharon",
           "description": "Physical AI training data is the labeled sensor, video, and action data that teaches robots and autonomous machines to perceive\nThe post Training Data for Physical AI: How to Build Datasets That Teach Robots to Perceive and Act in the Real World appeared first on iMerit.",
@@ -2123,6 +2163,17 @@
       "siteUrl": "https://www.analyticsvidhya.com/",
       "articles": [
         {
+          "id": "https://www.analyticsvidhya.com/?p=259435",
+          "author": "Vasu Deo Sankrityayan",
+          "description": "In fact, OpenClaw gained close to 125,000 stars on GitHub in January 2026 alone. Furthermore, by early March, it had crossed the 250,000-star mark, making it a strong contender for the top spot. However, OpenClaw ranks second. However, the repository that surpassed it hadn’t even been created in January. First, in this edition, we ranked […]\nThe post Top 10 GitHub Repositories of 2026 by Stars Gained appeared first on Analytics Vidhya.",
+          "link": "https://www.analyticsvidhya.com/blog/2026/12/top-github-repositories-2026/",
+          "publishedOn": "2026-12-21T12:24:00.000Z",
+          "wordCount": null,
+          "title": "Top 10 GitHub Repositories of 2026 by Stars Gained",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
           "id": "https://www.analyticsvidhya.com/?p=259348",
           "author": "Sunil Ray",
           "description": "Let’s assume you are heading the AI function of a large enterprise with 50,000 employees. Over the last two years, your team has built 100 AI solutions. However, only 20 of these solutions have seen good adoption. How do you solve this problem? Do you hire more AI engineers? Do you need better AI models? […]\nThe post What is a Forward Deployed Engineer and Why it Matters? appeared first on Analytics Vidhya.",
@@ -2363,6 +2414,56 @@
       "feedUrl": "https://openai.com/news/rss.xml",
       "siteUrl": "https://openai.com/news",
       "articles": [
+        {
+          "id": "https://openai.com/index/voyager",
+          "author": null,
+          "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+          "link": "https://openai.com/index/voyager",
+          "publishedOn": "2026-12-21T14:00:00.000Z",
+          "wordCount": null,
+          "title": "Introducing OpenAI Voyager",
+          "imageUrl": null
+        },
+        {
+          "id": "https://openai.com/index/gpt-ada-physics",
+          "author": null,
+          "description": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+          "link": "https://openai.com/index/gpt-ada-physics",
+          "publishedOn": "2026-12-21T06:00:00.000Z",
+          "wordCount": 5344,
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill"
+        },
+        {
+          "id": "https://openai.com/index/next-generation-game-development",
+          "author": null,
+          "description": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+          "link": "https://openai.com/index/next-generation-game-development",
+          "publishedOn": "2026-12-21T05:44:00.000Z",
+          "wordCount": 11872,
+          "title": "The next generation of game development",
+          "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill"
+        },
+        {
+          "id": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+          "author": null,
+          "description": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+          "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+          "publishedOn": "2026-12-21T00:00:00.000Z",
+          "wordCount": 4422,
+          "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+          "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill"
+        },
+        {
+          "id": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "author": null,
+          "description": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+          "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "publishedOn": "2026-12-21T00:00:00.000Z",
+          "wordCount": 10001,
+          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill"
+        },
         {
           "id": "https://openai.com/index/human-oversight-of-ai-research",
           "author": null,
@@ -2642,6 +2743,16 @@
           "wordCount": null,
           "title": "Reconstructing molecular structures with AI",
           "imageUrl": null
+        },
+        {
+          "id": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+          "author": null,
+          "description": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.",
+          "link": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+          "publishedOn": "2026-12-10T00:00:00.000Z",
+          "wordCount": 3651,
+          "title": "Firmware Vulnerability Research With Codex",
+          "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/2cwNQAVuxC9sDBnE6pwFIc/fa39263da35e7554d8f29f65b827388e/firmware-vulnerability-research-with-codex-social.png?w=1600&h=900&fit=fill"
         },
         {
           "id": "https://openai.com/index/violence-interventions-in-chatgpt",
