@@ -12,6 +12,26 @@
       "siteUrl": "https://towardsdatascience.com/",
       "articles": [
         {
+          "id": "https://towardsdatascience.com/5-spark-43-features-you-can-use-now-from-asof-join-to-zip-reads/",
+          "author": "Thomas Reid",
+          "description": "Each feature comes with runnable PySpark code on Windows, plus a timing test where single-task execution took a median 51.5 ms against 92.9 ms.\nThe post 5 Spark 4.3 Features You Can Use Now, From ASOF JOIN to ZIP Reads appeared first on Towards Data Science.",
+          "link": "https://towardsdatascience.com/5-spark-43-features-you-can-use-now-from-asof-join-to-zip-reads/",
+          "publishedOn": "2026-12-22T14:00:00.000Z",
+          "wordCount": null,
+          "title": "5 Spark 4.3 Features You Can Use Now, From ASOF JOIN to ZIP Reads",
+          "imageUrl": null
+        },
+        {
+          "id": "https://towardsdatascience.com/how-to-pause-a-langgraph-agent-for-human-approval-and-resume-it-after-a-shutdown/",
+          "author": "Ibrahim Salami",
+          "description": "With interrupt(), SqliteSaver, and a FastAPI review page, the gate catches a gpt-4.1-mini draft that promised an unapproved $49 shipping refund.\nThe post How to Pause a LangGraph Agent for Human Approval and Resume It After a Shutdown appeared first on Towards Data Science.",
+          "link": "https://towardsdatascience.com/how-to-pause-a-langgraph-agent-for-human-approval-and-resume-it-after-a-shutdown/",
+          "publishedOn": "2026-12-22T12:00:00.000Z",
+          "wordCount": null,
+          "title": "How to Pause a LangGraph Agent for Human Approval and Resume It After a Shutdown",
+          "imageUrl": null
+        },
+        {
           "id": "https://towardsdatascience.com/turn-the-sdlc-into-a-loop-for-agents-that-build-and-become-software/",
           "author": "Barr Moses",
           "description": "Engineers set policy, operational agents triage and propose fixes, and only deterministic checks, lineage, and real outcomes count as verification.\nThe post Turn the SDLC Into a Loop for Agents That Build and Become Software appeared first on Towards Data Science.",
@@ -559,26 +579,6 @@
           "publishedOn": "2026-11-23T12:00:00.000Z",
           "wordCount": null,
           "title": "What a 90% Prompt Cache Hit Rate Hides About Attention Work",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/?p=677379",
-          "author": "Slava Efimov",
-          "description": "How random sampling of 4 matched pairs, an error threshold, and inlier counts turn noisy SIFT matches into an accurate homography matrix.\nThe post RANSAC, Explained: Consensus Fitting for Image Feature Matching appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/ransac-explained-consensus-fitting-for-image-feature-matching/",
-          "publishedOn": "2026-11-22T15:00:00.000Z",
-          "wordCount": null,
-          "title": "RANSAC, Explained: Consensus Fitting for Image Feature Matching",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/how-ai-changes-the-four-types-of-analytics-for-data-scientists/",
-          "author": "Destin Gong",
-          "description": "Treat AI agents as junior teammates and move up the abstraction ladder, owning problem framing, model evaluation, and business partnership.\nThe post How AI Changes the Four Types of Analytics for Data Scientists appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/how-ai-changes-the-four-types-of-analytics-for-data-scientists/",
-          "publishedOn": "2026-11-22T13:00:00.000Z",
-          "wordCount": null,
-          "title": "How AI Changes the Four Types of Analytics for Data Scientists",
           "imageUrl": null
         }
       ]
@@ -2163,6 +2163,17 @@
       "siteUrl": "https://www.analyticsvidhya.com/",
       "articles": [
         {
+          "id": "https://www.analyticsvidhya.com/?p=259448",
+          "author": "Sree Vamsi",
+          "description": "Most AI assistants wait for you to type. Claude Duet takes a more proactive approach. It works from its own cloud computer, checks your connected apps and notifies you when something needs attention. I’ve been using Duet for weeks to manage follow-ups, monitor conversations and prepare my morning brief. One interesting part of my experience […]\nThe post How I’m Actually Using Claude Duet (With $500 in Weekly Credits) appeared first on Analytics Vidhya.",
+          "link": "https://www.analyticsvidhya.com/blog/2026/12/claude-duet-review/",
+          "publishedOn": "2026-12-22T08:01:11.000Z",
+          "wordCount": null,
+          "title": "How I’m Actually Using Claude Duet (With $500 in Weekly Credits)",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
           "id": "https://www.analyticsvidhya.com/?p=259435",
           "author": "Vasu Deo Sankrityayan",
           "description": "In fact, OpenClaw gained close to 125,000 stars on GitHub in January 2026 alone. Furthermore, by early March, it had crossed the 250,000-star mark, making it a strong contender for the top spot. However, OpenClaw ranks second. However, the repository that surpassed it hadn’t even been created in January. First, in this edition, we ranked […]\nThe post Top 10 GitHub Repositories of 2026 by Stars Gained appeared first on Analytics Vidhya.",
@@ -2348,17 +2359,6 @@
           "title": "Soup: Fine-Tune a Small LLM with One YAML File",
           "itunes": {},
           "imageUrl": null
-        },
-        {
-          "id": "https://www.analyticsvidhya.com/?p=259003",
-          "author": "Riya Bansal",
-          "description": "“The dog hunted the fox.” “The fox hunted the dog.” They are the same words, but the meanings are totally different. You can note the difference at once, but a transformer can’t. This is the problem which positional embeddings solve. They inform a language model about the position of each token in the sentence. Without […]\nThe post Positional Embeddings Explained: How LLMs Understand Word Order appeared first on Analytics Vidhya.",
-          "link": "https://www.analyticsvidhya.com/blog/2026/11/positional-embeddings-explained-llm-word-order/",
-          "publishedOn": "2026-11-22T05:46:07.000Z",
-          "wordCount": null,
-          "title": "Positional Embeddings Explained: How LLMs Understand Word Order",
-          "itunes": {},
-          "imageUrl": null
         }
       ]
     },
@@ -2414,6 +2414,36 @@
       "feedUrl": "https://openai.com/news/rss.xml",
       "siteUrl": "https://openai.com/news",
       "articles": [
+        {
+          "id": "https://openai.com/index/chatgpt-financial-services-updates",
+          "author": null,
+          "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+          "link": "https://openai.com/index/chatgpt-financial-services-updates",
+          "publishedOn": "2026-12-22T19:00:00.000Z",
+          "wordCount": null,
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "imageUrl": null
+        },
+        {
+          "id": "https://openai.com/index/openai-safety-cases-update",
+          "author": null,
+          "description": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+          "link": "https://openai.com/index/openai-safety-cases-update",
+          "publishedOn": "2026-12-22T12:00:00.000Z",
+          "wordCount": null,
+          "title": "An update on OpenAI’s approach to safety cases",
+          "imageUrl": null
+        },
+        {
+          "id": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "author": null,
+          "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+          "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "publishedOn": "2026-12-22T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Opening an OpenAI Office in Canada",
+          "imageUrl": null
+        },
         {
           "id": "https://openai.com/index/voyager",
           "author": null,
@@ -3063,16 +3093,6 @@
           "wordCount": null,
           "title": "Richpanel helps companies automate 50% of support in 30 days",
           "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/perplexity-and-intelligence",
-          "author": null,
-          "description": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-          "link": "https://openai.com/index/perplexity-and-intelligence",
-          "publishedOn": "2026-11-22T00:00:00.000Z",
-          "wordCount": null,
-          "title": "Perplexity and Intelligence",
-          "imageUrl": null
         }
       ]
     },
@@ -3200,6 +3220,36 @@
       "feedUrl": "https://www.alignmentforum.org/feed.xml",
       "siteUrl": "https://www.alignmentforum.org",
       "articles": [
+        {
+          "id": "bn2tAgg5SH6ghbygM",
+          "author": "Buck",
+          "description": "Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&D update a few months ago, most of the evidence that affected the investigators' conclusions was not redacted.\nThe control report is going to generate much less discussion than the alignment report. It paints a picture that’s only moderately bleaker than Anthropic’s December Alignment Risk Update: Anthropic’s control measures aren’t good enough to reliably prevent the models from launching rogue deployments and trying to sabotage further AI development. This is a valuable contribution, but I’m particularly excited for the alignment report, which (together with other recent documents from Anthropic that were substantially influenced by this report) puts us in a much better position for pub…",
+          "link": "https://www.alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of",
+          "publishedOn": "2026-12-23T03:38:42.000Z",
+          "wordCount": 11843,
+          "title": "My personal takes on METR’s alignment assessment of Anthropic models",
+          "imageUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/bn2tAgg5SH6ghbygM/asz353clzmgguceto13l"
+        },
+        {
+          "id": "N3LHaPaHHyny4oGNd",
+          "author": "Tim Hua",
+          "description": "Authors: David Rein, Asa Cooper Stickland, and Hjalmar Wijk\nPrimary assessment window: Mid-October – early December\nScope: Anthropic agreed to a scope broader than the full scope of our monitoring and control assessment proposal; for this report, we elected to focus on four of the five questions in that scope (details).\nAccess: Anthropic provided access to most of the items listed in our proposal; we did not prioritize requesting additional access (details).\nRedaction: Except as explicitly noted in this report, Anthropic redacted no additional information that was material to our conclusions (details).\n\nOverview\nBetween October 8 and December 11, 2026, two METR[1] researchers were embedded at Anthropic to assess whether internal agents could get away with serious harm without being stopped…",
+          "link": "https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and",
+          "publishedOn": "2026-12-23T00:45:09.000Z",
+          "wordCount": 9790,
+          "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]",
+          "imageUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/N3LHaPaHHyny4oGNd/v4trimdq3rfar09ddcqt"
+        },
+        {
+          "id": "FGdMJgonhrwewLJne",
+          "author": "ryan_greenblatt",
+          "description": "Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4)\nScope: Anthropic agreed to a scope broader than the full scope of our alignment assessment proposal; for this report, we elected to focus on the scope of our proposal (details).\nAccess: Anthropic provided the access we described as necessary, most of the access we described as additionally helpful, and broad access to staff and internal conversations (details).\nRedaction: Except as explicitly noted in this report, Anthropic redacted no additional information that was material to our conclusions (details).\nBetween Sep 28, 2026 and Dec 11, 2026, a team of researchers from METR was embedded at Anthropic to investigate misalignment in Anthropic models. This investigation was part of Anthropic’s embedded evaluato…",
+          "link": "https://www.alignmentforum.org/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment",
+          "publishedOn": "2026-12-22T23:39:44.000Z",
+          "wordCount": 15136,
+          "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models [METR; Oct-early Nov]",
+          "imageUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/FGdMJgonhrwewLJne/cvr8zrlf7xdfg497qqxl"
+        },
         {
           "id": "k3eaTE2HJ3akkEq6w",
           "author": "Tim Hua",
