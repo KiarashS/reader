@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://KiarashS.github.io/reader/index.html</id>
     <title>My RSS Reader::Kiarash Soleimanzadeh</title>
-    <updated>2026-12-24T04:44:55.494Z</updated>
+    <updated>2026-12-25T04:28:37.420Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://KiarashS.github.io/reader/index.html"/>
     <link rel="self" href="https://KiarashS.github.io/reader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[I Spent 2026 Evaluating 39 OCR Engines on 6 Tasks]]></title>
+        <id>https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/</id>
+        <link href="https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/"/>
+        <updated>2026-12-24T14:18:00.000Z</updated>
+        <summary type="html"><![CDATA[How Gemini, Claude, Qwen, Mistral, Textract, and others compare on text, tables, schema, geometry, and price
+The post I Spent 2026 Evaluating 39 OCR Engines on 6 Tasks appeared first on Towards Data Science.]]></summary>
+        <author>
+            <name>Ida Silfverskiold</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%.]]></title>
+        <id>https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/</id>
+        <link href="https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/"/>
+        <updated>2026-12-24T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A seed bug, a MuJoCo friction rule, and 4,500 test tries on a laptop show why one RL run can bury a method that actually works.
+The post I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%. appeared first on Towards Data Science.]]></summary>
+        <author>
+            <name>abdul muhammad</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Promptfoo in Action: Catching Prompt Injection Before It Reaches Production]]></title>
         <id>https://www.analyticsvidhya.com/?p=259513</id>
@@ -3186,164 +3208,6 @@ The post A Second LLM Judge Hit 87.5% Precision but Left 21 of 33 for Humans app
         <link href="https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance"/>
         <updated>2026-11-24T16:34:13.000Z</updated>
         <summary type="html"><![CDATA[A Blog post by NVIDIA on Hugging Face]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Soup: Fine-Tune a Small LLM with One YAML File]]></title>
-        <id>https://www.analyticsvidhya.com/?p=259074</id>
-        <link href="https://www.analyticsvidhya.com/blog/2026/11/fine-tune-small-llm-locally-with-soup/"/>
-        <updated>2026-11-24T15:00:52.000Z</updated>
-        <summary type="html"><![CDATA[Imagine an engineer writes this in the team channel during an outage: “checkout failing on some requests, digging into gateway logs, no ETA yet.” Your team wants every status update in the same shape: one line for the status, one for the impact and one for the next step. And it must never invent a […]
-The post Soup: Fine-Tune a Small LLM with One YAML File appeared first on Analytics Vidhya.]]></summary>
-        <author>
-            <name>Harsh Mishra</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I Built a Bayesian Neural Network From One Neuron and Football Shots]]></title>
-        <id>https://towardsdatascience.com/i-built-a-bayesian-neural-network-from-one-neuron-and-football-shots/</id>
-        <link href="https://towardsdatascience.com/i-built-a-bayesian-neural-network-from-one-neuron-and-football-shots/"/>
-        <updated>2026-11-24T15:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Gaussian weights, the reparameterisation trick, and Monte Carlo sampling turn a single sigmoid neuron into a Bayesian expected-goals model on StatsBomb data.
-The post I Built a Bayesian Neural Network From One Neuron and Football Shots appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Sam Everest</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Plan Retries for Multi-Agent Workflows Before You Write Code]]></title>
-        <id>https://towardsdatascience.com/how-to-plan-retries-for-multi-agent-workflows-before-you-write-code/</id>
-        <link href="https://towardsdatascience.com/how-to-plan-retries-for-multi-agent-workflows-before-you-write-code/"/>
-        <updated>2026-11-24T13:30:00.000Z</updated>
-        <summary type="html"><![CDATA[A Mermaid blueprint, Python dataclasses, and a retryable flag decide when a failed agent tries again and when the task goes to a person.
-The post How to Plan Retries for Multi-Agent Workflows Before You Write Code appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Benjamin Nweke</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[GPT-6 models demonstrate intrinsic protein-design capabilities]]></title>
-        <id>https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</id>
-        <link href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"/>
-        <updated>2026-11-24T13:00:00.000Z</updated>
-        <summary type="html"><![CDATA[GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.]]></summary>
-        <author>
-            <name>OpenAI News</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Calculate and Operationalize Customer Lifetime Value]]></title>
-        <id>https://towardsdatascience.com/how-to-calculate-and-operationalize-customer-lifetime-value/</id>
-        <link href="https://towardsdatascience.com/how-to-calculate-and-operationalize-customer-lifetime-value/"/>
-        <updated>2026-11-24T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[For analysts and commercial leaders: how cohort churn, BTYD models, and behavioral segments turn CLV from a board-deck KPI into daily decisions.
-The post How to Calculate and Operationalize Customer Lifetime Value appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Michal Szudejko</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Week Ending 11.22.2026]]></title>
-        <id>5b75ac0285ede1b470f58ae2:5b7f22cd1ae6cf162dc609cf:6b0575773d4c2f7d20fd2f82</id>
-        <link href="https://www.eye-on.ai/ai-articles/7262g5afgac7a93-tpz8d-fakkb-lnhb6-2rt4w"/>
-        <updated>2026-11-24T11:31:44.000Z</updated>
-        <summary type="html"><![CDATA[Newly published papers and discussions around them.]]></summary>
-        <author>
-            <name>Craig Smith</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Complete Guide to Embedding Models for Machine Learning]]></title>
-        <id>https://machinelearningmastery.com/?p=25527</id>
-        <link href="https://machinelearningmastery.com/the-complete-guide-to-embedding-models-for-machine-learning/"/>
-        <updated>2026-11-24T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[In this article, you will learn how embedding models differ, what they cost to run at scale, and how to benchmark open-weight models on your...]]></summary>
-        <author>
-            <name>Iván Palomares Carrascosa</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Searching for distant planets with Astra]]></title>
-        <id>https://openai.com/index/searching-for-distant-planets-with-astra</id>
-        <link href="https://openai.com/index/searching-for-distant-planets-with-astra"/>
-        <updated>2026-11-24T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.]]></summary>
-        <author>
-            <name>OpenAI News</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenCV 5.1 DNN on the GPU: When Does CUDA Actually Help?]]></title>
-        <id>https://learnopencv.com/?p=80579</id>
-        <link href="https://learnopencv.com/opencv-5-1-dnn-cuda/"/>
-        <updated>2026-11-24T02:42:27.000Z</updated>
-        <summary type="html"><![CDATA[On a GTX 1080 Ti, switching a warmed-up vision transformer to CUDA cut the time from opening a PNG to returning its label from 134 ms to 15 ms. A smaller classifier saved less. We show how to time both the model and the application, and check where each prediction ran.
-OpenCV 5.1 DNN on the GPU: When Does CUDA Actually Help? first appeared on LearnOpenCV.]]></summary>
-        <author>
-            <name>Satya Mallick</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Comparing AI R&D compute caps and deployment lags]]></title>
-        <id>e758PJCpwAwyodvEj</id>
-        <link href="https://www.alignmentforum.org/posts/e758PJCpwAwyodvEj/comparing-ai-r-and-d-compute-caps-and-deployment-lags"/>
-        <updated>2026-11-24T02:23:44.000Z</updated>
-        <summary type="html"><![CDATA[I’m publishing this a bit rougher than usual because it’s very pertinent to Evan Hubinger’s recent shortform, which advocates for blocking internal deployment as a pacing mechanism over compute reallocation (he mostly discusses it in the context of a risk-assessment-based regime, while this post discusses the policies standalone). (see my response to Evan which also summarizes this post.)
-I compare 2 classes of policies:
-
-AI R&D compute cap: A cap on the percentage of compute used for capabilities R&D, as proposed at pacing-ai.com.
-Deployment lags/freezes: An X-month lag means that you have to use models X months old for AI R&D (or, AIs at most as capable as the AIs you trained X months ago).[1] A freeze means you pick a capability level above which you can’t use models to do AI R&D. I som…]]></summary>
-        <author>
-            <name>elifland</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Intentful uses dots to make more time for growth]]></title>
-        <id>https://openai.com/business/customer-stories/intentful-dots</id>
-        <link href="https://openai.com/business/customer-stories/intentful-dots"/>
-        <updated>2026-11-24T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.]]></summary>
-        <author>
-            <name>OpenAI News</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How iFood scales coding agents across 15,000 repositories]]></title>
-        <id>https://openai.com/business/customer-stories/ifood</id>
-        <link href="https://openai.com/business/customer-stories/ifood"/>
-        <updated>2026-11-24T00:00:00.000Z</updated>
-        <author>
-            <name>OpenAI News</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Clay helps sales teams win with Codex and ChatGPT]]></title>
-        <id>https://openai.com/business/customer-stories/clay-plugins-openai</id>
-        <link href="https://openai.com/business/customer-stories/clay-plugins-openai"/>
-        <updated>2026-11-24T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.]]></summary>
-        <author>
-            <name>OpenAI News</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAI and Cisco introduce Shirudo]]></title>
-        <id>https://openai.com/index/introducing-shirudo</id>
-        <link href="https://openai.com/index/introducing-shirudo"/>
-        <updated>2026-11-23T21:20:00.000Z</updated>
-        <summary type="html"><![CDATA[OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.]]></summary>
-        <author>
-            <name>OpenAI News</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[RoboTrack: Point tracking for real-world robotic manipulation]]></title>
-        <id>https://huggingface.co/blog/allenai/robotrack</id>
-        <link href="https://huggingface.co/blog/allenai/robotrack"/>
-        <updated>2026-11-23T17:20:37.000Z</updated>
-        <summary type="html"><![CDATA[A Blog post by Ai2 on Hugging Face]]></summary>
         <author>
             <name>Hugging Face - Blog</name>
         </author>
