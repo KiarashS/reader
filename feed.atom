@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://KiarashS.github.io/reader/index.html</id>
     <title>My RSS Reader::Kiarash Soleimanzadeh</title>
-    <updated>2026-12-27T04:05:00.977Z</updated>
+    <updated>2026-12-28T04:35:12.630Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://KiarashS.github.io/reader/index.html"/>
     <link rel="self" href="https://KiarashS.github.io/reader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox]]></title>
+        <id>https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/</id>
+        <link href="https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/"/>
+        <updated>2026-12-27T12:24:00.000Z</updated>
+        <summary type="html"><![CDATA[A practical comparison of three open-source detectors and a local LLM, based on 79 emails to a made-up customer support inbox. And why the polite attacks are the ones that get through.
+The post Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox appeared first on Towards Data Science.]]></summary>
+        <author>
+            <name>Sarah Schürch</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Teaching Claude My Dashboard Style With One Reusable Skill]]></title>
         <id>https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/</id>
@@ -2976,106 +2987,6 @@ The post How to Test LLM State Tracking With a StateBench-Style Deployment Log a
         <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
         <author>
             <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]]></title>
-        <id>https://towardsdatascience.com/speculative-decoding-makes-tool-calls-faster-agents-need-a-cache/</id>
-        <link href="https://towardsdatascience.com/speculative-decoding-makes-tool-calls-faster-agents-need-a-cache/"/>
-        <updated>2026-11-27T14:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Benchmarks with Qwen3 and Llama on llama.cpp show a draft model sped up code, JSON, and tool calls up to 1.7x, while uncached agent loops ran 6% slower.
-The post Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache. appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Ankur Tomar</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building Self-Correcting AI Agents with Opik]]></title>
-        <id>https://www.analyticsvidhya.com/?p=259059</id>
-        <link href="https://www.analyticsvidhya.com/blog/2026/11/self-correcting-ai-agents-opik/"/>
-        <updated>2026-11-27T12:44:15.000Z</updated>
-        <summary type="html"><![CDATA[Your agent might work perfectly in a demo, but real users bring unexpected challenges. It picks the wrong tool, ignores retrieved context, or generates unreliable answers. Observability tools show what happened, but rarely explain why or how to fix it, leaving developers scrolling through traces and debugging failures. With every model release introducing new failure […]
-The post Building Self-Correcting AI Agents with Opik appeared first on Analytics Vidhya.]]></summary>
-        <author>
-            <name>Soumil Jain</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I don’t expect superposition in transformer MLP neurons]]></title>
-        <id>o9dPGxEbpQrnasgDB</id>
-        <link href="https://www.alignmentforum.org/posts/o9dPGxEbpQrnasgDB/i-don-t-expect-superposition-in-transformer-mlp-neurons"/>
-        <updated>2026-11-27T12:44:01.000Z</updated>
-        <summary type="html"><![CDATA[I currently believe that in a typical (well trained and under-parametrized) transformer model, there is something like superposition-type compression in the residual stream, but not in the MLP neurons.
-By "superposition-type compression", I mean some way of storing extra features using the fact that you can have 
-
-mjx-math {
-  display: inline-block;
-  text-align: left;
-  line-height: 0;
-  text-indent: 0;
-  font-style: normal;
-  font-weight: normal;
-  font-size: 100%;
-  font-size-adjust: none;
-  letter-spacing: normal;
-  border-collapse: collapse;
-  word-wrap: normal;
-  word-spacing: normal;
-  white-space: nowrap;
-  direction: ltr;
-  padding: 1px 0;
-}
-
-mjx-container[jax="CHTML"][display="true"] {
-  display: block;
-  text-align: center;
-  margin: 1em 0;
-}
-
-mjx-container[jax="CHTML"][display=…]]></summary>
-        <author>
-            <name>Linda Linsefors</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Code Mode vs. Tool Calling Benchmarks Find a 16-Tool Crossover]]></title>
-        <id>https://towardsdatascience.com/?p=671425</id>
-        <link href="https://towardsdatascience.com/code-mode-vs-tool-calling-benchmarks-find-a-16-tool-crossover/"/>
-        <updated>2026-11-27T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[For agent builders with many MCP integrations, Code Mode was 120x cheaper and 18x faster on 100-item fan-outs but less reliable on single lookups.
-The post Code Mode vs. Tool Calling Benchmarks Find a 16-Tool Crossover appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Chien Vu Minh</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building a Multi-Agent Verification Loop in Python with Small Open Models]]></title>
-        <id>https://machinelearningmastery.com/?p=25900</id>
-        <link href="https://machinelearningmastery.com/building-a-multi-agent-verification-loop-in-python-with-small-open-models/"/>
-        <updated>2026-11-27T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[In this article, you will learn how to build a Proposer-Critic-Judge verification loop in Python with a single small open model, and how to measure...]]></summary>
-        <author>
-            <name>Iván Palomares Carrascosa</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Taking Trainium3 to the Track: Generating Videos with LTX-2.5]]></title>
-        <id>https://huggingface.co/blog/video-trainium3</id>
-        <link href="https://huggingface.co/blog/video-trainium3"/>
-        <updated>2026-11-27T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[We’re on a journey to advance and democratize artificial intelligence through open source and open science.]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Prefix Caching and Prompt Reuse]]></title>
-        <id>https://machinelearningmastery.com/?p=25758</id>
-        <link href="https://machinelearningmastery.com/prefix-caching-and-prompt-reuse/"/>
-        <updated>2026-11-26T17:06:54.000Z</updated>
-        <summary type="html"><![CDATA[Overview This post is divided into five parts; they are: • Reusing Prefill Work • Finding the Longest Cached Prefix • Block Hashes, Radix Trees, and Compatibility • Designing Prompts for Reuse • Capacity and Measurement Reusing Prefill Work During prefill, every layer computes keys and values for every prompt token.]]></summary>
-        <author>
-            <name>Adrian Tam</name>
         </author>
     </entry>
     <entry>
