@@ -2,10 +2,53 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://KiarashS.github.io/reader/index.html</id>
     <title>My RSS Reader::Kiarash Soleimanzadeh</title>
-    <updated>2026-12-29T05:47:40.377Z</updated>
+    <updated>2026-12-30T04:47:51.484Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://KiarashS.github.io/reader/index.html"/>
     <link rel="self" href="https://KiarashS.github.io/reader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[2026 Interconnects year in review]]></title>
+        <id>https://www.interconnects.ai/p/2026-interconnects-year-in-review</id>
+        <link href="https://www.interconnects.ai/p/2026-interconnects-year-in-review"/>
+        <updated>2026-12-29T21:40:05.000Z</updated>
+        <summary type="html"><![CDATA[Four years writing every week about AI.]]></summary>
+        <author>
+            <name>Nathan Lambert</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct]]></title>
+        <id>https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-157x-more-distinct/</id>
+        <link href="https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-157x-more-distinct/"/>
+        <updated>2026-12-29T18:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Testing a storyboard product at three layers — the model, the task, and the agent — exposed retries that hid a 57% first-draw failure rate.
+The post A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct appeared first on Towards Data Science.]]></summary>
+        <author>
+            <name>Daniel Miller</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Estimating the True Quality of Your AI Application With an Imperfect LLM Judge]]></title>
+        <id>https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge/</id>
+        <link href="https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge/"/>
+        <updated>2026-12-29T16:42:16.000Z</updated>
+        <summary type="html"><![CDATA[How to account for LLM judge errors and uncertainty when measuring product quality
+The post Estimating the True Quality of Your AI Application With an Imperfect LLM Judge appeared first on Towards Data Science.]]></summary>
+        <author>
+            <name>Mariya Mansurova</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What Is PixelRAG and How Does It Work?]]></title>
+        <id>https://www.analyticsvidhya.com/?p=259697</id>
+        <link href="https://www.analyticsvidhya.com/blog/2026/12/understanding-pixelrag-retrieval-augmented-generation/"/>
+        <updated>2026-12-29T12:57:25.000Z</updated>
+        <summary type="html"><![CDATA[PixelRAG is a retrieval-augmented generation (RAG) system that retrieves webpage screenshots and uses vision-language models to answer questions while preserving visual details such as colours, layouts, table positions and chart patterns. Unlike text-based retrieval, it captures visual context that can be essential to understanding information and verifying answers. In this article, we’ll explore how PixelRAG […]
+The post What Is PixelRAG and How Does It Work? appeared first on Analytics Vidhya.]]></summary>
+        <author>
+            <name>Janvi Kumari</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Week Ending 12.27.2026]]></title>
         <id>5b75ac0285ede1b470f58ae2:5b7f22cd1ae6cf162dc609cf:6b32bba33e99e21da0022a21</id>
@@ -3021,16 +3064,6 @@ The post Top 10 GitHub Repositories Trending in November 2026  appeared first o
         <summary type="html"><![CDATA[Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.]]></summary>
         <author>
             <name>OpenAI News</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Long-Context Inference]]></title>
-        <id>https://machinelearningmastery.com/?p=25759</id>
-        <link href="https://machinelearningmastery.com/long-context-inference/"/>
-        <updated>2026-11-28T22:06:56.000Z</updated>
-        <summary type="html"><![CDATA[Overview This post is divided into four parts; they are: • The Cost of a Long Context • Chunked Prefill • Managing Long-Lived KV State • Selecting Useful Context The Cost of a Long Context For full causal attention over a prompt of $N$ tokens, prefill attention computes a triangular portion of an $N \times N$ score matrix.]]></summary>
-        <author>
-            <name>Adrian Tam</name>
         </author>
     </entry>
     <entry>

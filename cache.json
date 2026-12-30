@@ -12,6 +12,26 @@
       "siteUrl": "https://towardsdatascience.com/",
       "articles": [
         {
+          "id": "https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-157x-more-distinct/",
+          "author": "Daniel Miller",
+          "description": "Testing a storyboard product at three layers — the model, the task, and the agent — exposed retries that hid a 57% first-draw failure rate.\nThe post A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct appeared first on Towards Data Science.",
+          "link": "https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-157x-more-distinct/",
+          "publishedOn": "2026-12-29T18:00:00.000Z",
+          "wordCount": null,
+          "title": "A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct",
+          "imageUrl": null
+        },
+        {
+          "id": "https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge/",
+          "author": "Mariya Mansurova",
+          "description": "How to account for LLM judge errors and uncertainty when measuring product quality\nThe post Estimating the True Quality of Your AI Application With an Imperfect LLM Judge appeared first on Towards Data Science.",
+          "link": "https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge/",
+          "publishedOn": "2026-12-29T16:42:16.000Z",
+          "wordCount": null,
+          "title": "Estimating the True Quality of Your AI Application With an Imperfect LLM Judge",
+          "imageUrl": null
+        },
+        {
           "id": "https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/",
           "author": "Tomaz Bratanic",
           "description": "I tested GPT-6 Luna, Claude Haiku 5.5, Mistral 5 Nano and ten other models on extracting structured data from documents.\nThe post Extraction Models vs. Cheap LLMs: What You Get for the Lower Price appeared first on Towards Data Science.",
@@ -657,16 +677,6 @@
           "wordCount": 10403,
           "title": "Building an MCP Client in Python from Scratch",
           "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/11/mlm-building-an-mcp-client-in-python-from-scratch-feature-1024x512.webp"
-        },
-        {
-          "id": "https://machinelearningmastery.com/?p=25759",
-          "author": "Adrian Tam",
-          "description": "Overview This post is divided into four parts; they are: • The Cost of a Long Context • Chunked Prefill • Managing Long-Lived KV State • Selecting Useful Context The Cost of a Long Context For full causal attention over a prompt of $N$ tokens, prefill attention computes a triangular portion of an $N \\times N$ score matrix.",
-          "link": "https://machinelearningmastery.com/long-context-inference/",
-          "publishedOn": "2026-11-28T22:06:56.000Z",
-          "wordCount": 8495,
-          "title": "Long-Context Inference",
-          "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/11/mike-erskine-FBzCVmJcVoY-unsplash-scaled.jpg"
         }
       ]
     },
@@ -1964,6 +1974,17 @@
       "siteUrl": "https://www.analyticsvidhya.com/",
       "articles": [
         {
+          "id": "https://www.analyticsvidhya.com/?p=259697",
+          "author": "Janvi Kumari",
+          "description": "PixelRAG is a retrieval-augmented generation (RAG) system that retrieves webpage screenshots and uses vision-language models to answer questions while preserving visual details such as colours, layouts, table positions and chart patterns. Unlike text-based retrieval, it captures visual context that can be essential to understanding information and verifying answers. In this article, we’ll explore how PixelRAG […]\nThe post What Is PixelRAG and How Does It Work? appeared first on Analytics Vidhya.",
+          "link": "https://www.analyticsvidhya.com/blog/2026/12/understanding-pixelrag-retrieval-augmented-generation/",
+          "publishedOn": "2026-12-29T12:57:25.000Z",
+          "wordCount": null,
+          "title": "What Is PixelRAG and How Does It Work?",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
           "id": "https://www.analyticsvidhya.com/?p=259793",
           "author": "Vasu Deo Sankrityayan",
           "description": "Would you download a 17.5 TB dataset to teach a robot how to pick something up? Thankfully, you can start with a single task. The more interesting question is what exactly you’re downloading. At number two on this list you’ll find a handful of HTML files. We sorted Hugging Face datasets by downloads, retained repositories […]\nThe post 10 Most Downloaded Hugging Face Datasets Created in 2026 appeared first on Analytics Vidhya.",
@@ -2842,6 +2863,22 @@
       "feedUrl": "https://www.interconnects.ai/feed",
       "siteUrl": "https://www.interconnects.ai",
       "articles": [
+        {
+          "id": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+          "author": "Nathan Lambert",
+          "description": "Four years writing every week about AI.",
+          "link": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+          "publishedOn": "2026-12-29T21:40:05.000Z",
+          "wordCount": null,
+          "title": "2026 Interconnects year in review",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!DWEd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F43917ec8-bed5-4c69-9e1c-d2c9f80963fc_1024x768.jpeg",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!DWEd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F43917ec8-bed5-4c69-9e1c-d2c9f80963fc_1024x768.jpeg"
+        },
         {
           "id": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
           "author": "Nathan Lambert",
