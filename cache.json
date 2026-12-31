@@ -12,6 +12,26 @@
       "siteUrl": "https://towardsdatascience.com/",
       "articles": [
         {
+          "id": "https://towardsdatascience.com/llm-written-prolog-knowledge-bases-beat-rag-0968-f1-to-0861/",
+          "author": "Sergiu Nistor",
+          "description": "Claude encodes text as Prolog facts and SWI-Prolog answers each question with a checkable proof; across 84 formalisms, query grounding mattered most.\nThe post LLM-Written Prolog Knowledge Bases Beat RAG, 0.968 F1 to 0.861 appeared first on Towards Data Science.",
+          "link": "https://towardsdatascience.com/llm-written-prolog-knowledge-bases-beat-rag-0968-f1-to-0861/",
+          "publishedOn": "2026-12-30T14:00:00.000Z",
+          "wordCount": null,
+          "title": "LLM-Written Prolog Knowledge Bases Beat RAG, 0.968 F1 to 0.861",
+          "imageUrl": null
+        },
+        {
+          "id": "https://towardsdatascience.com/?p=676573",
+          "author": "Slava Efimov",
+          "description": "A visual derivation, from simple 2x2 transformations to the eigenvector that gives you the homography matrix\nThe post Affine Transformations and Homography, Explained appeared first on Towards Data Science.",
+          "link": "https://towardsdatascience.com/affine-transformations-and-homography-explained/",
+          "publishedOn": "2026-12-30T11:45:00.000Z",
+          "wordCount": null,
+          "title": "Affine Transformations and Homography, Explained",
+          "imageUrl": null
+        },
+        {
           "id": "https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-157x-more-distinct/",
           "author": "Daniel Miller",
           "description": "Testing a storyboard product at three layers — the model, the task, and the agent — exposed retries that hid a 57% first-draw failure rate.\nThe post A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct appeared first on Towards Data Science.",
@@ -540,16 +560,6 @@
           "wordCount": null,
           "title": "Why a Weekday Average Beat SARIMAX on Buckethead’s Wikipedia Traffic",
           "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/gpt-62-sol-vs-gemini-4-neon-for-coding-in-codex-and-antigravity/",
-          "author": "Benjamin Nweke",
-          "description": "Google's SWE-sweep put Neon at 39% in Antigravity and Sol at 8.3% in Codex, and two hands-on builds show how each harness shapes the model.\nThe post GPT-6.2 Sol vs. Gemini 4 Neon for Coding in Codex and Antigravity appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/gpt-62-sol-vs-gemini-4-neon-for-coding-in-codex-and-antigravity/",
-          "publishedOn": "2026-11-30T13:00:00.000Z",
-          "wordCount": null,
-          "title": "GPT-6.2 Sol vs. Gemini 4 Neon for Coding in Codex and Antigravity",
-          "imageUrl": null
         }
       ]
     },
@@ -558,6 +568,106 @@
       "feedUrl": "https://machinelearningmastery.com/blog/feed/",
       "siteUrl": "https://machinelearningmastery.com/blog/",
       "articles": [
+        {
+          "id": "https://machinelearningmastery.com/?p=26386",
+          "author": "Matthew Mayo",
+          "description": "In this article, you will learn how to go from your first tool call to a secure, production-ready AI agent by following 26 of our...",
+          "link": "https://machinelearningmastery.com/the-roadmap-to-mastering-ai-agents-our-26-most-read-articles-of-2026/",
+          "publishedOn": "2026-12-24T13:00:00.000Z",
+          "wordCount": null,
+          "title": "The Roadmap to Mastering AI Agents: Our 26 Most-Read Articles of 2026",
+          "imageUrl": null
+        },
+        {
+          "id": "https://machinelearningmastery.com/?p=25772",
+          "author": "Adrian Tam",
+          "description": "Overview This post is divided into seven parts; they are: • Install vLLM • Run Offline Inference with Python • Serve a Model from the Command Line • Call the Server with Python • Control Decoding and Structured Output • Connect vLLM to the Book’s Optimizations • Observe and Benchmark the Server Install vLLM The following is the current installation path for an NVIDIA GPU on Linux.",
+          "link": "https://machinelearningmastery.com/vllm-quick-start/",
+          "publishedOn": "2026-12-23T21:07:07.000Z",
+          "wordCount": null,
+          "title": "vLLM Quick Start",
+          "imageUrl": null
+        },
+        {
+          "id": "https://machinelearningmastery.com/?p=26228",
+          "author": "Bala Priya C",
+          "description": "Because the control flow stays in your code, you can inspect the behavior of these patterns at every stage.",
+          "link": "https://machinelearningmastery.com/choosing-the-right-multi-agent-design-pattern-a-decision-tree-approach/",
+          "publishedOn": "2026-12-23T13:00:00.000Z",
+          "wordCount": null,
+          "title": "Choosing the Right Multi-Agent Design Pattern: A Decision-Tree Approach",
+          "imageUrl": null
+        },
+        {
+          "id": "https://machinelearningmastery.com/?p=26433",
+          "author": "Yoyo Chan",
+          "description": "Imagine a startup with three employees, Alice (A), Bob (B) and Charles (C), who just closed a \\$100 deal.",
+          "link": "https://machinelearningmastery.com/compared-to-what-why-shap-can-mislead-you-on-imbalanced-data/",
+          "publishedOn": "2026-12-23T06:05:39.000Z",
+          "wordCount": null,
+          "title": "Compared to What? Why SHAP Can Mislead You on Imbalanced Data",
+          "imageUrl": null
+        },
+        {
+          "id": "https://machinelearningmastery.com/?p=26171",
+          "author": "Iván Palomares Carrascosa",
+          "description": "In this article, you will learn about six agent failure modes that came to the forefront in 2026, and how to catch each one early...",
+          "link": "https://machinelearningmastery.com/the-agent-failure-modes-2026-taught-us-and-the-tests-that-catch-them/",
+          "publishedOn": "2026-12-22T13:00:00.000Z",
+          "wordCount": null,
+          "title": "The Agent Failure Modes 2026 Taught Us, and the Tests That Catch Them",
+          "imageUrl": null
+        },
+        {
+          "id": "https://machinelearningmastery.com/?p=26254",
+          "author": "Bala Priya C",
+          "description": "When to Choose a Sequential Pipeline A sequential pipeline fits when: • The task follows a known order, such as draft, review, and polish.",
+          "link": "https://machinelearningmastery.com/the-complete-guide-to-multi-agent-design-patterns/",
+          "publishedOn": "2026-12-21T13:00:00.000Z",
+          "wordCount": null,
+          "title": "The Complete Guide to Multi-Agent Design Patterns",
+          "imageUrl": null
+        },
+        {
+          "id": "https://machinelearningmastery.com/?p=25771",
+          "author": "Adrian Tam",
+          "description": "Overview This post is divided into five parts; they are: • What Runs the Model • GPU Servers: vLLM, SGLang, and TGI • Routing Requests Through LiteLLM • Local Runners: Ollama and Docker Model Runner • Comparing Systems Fairly What Runs the Model The tools in this post occupy different places in a request path: <img class=\"aligncenter\" src=\"https://machinelearningmastery.",
+          "link": "https://machinelearningmastery.com/choosing-an-llm-serving-stack/",
+          "publishedOn": "2026-12-20T13:07:06.000Z",
+          "wordCount": null,
+          "title": "Choosing an LLM Serving Stack",
+          "imageUrl": null
+        },
+        {
+          "id": "https://machinelearningmastery.com/?p=25769",
+          "author": "Adrian Tam",
+          "description": "Overview This post is divided into four parts; they are: • Service Objectives and Measurement Boundaries • Structured Request Traces • Dashboards and Diagnostic Metrics • Anomalies and Alerting Service Objectives and Measurement Boundaries A service-level indicator (SLI) is a measured quantity.",
+          "link": "https://machinelearningmastery.com/evaluation-observability-and-cost-control/",
+          "publishedOn": "2026-12-17T21:07:05.000Z",
+          "wordCount": null,
+          "title": "Evaluation, Observability, and Anomaly Detection",
+          "imageUrl": null
+        },
+        {
+          "id": "https://machinelearningmastery.com/?p=25518",
+          "author": "Iván Palomares Carrascosa",
+          "description": "In this article, you will learn how data leakage can creep into cross-validation, and how to prevent it with scikit-learn when preprocessing data, working with...",
+          "link": "https://machinelearningmastery.com/cross-validation-done-right-avoiding-leakage-in-time-series-and-grouped-data/",
+          "publishedOn": "2026-12-17T13:00:00.000Z",
+          "wordCount": null,
+          "title": "Cross-Validation Done Right: Avoiding Leakage in Time Series and Grouped Data",
+          "imageUrl": null
+        },
+        {
+          "id": "https://machinelearningmastery.com/?p=25545",
+          "author": "Shittu Olumide",
+          "description": "You need Python 3.",
+          "link": "https://machinelearningmastery.com/building-least-privilege-ai-agents-scoped-tool-permissions-in-python/",
+          "publishedOn": "2026-12-16T13:00:00.000Z",
+          "wordCount": null,
+          "title": "Building Least-Privilege AI Agents: Scoped Tool Permissions in Python",
+          "imageUrl": null
+        },
         {
           "id": "https://machinelearningmastery.com/?p=26097",
           "author": "Iván Palomares Carrascosa",
@@ -667,16 +777,6 @@
           "wordCount": 9704,
           "title": "LLM Inference Engineering Roadmap",
           "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/12/mlm-llm-inference-engineering-roadmap-feature.webp"
-        },
-        {
-          "id": "https://machinelearningmastery.com/?p=25548",
-          "author": "Shittu Olumide",
-          "description": "In this article, you will learn how to build a working MCP client in Python with the official MCP Python SDK 2.0, connect it to...",
-          "link": "https://machinelearningmastery.com/building-an-mcp-client-in-python-from-scratch/",
-          "publishedOn": "2026-11-30T11:00:00.000Z",
-          "wordCount": 10403,
-          "title": "Building an MCP Client in Python from Scratch",
-          "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/11/mlm-building-an-mcp-client-in-python-from-scratch-feature-1024x512.webp"
         }
       ]
     },
@@ -744,21 +844,6 @@
             "type": "image/png"
           },
           "imageUrl": "https://blog.ml.cmu.edu/wp-content/uploads/2026/11/image3-1024x458.png"
-        },
-        {
-          "id": "https://blog.ml.cmu.edu/?p=22763",
-          "author": "Andy Liu",
-          "description": "We generally want our AI assistants to be helpful, honest, and harmless - but when we train models in this way, what kinds of unexpected side effects might emerge, and what could go wrong? With LLM usage becoming increasingly ubiquitous in our daily lives, LLM alignment is more important than ever. Developers usually define alignment targets, such as model specs or constitutions, which enumerate lists of narrow behavioral traits they want their models to have, while trying to specify a generally prosocial model character. Improvements to alignment post-training techniques mean that developers are increasingly good at aligning their models to these targets. However, recent results suggest that this alignment does not always cover as much as we’d like it to. Training LLMs to behave prosocially in certain scenarios might influence their behavior in untrained scenarios, sometimes in unexpected and problematic ways. Unintended post-training generalization has recently caused LLMs to become overly sycophantic towards users, exhibit emotionally unstable traits, and repeatedly reference goblins in their outputs. It’s clear that we now need more scientific work that can allow us to bridge the gap between aspirational alignment targets and the actual behavior of the model, especially as the consequences of misaligned model […]",
-          "link": "https://blog.ml.cmu.edu/2026/11/30/predicting-alignment-generalization-with-value-representations/",
-          "publishedOn": "2026-11-30T14:58:17.000Z",
-          "wordCount": 2164,
-          "title": "Predicting Alignment Generalization with Value Representations",
-          "enclosure": {
-            "url": "https://blog.ml.cmu.edu/wp-content/uploads/2026/11/1_overview-1024x636.png",
-            "length": "505964",
-            "type": "image/png"
-          },
-          "imageUrl": "https://blog.ml.cmu.edu/wp-content/uploads/2026/11/1_overview-1024x636.png"
         }
       ]
     },
@@ -1180,46 +1265,6 @@
           "wordCount": 5004,
           "title": "State of Open Source on Hugging Face: Fall 2026",
           "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/62543749b777cd32720675c2/SnilgYSOf23n9dCGV1AqM.png"
-        },
-        {
-          "id": "https://huggingface.co/blog/allenai/olmicro",
-          "author": null,
-          "description": "A Blog post by Ai2 on Hugging Face",
-          "link": "https://huggingface.co/blog/allenai/olmicro",
-          "publishedOn": "2026-11-30T16:17:39.000Z",
-          "wordCount": 2389,
-          "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-          "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png"
-        },
-        {
-          "id": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-          "author": null,
-          "description": "A Blog post by IBM Granite on Hugging Face",
-          "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-          "publishedOn": "2026-11-30T15:10:01.000Z",
-          "wordCount": 1077,
-          "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-          "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png"
-        },
-        {
-          "id": "https://huggingface.co/blog/nvidia/autofa",
-          "author": null,
-          "description": "A Blog post by NVIDIA on Hugging Face",
-          "link": "https://huggingface.co/blog/nvidia/autofa",
-          "publishedOn": "2026-11-30T13:56:10.000Z",
-          "wordCount": 3113,
-          "title": "AutoFA: Towards Targeted AI Improvement",
-          "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/69aab74c580c07b8490490b2/dWTfDZquH-ILNmu-ysmu3.png"
-        },
-        {
-          "id": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-          "author": null,
-          "description": "A Blog post by Arm on Hugging Face",
-          "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-          "publishedOn": "2026-11-30T11:16:32.000Z",
-          "wordCount": 2660,
-          "title": "Edge AI in wonderland",
-          "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/65a519cac0e637bd9cfb98e2/Vc6p03K7pfy_Lymy4tDGc.jpeg"
         }
       ]
     },
@@ -1605,6 +1650,16 @@
       "siteUrl": "https://learnopencv.com",
       "articles": [
         {
+          "id": "https://learnopencv.com/?p=80998",
+          "author": "Minakshi Das",
+          "description": "Learn how to calibrate a camera with OpenCV 5 and Python. Find checkerboard corners, estimate lens distortion, and correct photos and video frames.\nCamera Calibration using OpenCV 5 first appeared on LearnOpenCV.",
+          "link": "https://learnopencv.com/camera-calibration-reprojection-error/",
+          "publishedOn": "2026-12-30T10:01:50.000Z",
+          "wordCount": null,
+          "title": "Camera Calibration using OpenCV 5",
+          "imageUrl": null
+        },
+        {
           "id": "https://learnopencv.com/?p=80937",
           "author": "Oliver Hale",
           "description": "A hands-on guide to Ultralytics YOLO26-OCR, the crop-free model that reads text across nine scripts from images, PDFs, and video with a single checkpoint. We cover setup, the five model sizes, PDF and video reading, reading inside your own detections, and export to OpenVINO and TensorRT, with a companion Colab notebook.\nUltralytics YOLO26-OCR: A Hands-On Guide to Crop-Free OCR first appeared on LearnOpenCV.",
@@ -1974,6 +2029,17 @@
       "siteUrl": "https://www.analyticsvidhya.com/",
       "articles": [
         {
+          "id": "https://www.analyticsvidhya.com/?p=259846",
+          "author": "Vasu Deo Sankrityayan",
+          "description": "Retrieval-augmented generation (RAG) helps large language models (LLMs) generate answers using information retrieved from external knowledge sources. But depending on the complexity of your queries, you might need a RAG architecture that searches multiple sources, verifies retrieved information or performs additional searches when the initial results are insufficient. In this article, we’ll explore eight types […]\nThe post A Visual Guide to 8 RAG Architectures appeared first on Analytics Vidhya.",
+          "link": "https://www.analyticsvidhya.com/blog/2026/12/visual-guide-rag-architectures/",
+          "publishedOn": "2026-12-30T05:49:54.000Z",
+          "wordCount": null,
+          "title": "A Visual Guide to 8 RAG Architectures",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
           "id": "https://www.analyticsvidhya.com/?p=259697",
           "author": "Janvi Kumari",
           "description": "PixelRAG is a retrieval-augmented generation (RAG) system that retrieves webpage screenshots and uses vision-language models to answer questions while preserving visual details such as colours, layouts, table positions and chart patterns. Unlike text-based retrieval, it captures visual context that can be essential to understanding information and verifying answers. In this article, we’ll explore how PixelRAG […]\nThe post What Is PixelRAG and How Does It Work? appeared first on Analytics Vidhya.",
@@ -2168,17 +2234,6 @@
           "publishedOn": "2026-12-01T12:59:12.000Z",
           "wordCount": null,
           "title": "Top 10 Open-Weight LLM Architectures of 2026",
-          "itunes": {},
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.analyticsvidhya.com/?p=259103",
-          "author": "Vasu Deo Sankrityayan",
-          "description": "November 2026 was another big month for open-source AI. But the attention wasn’t limited to new language models. Developers were increasingly interested in tools that help AI agents work independently, manage coding tasks, and operate within existing development environments.  From agent orchestration to automated security testing, several repositories gained tens of thousands of GitHub stars. […]\nThe post Top 10 GitHub Repositories Trending in November 2026  appeared first on Analytics Vidhya.",
-          "link": "https://www.analyticsvidhya.com/blog/2026/11/top-github-repositories-november-2026/",
-          "publishedOn": "2026-11-30T12:15:00.000Z",
-          "wordCount": null,
-          "title": "Top 10 GitHub Repositories Trending in November 2026",
           "itunes": {},
           "imageUrl": null
         }
@@ -2825,36 +2880,6 @@
           "wordCount": null,
           "title": "OpenAI and AWS expand partnership at re:Invent",
           "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/business/customer-stories/netomi-2026",
-          "author": null,
-          "description": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-          "link": "https://openai.com/business/customer-stories/netomi-2026",
-          "publishedOn": "2026-11-30T08:00:00.000Z",
-          "wordCount": null,
-          "title": "Netomi unlocks the agentic web for the enterprise",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-          "author": null,
-          "description": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-          "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-          "publishedOn": "2026-11-30T00:00:00.000Z",
-          "wordCount": null,
-          "title": "People must remain in control of the future",
-          "imageUrl": null
-        },
-        {
-          "id": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-          "author": null,
-          "description": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-          "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-          "publishedOn": "2026-11-30T00:00:00.000Z",
-          "wordCount": null,
-          "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-          "imageUrl": null
         }
       ]
     },
@@ -2974,22 +2999,6 @@
             "type": "audio/mpeg"
           },
           "imageUrl": null
-        },
-        {
-          "id": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
-          "author": "Nathan Lambert",
-          "description": "Some things I’ve spent a lot of time on in the last few months.",
-          "link": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
-          "publishedOn": "2026-11-30T14:15:28.000Z",
-          "wordCount": null,
-          "title": "My recent talks on the state of post-training & open models",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/youtube/w_728,c_limit/Ud4sQz-5TOk",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/youtube/w_728,c_limit/Ud4sQz-5TOk"
         }
       ]
     },

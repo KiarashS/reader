@@ -2,10 +2,54 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://KiarashS.github.io/reader/index.html</id>
     <title>My RSS Reader::Kiarash Soleimanzadeh</title>
-    <updated>2026-12-30T04:47:51.484Z</updated>
+    <updated>2026-12-31T04:56:14.817Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://KiarashS.github.io/reader/index.html"/>
     <link rel="self" href="https://KiarashS.github.io/reader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[LLM-Written Prolog Knowledge Bases Beat RAG, 0.968 F1 to 0.861]]></title>
+        <id>https://towardsdatascience.com/llm-written-prolog-knowledge-bases-beat-rag-0968-f1-to-0861/</id>
+        <link href="https://towardsdatascience.com/llm-written-prolog-knowledge-bases-beat-rag-0968-f1-to-0861/"/>
+        <updated>2026-12-30T14:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Claude encodes text as Prolog facts and SWI-Prolog answers each question with a checkable proof; across 84 formalisms, query grounding mattered most.
+The post LLM-Written Prolog Knowledge Bases Beat RAG, 0.968 F1 to 0.861 appeared first on Towards Data Science.]]></summary>
+        <author>
+            <name>Sergiu Nistor</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Affine Transformations and Homography, Explained]]></title>
+        <id>https://towardsdatascience.com/?p=676573</id>
+        <link href="https://towardsdatascience.com/affine-transformations-and-homography-explained/"/>
+        <updated>2026-12-30T11:45:00.000Z</updated>
+        <summary type="html"><![CDATA[A visual derivation, from simple 2x2 transformations to the eigenvector that gives you the homography matrix
+The post Affine Transformations and Homography, Explained appeared first on Towards Data Science.]]></summary>
+        <author>
+            <name>Slava Efimov</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Camera Calibration using OpenCV 5]]></title>
+        <id>https://learnopencv.com/?p=80998</id>
+        <link href="https://learnopencv.com/camera-calibration-reprojection-error/"/>
+        <updated>2026-12-30T10:01:50.000Z</updated>
+        <summary type="html"><![CDATA[Learn how to calibrate a camera with OpenCV 5 and Python. Find checkerboard corners, estimate lens distortion, and correct photos and video frames.
+Camera Calibration using OpenCV 5 first appeared on LearnOpenCV.]]></summary>
+        <author>
+            <name>Minakshi Das</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Visual Guide to 8 RAG Architectures]]></title>
+        <id>https://www.analyticsvidhya.com/?p=259846</id>
+        <link href="https://www.analyticsvidhya.com/blog/2026/12/visual-guide-rag-architectures/"/>
+        <updated>2026-12-30T05:49:54.000Z</updated>
+        <summary type="html"><![CDATA[Retrieval-augmented generation (RAG) helps large language models (LLMs) generate answers using information retrieved from external knowledge sources. But depending on the complexity of your queries, you might need a RAG architecture that searches multiple sources, verifies retrieved information or performs additional searches when the initial results are insufficient. In this article, we’ll explore eight types […]
+The post A Visual Guide to 8 RAG Architectures appeared first on Analytics Vidhya.]]></summary>
+        <author>
+            <name>Vasu Deo Sankrityayan</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[2026 Interconnects year in review]]></title>
         <id>https://www.interconnects.ai/p/2026-interconnects-year-in-review</id>
@@ -170,6 +214,16 @@ The post I Spent 2026 Evaluating 39 OCR Engines on 6 Tasks appeared first on Tow
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[The Roadmap to Mastering AI Agents: Our 26 Most-Read Articles of 2026]]></title>
+        <id>https://machinelearningmastery.com/?p=26386</id>
+        <link href="https://machinelearningmastery.com/the-roadmap-to-mastering-ai-agents-our-26-most-read-articles-of-2026/"/>
+        <updated>2026-12-24T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[In this article, you will learn how to go from your first tool call to a secure, production-ready AI agent by following 26 of our...]]></summary>
+        <author>
+            <name>Matthew Mayo</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%.]]></title>
         <id>https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/</id>
         <link href="https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/"/>
@@ -189,6 +243,16 @@ The post I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 3
 The post Promptfoo in Action: Catching Prompt Injection Before It Reaches Production appeared first on Analytics Vidhya.]]></summary>
         <author>
             <name>Harsh Mishra</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[vLLM Quick Start]]></title>
+        <id>https://machinelearningmastery.com/?p=25772</id>
+        <link href="https://machinelearningmastery.com/vllm-quick-start/"/>
+        <updated>2026-12-23T21:07:07.000Z</updated>
+        <summary type="html"><![CDATA[Overview This post is divided into seven parts; they are: • Install vLLM • Run Offline Inference with Python • Serve a Model from the Command Line • Call the Server with Python • Control Decoding and Structured Output • Connect vLLM to the Book’s Optimizations • Observe and Benchmark the Server Install vLLM The following is the current installation path for an NVIDIA GPU on Linux.]]></summary>
+        <author>
+            <name>Adrian Tam</name>
         </author>
     </entry>
     <entry>
@@ -213,6 +277,16 @@ The post How to Share Claude Dashboards With Row-Level Security on Google Cloud 
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Choosing the Right Multi-Agent Design Pattern: A Decision-Tree Approach]]></title>
+        <id>https://machinelearningmastery.com/?p=26228</id>
+        <link href="https://machinelearningmastery.com/choosing-the-right-multi-agent-design-pattern-a-decision-tree-approach/"/>
+        <updated>2026-12-23T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Because the control flow stays in your code, you can inspect the behavior of these patterns at every stage.]]></summary>
+        <author>
+            <name>Bala Priya C</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[7 Steps to AI-Ready Production Tables, From Data Catalog to Evals]]></title>
         <id>https://towardsdatascience.com/7-steps-to-ai-ready-production-tables-from-data-catalog-to-evals/</id>
         <link href="https://towardsdatascience.com/7-steps-to-ai-ready-production-tables-from-data-catalog-to-evals/"/>
@@ -232,6 +306,16 @@ The post 7 Steps to AI-Ready Production Tables, From Data Catalog to Evals appea
 Nano Banana 3 for Automatic Annotation first appeared on LearnOpenCV.]]></summary>
         <author>
             <name>Satya Mallick</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Compared to What? Why SHAP Can Mislead You on Imbalanced Data]]></title>
+        <id>https://machinelearningmastery.com/?p=26433</id>
+        <link href="https://machinelearningmastery.com/compared-to-what-why-shap-can-mislead-you-on-imbalanced-data/"/>
+        <updated>2026-12-23T06:05:39.000Z</updated>
+        <summary type="html"><![CDATA[Imagine a startup with three employees, Alice (A), Bob (B) and Charles (C), who just closed a \$100 deal.]]></summary>
+        <author>
+            <name>Yoyo Chan</name>
         </author>
     </entry>
     <entry>
@@ -315,6 +399,16 @@ Between Sep 28, 2026 and Dec 11, 2026, a team of researchers from METR was embed
 The post 5 Spark 4.3 Features You Can Use Now, From ASOF JOIN to ZIP Reads appeared first on Towards Data Science.]]></summary>
         <author>
             <name>Thomas Reid</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Agent Failure Modes 2026 Taught Us, and the Tests That Catch Them]]></title>
+        <id>https://machinelearningmastery.com/?p=26171</id>
+        <link href="https://machinelearningmastery.com/the-agent-failure-modes-2026-taught-us-and-the-tests-that-catch-them/"/>
+        <updated>2026-12-22T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[In this article, you will learn about six agent failure modes that came to the forefront in 2026, and how to catch each one early...]]></summary>
+        <author>
+            <name>Iván Palomares Carrascosa</name>
         </author>
     </entry>
     <entry>
@@ -440,6 +534,16 @@ The post Turn the SDLC Into a Loop for Agents That Build and Become Software app
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[The Complete Guide to Multi-Agent Design Patterns]]></title>
+        <id>https://machinelearningmastery.com/?p=26254</id>
+        <link href="https://machinelearningmastery.com/the-complete-guide-to-multi-agent-design-patterns/"/>
+        <updated>2026-12-21T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[When to Choose a Sequential Pipeline A sequential pipeline fits when: • The task follows a known order, such as draft, review, and polish.]]></summary>
+        <author>
+            <name>Bala Priya C</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Top 10 GitHub Repositories of 2026 by Stars Gained]]></title>
         <id>https://www.analyticsvidhya.com/?p=259435</id>
         <link href="https://www.analyticsvidhya.com/blog/2026/12/top-github-repositories-2026/"/>
@@ -499,6 +603,16 @@ The post OLS vs. Bottom-Up Forecast Reconciliation: Weights Decide Who Wins appe
         <summary type="html"><![CDATA[Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.]]></summary>
         <author>
             <name>OpenAI News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Choosing an LLM Serving Stack]]></title>
+        <id>https://machinelearningmastery.com/?p=25771</id>
+        <link href="https://machinelearningmastery.com/choosing-an-llm-serving-stack/"/>
+        <updated>2026-12-20T13:07:06.000Z</updated>
+        <summary type="html"><![CDATA[Overview This post is divided into five parts; they are: • What Runs the Model • GPU Servers: vLLM, SGLang, and TGI • Routing Requests Through LiteLLM • Local Runners: Ollama and Docker Model Runner • Comparing Systems Fairly What Runs the Model The tools in this post occupy different places in a request path: <img class="aligncenter" src="https://machinelearningmastery.]]></summary>
+        <author>
+            <name>Adrian Tam</name>
         </author>
     </entry>
     <entry>
@@ -801,6 +915,16 @@ Out of curiosity, we combined each model’s performance on our 12 evaluations i
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Evaluation, Observability, and Anomaly Detection]]></title>
+        <id>https://machinelearningmastery.com/?p=25769</id>
+        <link href="https://machinelearningmastery.com/evaluation-observability-and-cost-control/"/>
+        <updated>2026-12-17T21:07:05.000Z</updated>
+        <summary type="html"><![CDATA[Overview This post is divided into four parts; they are: • Service Objectives and Measurement Boundaries • Structured Request Traces • Dashboards and Diagnostic Metrics • Anomalies and Alerting Service Objectives and Measurement Boundaries A service-level indicator (SLI) is a measured quantity.]]></summary>
+        <author>
+            <name>Adrian Tam</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Adding segmentation and text-free pointing to vLLM for Molmo 3]]></title>
         <id>https://huggingface.co/blog/allenai/molmo3-vllm</id>
         <link href="https://huggingface.co/blog/allenai/molmo3-vllm"/>
@@ -839,6 +963,16 @@ Out of curiosity, we combined each model’s performance on our 12 evaluations i
 The post Freehand vs. Codex: The $25-Per-Failure Break-Even for Agent Harnesses appeared first on Towards Data Science.]]></summary>
         <author>
             <name>Maxell Agustin Aguiran</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cross-Validation Done Right: Avoiding Leakage in Time Series and Grouped Data]]></title>
+        <id>https://machinelearningmastery.com/?p=25518</id>
+        <link href="https://machinelearningmastery.com/cross-validation-done-right-avoiding-leakage-in-time-series-and-grouped-data/"/>
+        <updated>2026-12-17T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[In this article, you will learn how data leakage can creep into cross-validation, and how to prevent it with scikit-learn when preprocessing data, working with...]]></summary>
+        <author>
+            <name>Iván Palomares Carrascosa</name>
         </author>
     </entry>
     <entry>
@@ -946,6 +1080,16 @@ The post Camera-Radar-Lidar Fusion at Highway Speed: Sensor Fusion Annotation Ch
 The post 5 Practices to Build an AI-Native Team, From RACE Prompts to Governance appeared first on Towards Data Science.]]></summary>
         <author>
             <name>Rashi Desai</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building Least-Privilege AI Agents: Scoped Tool Permissions in Python]]></title>
+        <id>https://machinelearningmastery.com/?p=25545</id>
+        <link href="https://machinelearningmastery.com/building-least-privilege-ai-agents-scoped-tool-permissions-in-python/"/>
+        <updated>2026-12-16T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[You need Python 3.]]></summary>
+        <author>
+            <name>Shittu Olumide</name>
         </author>
     </entry>
     <entry>
@@ -2934,36 +3078,6 @@ The post Forgotten, or just hidden? Stress testing how AI models unlearn appeare
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Introducing Olmicro: Small, efficient hybrid models built in the open]]></title>
-        <id>https://huggingface.co/blog/allenai/olmicro</id>
-        <link href="https://huggingface.co/blog/allenai/olmicro"/>
-        <updated>2026-11-30T16:17:39.000Z</updated>
-        <summary type="html"><![CDATA[A Blog post by Ai2 on Hugging Face]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion]]></title>
-        <id>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</id>
-        <link href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"/>
-        <updated>2026-11-30T15:10:01.000Z</updated>
-        <summary type="html"><![CDATA[A Blog post by IBM Granite on Hugging Face]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Predicting Alignment Generalization with Value Representations]]></title>
-        <id>https://blog.ml.cmu.edu/?p=22763</id>
-        <link href="https://blog.ml.cmu.edu/2026/11/30/predicting-alignment-generalization-with-value-representations/"/>
-        <updated>2026-11-30T14:58:17.000Z</updated>
-        <summary type="html"><![CDATA[We generally want our AI assistants to be helpful, honest, and harmless - but when we train models in this way, what kinds of unexpected side effects might emerge, and what could go wrong? With LLM usage becoming increasingly ubiquitous in our daily lives, LLM alignment is more important than ever. Developers usually define alignment targets, such as model specs or constitutions, which enumerate lists of narrow behavioral traits they want their models to have, while trying to specify a generally prosocial model character. Improvements to alignment post-training techniques mean that developers are increasingly good at aligning their models to these targets. However, recent results suggest that this alignment does not always cover as much as we’d like it to. Training LLMs to behave prosocially in certain scenarios might influence their behavior in untrained scenarios, sometimes in unexpected and problematic ways. Unintended post-training generalization has recently caused LLMs to become overly sycophantic towards users, exhibit emotionally unstable traits, and repeatedly reference goblins in their outputs. It’s clear that we now need more scientific work that can allow us to bridge the gap between aspirational alignment targets and the actual behavior of the model, especially as the consequences of misaligned model […]]]></summary>
-        <author>
-            <name>Andy Liu</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[How Physician-Scored Evaluation Data Raises the Bar for Frontier Medical AI]]></title>
         <id>https://imerit.ai/?p=43238</id>
         <link href="https://imerit.ai/resources/blog/how-physician-scored-evaluation-data-raises-the-bar-for-frontier-medical-ai/"/>
@@ -2972,98 +3086,6 @@ The post Forgotten, or just hidden? Stress testing how AI models unlearn appeare
 The post How Physician-Scored Evaluation Data Raises the Bar for Frontier Medical AI appeared first on iMerit.]]></summary>
         <author>
             <name>Srishty Sharon</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[My recent talks on the state of post-training & open models]]></title>
-        <id>https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post</id>
-        <link href="https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post"/>
-        <updated>2026-11-30T14:15:28.000Z</updated>
-        <summary type="html"><![CDATA[Some things I’ve spent a lot of time on in the last few months.]]></summary>
-        <author>
-            <name>Nathan Lambert</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AutoFA: Towards Targeted AI Improvement]]></title>
-        <id>https://huggingface.co/blog/nvidia/autofa</id>
-        <link href="https://huggingface.co/blog/nvidia/autofa"/>
-        <updated>2026-11-30T13:56:10.000Z</updated>
-        <summary type="html"><![CDATA[A Blog post by NVIDIA on Hugging Face]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[GPT-6.2 Sol vs. Gemini 4 Neon for Coding in Codex and Antigravity]]></title>
-        <id>https://towardsdatascience.com/gpt-62-sol-vs-gemini-4-neon-for-coding-in-codex-and-antigravity/</id>
-        <link href="https://towardsdatascience.com/gpt-62-sol-vs-gemini-4-neon-for-coding-in-codex-and-antigravity/"/>
-        <updated>2026-11-30T13:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Google's SWE-sweep put Neon at 39% in Antigravity and Sol at 8.3% in Codex, and two hands-on builds show how each harness shapes the model.
-The post GPT-6.2 Sol vs. Gemini 4 Neon for Coding in Codex and Antigravity appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Benjamin Nweke</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Top 10 GitHub Repositories Trending in November 2026]]></title>
-        <id>https://www.analyticsvidhya.com/?p=259103</id>
-        <link href="https://www.analyticsvidhya.com/blog/2026/11/top-github-repositories-november-2026/"/>
-        <updated>2026-11-30T12:15:00.000Z</updated>
-        <summary type="html"><![CDATA[November 2026 was another big month for open-source AI. But the attention wasn’t limited to new language models. Developers were increasingly interested in tools that help AI agents work independently, manage coding tasks, and operate within existing development environments.  From agent orchestration to automated security testing, several repositories gained tens of thousands of GitHub stars. […]
-The post Top 10 GitHub Repositories Trending in November 2026  appeared first on Analytics Vidhya.]]></summary>
-        <author>
-            <name>Vasu Deo Sankrityayan</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Edge AI in wonderland]]></title>
-        <id>https://huggingface.co/blog/Arm/edge-ai-in-wonderland</id>
-        <link href="https://huggingface.co/blog/Arm/edge-ai-in-wonderland"/>
-        <updated>2026-11-30T11:16:32.000Z</updated>
-        <summary type="html"><![CDATA[A Blog post by Arm on Hugging Face]]></summary>
-        <author>
-            <name>Hugging Face - Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building an MCP Client in Python from Scratch]]></title>
-        <id>https://machinelearningmastery.com/?p=25548</id>
-        <link href="https://machinelearningmastery.com/building-an-mcp-client-in-python-from-scratch/"/>
-        <updated>2026-11-30T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[In this article, you will learn how to build a working MCP client in Python with the official MCP Python SDK 2.0, connect it to...]]></summary>
-        <author>
-            <name>Shittu Olumide</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Netomi unlocks the agentic web for the enterprise]]></title>
-        <id>https://openai.com/business/customer-stories/netomi-2026</id>
-        <link href="https://openai.com/business/customer-stories/netomi-2026"/>
-        <updated>2026-11-30T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.]]></summary>
-        <author>
-            <name>OpenAI News</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[People must remain in control of the future]]></title>
-        <id>https://openai.com/index/people-must-remain-in-control-of-the-future</id>
-        <link href="https://openai.com/index/people-must-remain-in-control-of-the-future"/>
-        <updated>2026-11-30T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.]]></summary>
-        <author>
-            <name>OpenAI News</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Smart Biz iT builds a cyber coach for small businesses with dots]]></title>
-        <id>https://openai.com/business/customer-stories/smart-biz-it-dots</id>
-        <link href="https://openai.com/business/customer-stories/smart-biz-it-dots"/>
-        <updated>2026-11-30T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.]]></summary>
-        <author>
-            <name>OpenAI News</name>
         </author>
     </entry>
     <entry>
